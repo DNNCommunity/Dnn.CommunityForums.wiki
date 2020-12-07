@@ -1,6 +1,7 @@
 # Tokens
 
-||Token||Description||Applies To||
+|Token|Description|Applies To|
+|-|-|-|
 |[[ACTIONS:ALERT]([ACTIONS_ALERT)]|Displays a button users press to report a post.|[Topic View Template](Topic-View-Template)|
 |[[ACTIONS:ANSWER]([ACTIONS_ANSWER)]|This displays a button that users press to answer the topic's question.|[Topics View Template](Topics-View-Template)|
 |[[ACTIONS:DELETE]([ACTIONS_DELETE)]|Displays the button used to delete a post.|[Topic View Template](Topic-View-Template), [Topics View Template](Topics-View-Template)|

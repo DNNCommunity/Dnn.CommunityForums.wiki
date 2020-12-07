@@ -1,0 +1,1 @@
+This module is the official forums module for DNN and is used on the [official DNN CMS Community](https://dnncommunity.org) website.  

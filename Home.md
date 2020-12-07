@@ -1,1 +1,1 @@
-Welcome to the Dnn.CommunityForums wiki!
+Basic Active Forums Wiki.

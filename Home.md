@@ -1,6 +1,6 @@
 Basic Active Forums Wiki.
 
-[AdditionalForumsSettings](Additional Forums Settings)
+[Additional Forums Settings](Additional-Forums-Settings)
 
 [Forum-View-Template](Forum View Template)
 

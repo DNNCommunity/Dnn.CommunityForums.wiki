@@ -35,7 +35,8 @@
 |[[DISPLAYNAME]([DISPLAYNAME)]|The display name of the users.|[Forum View Template](Forum-View-Template)|
 |[[FORUMDESCRIPTION]([FORUMDESCRIPTION)]|The description of each forum.|[Forum View Template](Forum-View-Template)|
 |[[FORUMGROUPLINK]([FORUMGROUPLINK)]|The link to the forum group.|[Topic View Template](Topic-View-Template), [Topics View Template](Topics-View-Template)|
-|[[FORUMICON]([FORUMICON)]|The icon next to the forum name.|[Forum View Template](Forum-View-Template)|
+|[[FORUMICON]([FORUMICON)]|The icon next to the forum name (indicates read entries).|[Forum View Template](Forum-View-Template)|
+|[[[FORUMICONCSS]([FORUMICON)]|FontAwsome icon next to the forum name (indicates read entries).|[Forum View Template](Forum-View-Template)|
 |[[FORUMICONSM]([FORUMICONSM)]|A smaller forum icon.|[Forum View Template](Forum-View-Template)|
 |[[FORUMLINK]([FORUMLINK)]|The link to the forum.|[Topic View Template](Topic-View-Template), [Topics View Template](Topics-View-Template)|
 |[[FORUMMAINLINK]([FORUMMAINLINK)]|The link to the main forum view.|[Topic View Template](Topic-View-Template), [Topics View Template](Topics-View-Template)|

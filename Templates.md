@@ -5,9 +5,11 @@ When you select "Default" the default Templates stored in the "\DesktopModules\A
 
  ![Control Panel Select Template](img/ControlPanel-Select-Template.png)
  
-[[Editing Templates|Editing Templates]]
 The other Templates you can select / create are stored in the database (in the "activeforums_Templates" table).  
 When you create a custom template it's better not use the .txt files in the folder mentioned above as they will be overwritten on an upgrade of the module.  
+
+**Beginning with version 8.0, templates are now stored and retrieved from the file system**
+See [[Editing Templates|Editing Templates]]
 
 You can however use these to create a new template, although you should realise that you must clear the DNN cache for every change as the file's content is cached for performance reasons.  
 When you are done testing, copy the templates to a "custom template" using the template editor. (if you forget this step your work will be lost on the next module upgrade).  

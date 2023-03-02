@@ -67,8 +67,6 @@ Template used to view single topic and its related replies.
 |[[USERSTATUS]([USERSTATUS)]|Shows if a user is online or offline.|
 |[[VIEWCOUNT]([VIEWCOUNT)]|The number of view a topic has had.|
 |[[WEBSITE]([WEBSITE)]|The user’s website|
-
-
 |[[TRESX:SUBSCRIBERS]([TRESX_SUBSCRIBERS)]|label for "Subscribers" [for headers]. The default value is "Subscribers".|
 |[[TRESX:FORUMSUBSCRIBERS]([TRESX_FORUMSUBSCRIBERS)]|label for "Subscribed to this forum" [to show on top of page]. The default value is "Subscribed to this forum".|
 |[[TRESX:TOPICSUBSCRIBERS]([TRESX_TOPICSUBSCRIBERS)]|label for "Subscribed to this topic" [to show on top of page]. The default value is "Subscribed to this topic".|

@@ -43,6 +43,7 @@
 |[[FORUMNAME]([FORUMNAME)]|The name of the forum.|[Forum View Template](Forum-View-Template), [Topic View Template](Topic-View-Template), [Topics View Template](Topics-View-Template)|
 |[[FORUMS]([FORUMS)[/FORUMS](_FORUMS)]|This indicates the beginning and end of the forums section.|[Forum View Template](Forum-View-Template)|
 |[[FORUMSUBSCRIBE]([FORUMSUBSCRIBE)]|The button used to subscribe to a forum.|[Topics View Template](Topics-View-Template)|
+|[[FORUMSUBSCRIBERCOUNT]([FORUMSUBSCRIBERCOUNT)]|Shows number of subscribers to a forum (new in 07.00.10)|[Forum View Template](Forum-View-Template), [Topic View Template](Topic-View-Template), [Topics View Template](Topics-View-Template)|
 |[[GROUP]([GROUP)[/GROUP](_GROUP)]|This indicates the beginning and end of the group display section.|[Forum View Template](Forum-View-Template)|
 |[[GROUPCOLLAPSE]([GROUPCOLLAPSE)]|The small arrows used to collapse the view of a forum group.|[Forum View Template](Forum-View-Template)|
 |[[GROUPNAME]([GROUPNAME)]|The name of a forum group.|[Forum View Template](Forum-View-Template), [Topic View Template](Topic-View-Template), [Topics View Template](Topics-View-Template)|
@@ -94,6 +95,7 @@
 |[[TOPIC]([TOPIC)[/TOPIC](_TOPIC)]|This indicates the start and end of the topic display section.|[Topic View Template](Topic-View-Template)|
 |[[TOPICS]([TOPICS)[/TOPICS](_TOPICS)]|The beginning of the topics display section.|[Topics View Template](Topics-View-Template)|
 |[[TOPICSUBSCRIBE]([TOPICSUBSCRIBE)]|The button used to subscribe to a topic.|[Topic View Template](Topic-View-Template)|
+|[[TOPICSUBSCRIBERCOUNT]([TOPICSUBSCRIBERCOUNT)]|Shows number of subscribers to a topic(new in 07.00.10).|[Topic View Template](Topic-View-Template), [Topics View Template](Topics-View-Template)|
 |[[TOPICURL]([TOPICURL)]|The direct link to a topic.|[Topics View Template](Topics-View-Template)|
 |[[TOTALREPLIES]([TOTALREPLIES)]|The total number of replies in a forum.|[Forum View Template](Forum-View-Template)|
 |[[TOTALTOPICS]([TOTALTOPICS)]|The total number of topics in a forum.|[Forum View Template](Forum-View-Template)|

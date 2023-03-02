@@ -28,6 +28,7 @@ Template used to view a list of topics within a forum.
 |[[FORUMMAINLINK]([FORUMMAINLINK)]|The link to the main forum view.|
 |[[FORUMNAME]([FORUMNAME)]|The name of the forum.|
 |[[FORUMSUBSCRIBE]([FORUMSUBSCRIBE)]|The button used to subscribe to a forum.|
+|[[FORUMSUBSCRIBERCOUNT]([FORUMSUBSCRIBERCOUNT)|Number of subscribers to a forum. (new in 07.00.10)|
 |[[GROUPNAME]([GROUPNAME)]|The name of a forum group.|
 |[[JUMPTO]([JUMPTO)]|A small drop down list of the forums, allowing fast navigation.|
 |[[LASTPOST]([LASTPOST)[/LASTPOST](_LASTPOST)]|This indicates the start and end of the last post section.|
@@ -46,6 +47,7 @@ Template used to view a list of topics within a forum.
 |[[SUBJECT]([SUBJECT)]|The subject of the topic.|
 |[[TOOLBAR]([TOOLBAR)]|The toolbar that has links to profiles, the control panel, etc.|
 |[[TOPICS]([TOPICS)[/TOPICS](_TOPICS)]|The beginning of the topics display section.|
+|[[TOPICSUBSCRIBERCOUNT]([TOPICSUBSCRIBERCOUNT)|Number of subscribers to a topic. (new in 07.00.10)|
 |[[TOPICURL]([TOPICURL)]|The direct link to a topic.|
 |[[VIEWS]([VIEWS)]|The number of views a topic has had.|
 

@@ -1,4 +1,4 @@
-
+# Topics View Template
 Template used to view a list of topics within a forum.
 
 **Available Tokens for Topics View Template**

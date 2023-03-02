@@ -14,7 +14,7 @@ The options that are available to change here include:
 	* Flood Interval: How many seconds a user must wait before posting again.
 	* Edit Interval
 	* Automatic Hyperlinks
-	* Delete Behavior: Set to 
+	* Delete Behavior: Set to "Mark As Deleted" to take advantage of the incremental search crawling feature in DNN [
 
 * Community Options
 	* Profile Type

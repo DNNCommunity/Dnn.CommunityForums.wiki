@@ -49,4 +49,8 @@ Template used to view a list of topics within a forum.
 |[[TOPICSUBSCRIBERCOUNT]([TOPICSUBSCRIBERCOUNT)]|Number of subscribers to a topic. (new in 07.00.10)|
 |[[TOPICURL]([TOPICURL)]|The direct link to a topic.|
 |[[VIEWS]([VIEWS)]|The number of views a topic has had.|
+|||
+|[[TRESX:SUBSCRIBERS]([TRESX_SUBSCRIBERS)]|label for "Subscribers" [for headers]. The default value is "Subscribers".|
+|[[TRESX:FORUMSUBSCRIBERS]([TRESX_FORUMSUBSCRIBERS)]|label for "Subscribed to this forum" [to show on top of page]. The default value is "Subscribed to this forum".|
+|[[TRESX:TOPICSUBSCRIBERS]([TRESX_TOPICSUBSCRIBERS)]|label for "Subscribed to this topic" [to show on top of page]. The default value is "Subscribed to this topic".|
 

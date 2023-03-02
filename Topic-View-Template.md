@@ -28,6 +28,7 @@ Template used to view single topic and its related replies.
 |[[FORUMLINK]([FORUMLINK)]|The link to the forum.|
 |[[FORUMMAINLINK]([FORUMMAINLINK)]|The link to the main forum view.|
 |[[FORUMNAME]([FORUMNAME)]|The name of the forum.|
+|[[FORUMSUBSCRIBERCOUNT]([FORUMSUBSCRIBERCOUNT)|Number of subscribers to a forum.|
 |[[GROUPNAME]([GROUPNAME)]|The name of a forum group.|
 |[[INTERESTS]([INTERESTS)]|The user’s interests.|
 |[[JUMPTO]([JUMPTO)]|A small drop down list of the forums, allowing fast navigation.|

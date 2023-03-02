@@ -11,11 +11,10 @@ The options that are available to change here include:
 	* Default Page Size
 
 * Content Options
-	* Flood Interval
+	* Flood Interval: How many seconds a user must wait before posting again.
 	* Edit Interval
 	* Automatic Hyperlinks
-	* Delete Behavior
-	* [http://www.addthis.com](http://www.addthis.com) support options
+	* Delete Behavior: Set to 
 
 * Community Options
 	* Profile Type

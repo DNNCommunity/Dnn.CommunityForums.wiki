@@ -15,6 +15,7 @@ Template used for forums
 |[[FORUMICONSM]([FORUMICONSM)]|A smaller forum icon.|
 |[[FORUMNAME]([FORUMNAME)]|The name of the forum.|
 |[[FORUMS]([FORUMS)[/FORUMS](_FORUMS)]|This indicates the beginning and end of the forums section.|
+|[[FORUMSUBSCRIBERCOUNT]([FORUMSUBSCRIBERCOUNT)|Number of subscribers to a forum.|
 |[[GROUP]([GROUP)[/GROUP](_GROUP)]|This indicates the beginning and end of the group display section.|
 |[[GROUPCOLLAPSE]([GROUPCOLLAPSE)]|The small arrows used to collapse the view of a forum group.|
 |[[GROUPNAME]([GROUPNAME)]|The name of a forum group.|

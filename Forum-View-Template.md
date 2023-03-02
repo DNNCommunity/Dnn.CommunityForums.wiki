@@ -15,7 +15,7 @@ Template used for forums
 |[[FORUMICONSM]([FORUMICONSM)]|A smaller forum icon.|
 |[[FORUMNAME]([FORUMNAME)]|The name of the forum.|
 |[[FORUMS]([FORUMS)[/FORUMS](_FORUMS)]|This indicates the beginning and end of the forums section.|
-|[[FORUMSUBSCRIBERCOUNT]([FORUMSUBSCRIBERCOUNT)|Number of subscribers to a forum.|
+|[[FORUMSUBSCRIBERCOUNT]([FORUMSUBSCRIBERCOUNT)]|Number of subscribers to a forum. (new in 07.00.10)|
 |[[GROUP]([GROUP)[/GROUP](_GROUP)]|This indicates the beginning and end of the group display section.|
 |[[GROUPCOLLAPSE]([GROUPCOLLAPSE)]|The small arrows used to collapse the view of a forum group.|
 |[[GROUPNAME]([GROUPNAME)]|The name of a forum group.|
@@ -37,4 +37,6 @@ Template used for forums
 |[[USERID]([USERID)]|The user’s id number.|
 |[[WHOSONLINE]([WHOSONLINE)]|A list of the currently online users.|
 |[[TRESX:FORUMHEADER]([TRESX_FORUMHEADER)]|Value used to display the system defined header name for the Forum Column. The default value is "Forum".|
+|[[TRESX:FORUMSUBSCRIBERS]([TRESX_FORUMSUBSCRIBERS)]|label for "Subscribed to this forum" [on top of page]. The default value is "Subscribed to this forum".|
+|[[TRESX:SUBSCRIBERS]([TRESX_SUBSCRIBERS)]|label for "Subscribers" [for headers]. The default value is "Subscribers".|
 

@@ -5,6 +5,7 @@ When you select "Default" the default Templates stored in the "\DesktopModules\A
 
  ![Control Panel Select Template](img/ControlPanel-Select-Template.png)
  
+[[Editing Templates|Editing Templates]]
 The other Templates you can select / create are stored in the database (in the "activeforums_Templates" table).  
 When you create a custom template it's better not use the .txt files in the folder mentioned above as they will be overwritten on an upgrade of the module.  
 

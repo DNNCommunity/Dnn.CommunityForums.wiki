@@ -28,7 +28,7 @@ Template used to view single topic and its related replies.
 |[[FORUMLINK]([FORUMLINK)]|The link to the forum.|
 |[[FORUMMAINLINK]([FORUMMAINLINK)]|The link to the main forum view.|
 |[[FORUMNAME]([FORUMNAME)]|The name of the forum.|
-|[[FORUMSUBSCRIBERCOUNT]([FORUMSUBSCRIBERCOUNT)|Number of subscribers to a forum.|
+|[[FORUMSUBSCRIBERCOUNT]([FORUMSUBSCRIBERCOUNT)|Number of subscribers to a forum. (new in 07.00.10)|
 |[[GROUPNAME]([GROUPNAME)]|The name of a forum group.|
 |[[INTERESTS]([INTERESTS)]|The user’s interests.|
 |[[JUMPTO]([JUMPTO)]|A small drop down list of the forums, allowing fast navigation.|
@@ -60,6 +60,7 @@ Template used to view single topic and its related replies.
 |[[TOOLBAR]([TOOLBAR)]|The toolbar that has links to profiles, the control panel, etc.|
 |[[TOPIC]([TOPIC)[/TOPIC](_TOPIC)]|This indicates the start and end of the topic display section.|
 |[[TOPICSUBSCRIBE]([TOPICSUBSCRIBE)]|The button used to subscribe to a topic.|
+|[[TOPICSUBSCRIBERCOUNT]([TOPICSUBSCRIBERCOUNT)|Number of subscribers to a topic. (new in 07.00.10)|
 |[[USERCAPTION]([USERCAPTION)]|The caption for a user.|
 |[[USERID]([USERID)]|The user’s id number.|
 |[[USERNAME]([USERNAME)]|The username.|

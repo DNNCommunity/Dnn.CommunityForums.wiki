@@ -68,16 +68,16 @@
 |[[MINISEARCH]([MINISEARCH)]|The small search box.|[Topics View Template](Topics-View-Template)|
 |[[MODIPADDRESS]([MODIPADDRESS)]|The IP address of the user. Only visible by moderators.|[Topic View Template](Topic-View-Template)|
 |[[MODULEID]([MODULEID)]|The id of the module.|[Forum View Template](Forum-View-Template)|
-|[[NEWPOST]([NEWPOST)]|If a new posting (not a reply), inserts 'a new post'. For replies, use [[NEWREPLY]([NEWREPLY)]. For either, use [[NEWPOST]([NEWPOST)][[NEWREPLY]([NEWREPLY)] and the correct one will be substituted. |[Email Template](Email-Template)|
-|[[NEWREPLY]([NEWREPLY)]|If a reply, inserts 'a new reply'. For new posts, use [[NEWPOST]([NEWPOST)]. For either, use [[NEWPOST]([NEWPOST)][[NEWREPLY]([NEWREPLY)] and the correct one will be substituted. |[Email Template](Email-Template)|
+|[[NEWPOST]([NEWPOST)]|If a new posting (not a reply), inserts 'a new post'. For replies, use [[NEWREPLY]([NEWREPLY)]. For either, use [[NEWPOST]([NEWPOST)][[NEWREPLY]([NEWREPLY)] and the correct one will be substituted. (New in 07.00.05)|[Email Template](Email-Template)|
+|[[NEWREPLY]([NEWREPLY)]|If a reply, inserts 'a new reply'. For new posts, use [[NEWPOST]([NEWPOST)]. For either, use [[NEWPOST]([NEWPOST)][[NEWREPLY]([NEWREPLY)] and the correct one will be substituted. (New in 07.00.05)|[Email Template](Email-Template)|
 |[[NOPAGING]([NOPAGING)]|This token removes the pager. Useful for blog type posts.|[Topic View Template](Topic-View-Template)|
 |[[OCCUPATION]([OCCUPATION)]|The user’s occupation.|[Topic View Template](Topic-View-Template)|
 |[[PAGER1]([PAGER1)]|The menu of page numbers.|[Topic View Template](Topic-View-Template), [Topics View Template](Topics-View-Template)|
 |[[PAGER2]([PAGER2)]|Another menu of page numbers.|[Topic View Template](Topic-View-Template), [Topics View Template](Topics-View-Template)|
 |[[POLLRESULTS]([POLLRESULTS)]|This is the graph of results from a poll.|[Topic View Template](Topic-View-Template)|
 |[[PORTALID]([PORTALID)]|The id of the current portal.|[Forum View Template](Forum-View-Template)|
-|[[POSTDATE]([POSTDATE)]|The date of the post.|[Topic View Template](Topic-View-Template)|
-|[[POSTEDTO]([POSTEDTO)]|If a new posting (not a reply), inserts 'posted to'. For replies, use [[REPLIEDTO]([REPLIEDTO)]. For either, use [[POSTEDTO]([POSTEDTO)][[REPLIEDTO]([REPLIEDTO)] and the correct one will be substituted. |[Email Template](Email-Template)|
+|[[POSTDATE]([POSTDATE)]|The date of the post.|[Topic View Template](Topic-View-Template), [Email Template](Email-Template)|
+|[[POSTEDTO]([POSTEDTO)]|If a new posting (not a reply), inserts 'posted to'. For replies, use [[REPLIEDTO]([REPLIEDTO)]. For either, use [[POSTEDTO]([POSTEDTO)][[REPLIEDTO]([REPLIEDTO)] and the correct one will be substituted. (New in 07.00.05) |[Email Template](Email-Template)|
 |[[POSTICON]([POSTICON)]|The icon a user chooses for their topic.|[Topics View Template](Topics-View-Template)|
 |[[POSTID]([POSTID)]|The id of the individual post.|[Topic View Template](Topic-View-Template)|
 |[[POSTINFO]([POSTINFO)]|Displays the postinfo template.|[Topic View Template](Topic-View-Template)|
@@ -88,7 +88,7 @@
 |[[QUICKREPLY]([QUICKREPLY)]|The quick reply form.|[Topic View Template](Topic-View-Template)|
 |[[RANKDISPLAY]([RANKDISPLAY)]|Displays the picture representing a user’s rank.|[Topic View Template](Topic-View-Template)|
 |[[RANKNAME]([RANKNAME)]|The name of a users rank.|[Topic View Template](Topic-View-Template)|
-|[[REPLIEDTO]([REPLIEDTO)]|If a reply, inserts 'replied to'. For new posts, use [[POSTEDTO]([POSTEDTO)]. For either, use [[POSTEDTO]([POSTEDTO)][[REPLIEDTO]([REPLIEDTO)] and the correct one will be substituted. |[Email Template](Email-Template)|
+|[[REPLIEDTO]([REPLIEDTO)]|If a reply, inserts 'replied to'. For new posts, use [[POSTEDTO]([POSTEDTO)]. For either, use [[POSTEDTO]([POSTEDTO)][[REPLIEDTO]([REPLIEDTO)] and the correct one will be substituted. (New in 07.00.05)|[Email Template](Email-Template)|
 |[[REPLIES]([REPLIES)]|The number of replies a topic has had.|[Topics View Template](Topics-View-Template)|
 |[[REPLY]([REPLY)[/REPLY](_REPLY)]|This indicates the beginning and end of the replies section.|[Topic View Template](Topic-View-Template)|
 |[[REPLYCOUNT]([REPLYCOUNT)]|The number of replies a topic has had.|[Topic View Template](Topic-View-Template)|
@@ -100,11 +100,11 @@
 |[[STARTEDBY]([STARTEDBY)]|The user who started the post.|[Topics View Template](Topics-View-Template)|
 |[[STATISTICS]([STATISTICS)]|Forum statistics.|[Forum View Template](Forum-View-Template)|
 |[[STATUS]([STATUS)]|The status of a topic.|[Topics View Template](Topics-View-Template)|
-|[[SUBSCRIBEDFORUM]([SUBSCRIBEDFORUM)]|Inserts the words 'Subscribed Forum'. |[Email Template](Email-Template)|
-|[[SUBSCRIBEDFORUMNAME]([SUBSCRIBEDFORUMNAME)]|Inserts 'Subscribed Forum {forumname}'. |[Email Template](Email-Template)|
-|[[SUBSCRIBEDTOPIC]([SUBSCRIBEDTOPIC)]|Inserts the words 'Subscribed Topic'.|[Email Template](Email-Template)|
-|[[SUBSCRIBEDTOPICSUBJECT]([SUBSCRIBEDTOPICSUBJECT)]|Inserts 'Subscribed Topic {subject}'. |[Email Template](Email-Template)|
-|[[SUBSCRIBEDTOPICFORUMNAME]([SUBSCRIBEDTOPICFORUMNAME)]|Inserts 'Subscribed Topic {subject} on Forum {forumname}'. |[Email Template](Email-Template)|
+|[[SUBSCRIBEDFORUM]([SUBSCRIBEDFORUM)]|Inserts the words 'Subscribed Forum'. (New in 07.00.05) |[Email Template](Email-Template)|
+|[[SUBSCRIBEDFORUMNAME]([SUBSCRIBEDFORUMNAME)]|Inserts 'Subscribed Forum {forumname}'. (New in 07.00.05) |[Email Template](Email-Template)|
+|[[SUBSCRIBEDTOPIC]([SUBSCRIBEDTOPIC)]|Inserts the words 'Subscribed Topic'. (New in 07.00.05)|[Email Template](Email-Template)|
+|[[SUBSCRIBEDTOPICSUBJECT]([SUBSCRIBEDTOPICSUBJECT)]|Inserts 'Subscribed Topic {subject}'. (New in 07.00.05) |[Email Template](Email-Template)|
+|[[SUBSCRIBEDTOPICFORUMNAME]([SUBSCRIBEDTOPICFORUMNAME)]|Inserts 'Subscribed Topic {subject} on Forum {forumname}'. (New in 07.00.05) |[Email Template](Email-Template)|
 |[[SUBFORUMS]([SUBFORUMS)[/SUBFORUMS](_SUBFORUMS)]|This indicates the beginning and end of the sub forums section.|[Forum View Template](Forum-View-Template), [Topics View Template](Topics-View-Template)|
 |[[SUBJECT]([SUBJECT)]|The subject of the topic.|[Topic View Template](Topic-View-Template), [Topics View Template](Topics-View-Template), [Email Template](Email-Template)|
 |[[TABID]([TABID)]|The id of the current tab.|[Forum View Template](Forum-View-Template)|

@@ -77,6 +77,7 @@
 |[[POLLRESULTS]([POLLRESULTS)]|This is the graph of results from a poll.|[Topic View Template](Topic-View-Template)|
 |[[PORTALID]([PORTALID)]|The id of the current portal.|[Forum View Template](Forum-View-Template)|
 |[[POSTDATE]([POSTDATE)]|The date of the post.|[Topic View Template](Topic-View-Template), [Email Template](Email-Template)|
+|[[POSTEDORREPLIEDTO]([POSTEDORREPLIEDTO)]|If a new posting (not a reply), inserts 'posted'; for a reply, inserts 'replied to'. (New in 07.00.07)|[Email Template](Email-Template)|
 |[[POSTEDTO]([POSTEDTO)]|If a new posting (not a reply), inserts 'posted to'. For replies, use [[REPLIEDTO]([REPLIEDTO)]. For either, use [[POSTEDTO]([POSTEDTO)][[REPLIEDTO]([REPLIEDTO)] and the correct one will be substituted. (New in 07.00.05) |[Email Template](Email-Template)|
 |[[POSTICON]([POSTICON)]|The icon a user chooses for their topic.|[Topics View Template](Topics-View-Template)|
 |[[POSTID]([POSTID)]|The id of the individual post.|[Topic View Template](Topic-View-Template)|
@@ -102,6 +103,7 @@
 |[[STATUS]([STATUS)]|The status of a topic.|[Topics View Template](Topics-View-Template)|
 |[[SUBSCRIBEDFORUM]([SUBSCRIBEDFORUM)]|Inserts the words 'Subscribed Forum'. (New in 07.00.05) |[Email Template](Email-Template)|
 |[[SUBSCRIBEDFORUMNAME]([SUBSCRIBEDFORUMNAME)]|Inserts 'Subscribed Forum {forumname}'. (New in 07.00.05) |[Email Template](Email-Template)|
+|[[SUBSCRIBEDFORUMORTOPICSUBJECTFORUMNAME]([SUBSCRIBEDFORUMORTOPICSUBJECTFORUMNAME)]|"Topic {subject} on Subscribed Forum {forumname}" (if a forum subscriber) or "Subscribed Topic {subject} on Forum {forumname}" (if a topic subscriber). (New in 07.00.07)|[Email Template](Email-Template)|
 |[[SUBSCRIBEDTOPIC]([SUBSCRIBEDTOPIC)]|Inserts the words 'Subscribed Topic'. (New in 07.00.05)|[Email Template](Email-Template)|
 |[[SUBSCRIBEDTOPICSUBJECT]([SUBSCRIBEDTOPICSUBJECT)]|Inserts 'Subscribed Topic {subject}'. (New in 07.00.05) |[Email Template](Email-Template)|
 |[[SUBSCRIBEDTOPICFORUMNAME]([SUBSCRIBEDTOPICFORUMNAME)]|Inserts 'Subscribed Topic {subject} on Forum {forumname}'. (New in 07.00.05) |[Email Template](Email-Template)|

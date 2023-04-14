@@ -4,7 +4,7 @@ The subject line and body can be tailored using a template and token substitutio
 A subscriber can either be a "forum subscriber" (if subscribed to a particular forum but not to a given topic) or a "topic subscriber" (if subscribed to a given topic). 
 
 ## Email Tokens
-(Here are new tokens added in 07.00.05 to craft more meaningful subject lines)
+(Here are new tokens added in 07.00.05 and 07.00.07 to craft more meaningful subject lines)
 
 `[NEWPOST]` inserts text "new post" if not a reply
 
@@ -13,6 +13,8 @@ A subscriber can either be a "forum subscriber" (if subscribed to a particular f
 `[POSTEDTO]` inserts text "posted to" if not a reply
 
 `[REPLIEDTO]` inserts text "replied to" if a reply
+
+`[POSTEDORREPLIEDTO]` will insert "replied to" if a reply or "posted" if not a reply
 
 `[SUBSCRIBEDTOPIC]` "Subscribed Topic"
 
@@ -24,8 +26,10 @@ A subscriber can either be a "forum subscriber" (if subscribed to a particular f
 
 `[SUBSCRIBEDFORUMNAME]` "Subscribed Forum {forumname}"
 
+`[SUBSCRIBEDFORUMORTOPICSUBJECTFORUMNAME]` "Topic {subject} on Subscribed Forum {forumname}" (if a forum subscriber) or "Subscribed Topic {subject} on Forum {forumname}" (if a topic subscriber)
+
 ## Default Email subject for new installations:
-`[DISPLAYNAME]` `[POSTEDTO][REPLIEDTO]` `[SUBSCRIBEDTOPICFORUMNAME][SUBSCRIBEDFORUMNAME]` on `[PORTALNAME]`
+`[DISPLAYNAME]` `[POSTEDORREPLIEDTO]` `[SUBSCRIBEDFORUMORTOPICSUBJECTFORUMNAME]` on `[PORTALNAME]`
 
 ## Sample subject lines
 
@@ -45,6 +49,12 @@ a. `John User posted to Forum Questions and Answers on My Website`_[for a forum 
 
 b. `John User replied to Subscribed Topic RE: I need help on Forum Questions and Answers on My Website`_[for a topic subscriber]_
 
+
+4. `[DISPLAYNAME] [POSTEDORREPLIEDTO] [SUBSCRIBEDFORUMORTOPICSUBJECTFORUMNAME] on [PORTALNAME]` results in:
+
+a. `John User posted I need help on Subscribed Forum Questions and Answers on My Website`_[a new post for a forum subscriber]_
+
+b. `John User replied to Subscribed Topic RE: I need help on Forum Questions and Answers on My Website`_[for a topic subscriber]_
 
 
 ## Email Tokens
@@ -68,9 +78,11 @@ b. `John User replied to Subscribed Topic RE: I need help on Forum Questions and
 |[[NEWREPLY]([NEWREPLY)]|If a reply, inserts 'a new reply'. For new posts, use [[NEWPOST]([NEWPOST)]. For either, use [[NEWPOST]([NEWPOST)][[NEWREPLY]([NEWREPLY)] and the correct one will be substituted. (New in 07.00.05)|[Email Template](Email-Template)|
 |[[POSTDATE]([POSTDATE)]|The date of the post.|[Topic View Template](Topic-View-Template), [Email Template](Email-Template)||
 |[[POSTEDTO]([POSTEDTO)]|If a new posting (not a reply), inserts 'posted to'. For replies, use [[REPLIEDTO]([REPLIEDTO)]. For either, use [[POSTEDTO]([POSTEDTO)][[REPLIEDTO]([REPLIEDTO)] and the correct one will be substituted. (New in 07.00.05)|[Email Template](Email-Template)|
+|[[POSTEDORREPLIEDTO]([POSTEDORREPLIEDTO)]|If a new posting (not a reply), inserts 'posted'; for a reply, inserts 'replied to'. (New in 07.00.07)|[Email Template](Email-Template)|
 |[[REPLIEDTO]([REPLIEDTO)]|If a reply, inserts 'replied to'. For new posts, use [[POSTEDTO]([POSTEDTO)]. For either, use [[POSTEDTO]([POSTEDTO)][[REPLIEDTO]([REPLIEDTO)] and the correct one will be substituted.  (New in 07.00.05)|[Email Template](Email-Template)|
 |[[SUBSCRIBEDFORUM]([SUBSCRIBEDFORUM)]|Inserts the words 'Subscribed Forum'. (New in 07.00.05) |[Email Template](Email-Template)|
 |[[SUBSCRIBEDFORUMNAME]([SUBSCRIBEDFORUMNAME)]|Inserts 'Subscribed Forum {forumname}'. (New in 07.00.05) |[Email Template](Email-Template)|
+|[[SUBSCRIBEDFORUMORTOPICSUBJECTFORUMNAME]([SUBSCRIBEDFORUMORTOPICSUBJECTFORUMNAME)]|"Topic {subject} on Subscribed Forum {forumname}" (if a forum subscriber) or "Subscribed Topic {subject} on Forum {forumname}" (if a topic subscriber). (New in 07.00.07)|[Email Template](Email-Template)|
 |[[SUBSCRIBEDTOPIC]([SUBSCRIBEDTOPIC)]|Inserts the words 'Subscribed Topic'. (New in 07.00.05)|[Email Template](Email-Template)|
 |[[SUBSCRIBEDTOPICSUBJECT]([SUBSCRIBEDTOPICSUBJECT)]|Inserts 'Subscribed Topic {subject}'. (New in 07.00.05)|[Email Template](Email-Template)|
 |[[SUBSCRIBEDTOPICFORUMNAME]([SUBSCRIBEDTOPICFORUMNAME)]|Inserts 'Subscribed Topic {subject} on Forum {forumname}'. (New in 07.00.05)|[Email Template](Email-Template)|

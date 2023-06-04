@@ -18,7 +18,7 @@ ON t.TopicId = u.TopicId
 WHERE t.TopicId IS NULL  
 ```  
 
-If you have more than one result in that query, you'll need to run the next query to remove them. This is because you've had topics created in the past that had custom a URL associated to it, but the topic has since been deleted.  (This is fixed in recent versions.)  
+If the above query returns any results, you'll need to run the next query to remove them. This is because you've had topics created in the past that had custom a URL associated to it, but the topic has since been deleted.  (This is fixed in recent versions.)  
 
 ```sql  
 DELETE u FROM activeforums_URL u  

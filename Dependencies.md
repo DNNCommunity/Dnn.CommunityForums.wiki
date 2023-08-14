@@ -19,5 +19,3 @@ Example:
 The DNN Client Resource Management will do a comparison for all extensions  with the same "Name" attribute entries and only load the one with the highest "Version" attribute. This avoids loading two versions of the same library.
 
 More information: [DNN Client Resource Management documentation](https://docs.dnncommunity.org/content/tutorials/client-resources/index.html)
-
-_More info to be added later..._

@@ -20,4 +20,4 @@ The DNN Client Resource Management will do a comparison for all extensions  with
 
 More information: [DNN Client Resource Management documentation](https://docs.dnncommunity.org/content/tutorials/client-resources/index.html)
 
-## More info to be added later :-)
+_More info to be added later..._

@@ -30,8 +30,7 @@ Forum Groups are used to categorize forums. If you make a new group or wish to e
 
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/eba477c1-a210-42f0-8c2d-529450926216)
 
-This tab allows you to restrict and allow user roles in each forum group. A green check will allow a user a specific action, whereas a red dash will not let the user perform the action. In a typical public forum, Administrators will have green checks all the 
-way across, and all users will have green checks for View, Read, Create, Reply, Edit and Delete. 
+This tab allows you to restrict and allow user roles in each forum group. A green check will allow a user a specific action, whereas a red dash will not let the user perform the action. In a typical public forum, Administrators will have green checks all the way across, and all users will have green checks for View, Read, Create, Reply, Edit and Delete. You can add a security role from the drop down box. Clicking the red X next to a role will delete that role from the list.
 
 The individual permissions are as follows:
 * View –Can see the topic in the list, but cannot open it.
@@ -60,4 +59,20 @@ The moderator functions are:
 * ModEdit – Can edit any topic or reply.
 * ModLock – Can lock any topic.
 * ModPin – Can pin any topic.
+
+### Features
+![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/55daefe4-5ff9-410f-bebf-8f4180bd550f)
+
+#### Moderated
+
+Enabling moderation will give the administrators greater control over the forum. By default it will make all users’ posts subject to approval before they appear. Alternatively, you can pick specific users who you decide need moderation, while all “Trusted” users will still have full access to post. 
+![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/2c97cbcf-01fa-446e-84f5-571168c588a9)
+
+* Default Trust – Changing this feature will determine how users are labeled when they view the forums.
+* Auto Trust Level – This number is the amount of posts a user must make before they automatically become a Trusted User
+* Email Templates – For general use, set Notification to PostPending and leave the rest disabled. You can enable other templates depending on how many emails you want users to receive. Make sure that you enabled these templates so that your users know why their posts are not showing up immediately.
+
+#### Filters
+
+
 

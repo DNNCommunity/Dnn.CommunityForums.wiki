@@ -116,3 +116,34 @@ Storing attachments in the database is much more secure.
 
 The [Templates](Templates) menu provides you with an interface to edit an existing template or add your own custom templates. Editing templates is for advanced users; however, to open one, simply click its name in the list.
 
+
+## Filters
+
+Filters are used to replace certain pieces of text with other words, images, or special HTML tags. A few filters come preloaded. These include [b] for bold [/b], [i] for Italicized[/i] and [u] for underlined[/u] text. The special [quote][/quote] tags will place included text in a special box that users will see as a quote from a previous post. Using [img]www.domain.com/image.jpg[/img] will insert an image into a users post without requiring them to upload it and add it as an attachment. All the emoticons are converted via text filters. To add your own custom filter, click Add Filter Item.
+
+* Text to Find – This text is the string of text that will be replaced.
+* Replacement – This text is what will replace the previous text.
+* Filter Type – This option will depend on what type of replacement you want. 
+* Mark Up / Text: Converting regular text to other words or HTML.
+* Emoticon: Adding your own smilies.
+* Regular Expressions: An extremely powerful tool for manipulating text and data.
+
+Click the “Save” button when finished to return to filter menu
+
+## Ranks
+Ranks are a way to distinguish users and track their level of activity. Activity levels are measured by the Points System mentioned earlier. When a user achieves a rank, it will display the name and accompanying image under their username. To edit existing ranks, simply click on one in the list, which will bring up a small window. To add a new rank, click New Rank Level.
+
+* Name – The name that will display by the username.
+* Min and Max points – As long as the user’s points are between the min and max, they belong to this rank.
+* Display – The image that will show under the username.
+
+To continue: Save, Delete or Cancel
+Note: Setting Min and Max values that contradict, i.e. 10-20 and 15-25 will simply disable ranks for users with point values 10-25
+
+## Tags
+
+Tags are special keywords that can be applied to posts in order to help categorize and organize them. Normally the search function will scan words used in the title of a topic; however, the user’s post might pertain to a subject that they have not specifically mentioned. Tagging a topic shows which subjects relate to the post. To add or edit a tag, just type in the keyword and click Save. Later, when making a post a user can choose to use a created tag in conjunction with their subject.
+
+## Categories
+
+Defining categories in the control panel allows you to further organize forum content. Categories should be words or short phrases that describe common themes or types of content on your forums. To create a new category, you simply enter the name in the text box, select which forum it will belong in (optional) and then click save.

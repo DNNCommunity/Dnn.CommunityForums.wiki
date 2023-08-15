@@ -13,12 +13,14 @@ Click the Forums button at the top to begin an in-depth customization of your fo
 
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/eafc1459-64a2-432b-b562-bf686e5029cb)
 
-### Forum Groups
-Forum Groups are used to categorize forums. If you make a new group or wish to edit an existing group, there are many options on three different tabs to consider.
-
 ### Forums 
 
 Individual Forums have the same options as groups, but can be configured independently or can share settings by checking the Inherit Group Settings button. Individual forums also have a Description which is basically a sub-title that will display on the forum listing. When creating a new forum, you must select which group you want it to belong to.
+
+![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/0825ef16-25f3-49ff-b3bc-f0ef1c468ff0)
+
+### Forum Groups
+Forum Groups are used to categorize forums. If you make a new group or wish to edit an existing group, there are many options on three different tabs to consider.
 
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/ac2cc236-9cc2-42b2-8b77-742920c6886d)
 

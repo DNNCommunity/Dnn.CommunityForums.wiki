@@ -16,7 +16,12 @@ Click the Forums button at the top to begin an in-depth customization of your fo
 ### Forum Groups
 Forum Groups are used to categorize forums. If you make a new group or wish to edit an existing group, there are many options on three different tabs to consider.
 
+### Forums 
+
+Individual Forums have the same options as groups, but can be configured independently or can share settings by checking the Inherit Group Settings button. Individual forums also have a Description which is basically a sub-title that will display on the forum listing. When creating a new forum, you must select which group you want it to belong to.
+
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/ac2cc236-9cc2-42b2-8b77-742920c6886d)
+
 * Forum Group – This is the name of the group that will be displayed in your forums.
 * Vanity Name – The word that you would like to appear in the URL for this forum group. Optional if [Friendly URLs](Friendly URL settings) are disabled.
 * Active – Un-checking this box would disable the group.
@@ -61,18 +66,47 @@ The moderator functions are:
 * ModPin – Can pin any topic.
 
 ### Features
+
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/55daefe4-5ff9-410f-bebf-8f4180bd550f)
 
-#### Moderated
+* Moderated - Enabling moderation will give the administrators greater control over the forum. By default it will make all users’ posts subject to approval before they appear. Alternatively, you can pick specific users who you decide need moderation, while all “Trusted” users will still have full access to post. 
 
-Enabling moderation will give the administrators greater control over the forum. By default it will make all users’ posts subject to approval before they appear. Alternatively, you can pick specific users who you decide need moderation, while all “Trusted” users will still have full access to post. 
+#### Moderation Options
+
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/2c97cbcf-01fa-446e-84f5-571168c588a9)
 
 * Default Trust – Changing this feature will determine how users are labeled when they view the forums.
 * Auto Trust Level – This number is the amount of posts a user must make before they automatically become a Trusted User
 * Email Templates – For general use, set Notification to PostPending and leave the rest disabled. You can enable other templates depending on how many emails you want users to receive. Make sure that you enabled these templates so that your users know why their posts are not showing up immediately.
 
-#### Filters
+* Filters – Enabling filters will swap out pieces of text for other text, pictures, or code. The list of filters can be modified under the Filters tab in the Control Panel
+* Post Icons – This option will allow users to select an icon from a list to display next to a new topic they create.
+* Emoticons – These images are little faces that can add feeling to a users post. They can be added by clicking on them from a selection of faces or by adding the text filter, i.e. :)
+* Scripts – Enabling scripts will allow users to include scripts in their posts. It is highly recommended that you trust the users that are given script execution access. There are many malicious scripts that can disable your website or steal private user information. Disabled by default.
+* Index Content – Indexing the forum will allow the search box on your portal to return results from topics and posts on your forums.
+* RSS – This option allows users with RSS access to subscribe to the feed which lists updates and changed to the forum.
+* Attachments – Allows users to upload files with their topics or replies. Additional options limit what types of files are allowed.
 
+#### Attachment Options
 
+![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/167cd343-6998-4dff-8941-418cc49bfa87)
+
+* # Of Attachments – This number denotes the amount of attachments a user can put in a single post.
+* Maximum Size – Limits, in Kilobytes (KB), the size of attachments.
+* Allowed Extensions – Different file types, separated by commas. Only images and .zip files are allowed by default.
+* Attachment Storage – Determine if you want to store uploaded attachments directly to the file system or store them inside the portal’s database. 
+Storing attachments in the database is much more secure.
+* Maximum Image Height and Width – Attached images will be resized to these set sizes. (.png files cannot be resized automatically).
+* Create Unique Filenames – Checking this box will automatically rename stored attachments with a random name.
+
+* HTML Input - This feature allows users to format their posts using different editors and HTML tags. It should be noted that there is a potential for malicious users to exploit HTML code to execute scripts, even with scripts disabled (noted above), which automatically removes harmful code from posts. 
+
+#### HTML Input Options
+
+![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/4ad74b2f-1288-4467-8067-268bac8c1c16)
+* Permitted Users – This menu allows you to select what users are capable of using HTML tags in their posts. Enabling HTML only for registered users provides an extra line of defense against unauthorized scripts.
+* Editor / Mobile Users – The default TextBox is very simple and easy to use; however, other options such as Default DNN Editor provide more flexibility with formatting and HTML input. The Default DNN Editor has the most options available.
+* Height and Width – This is the default size (pixel or percentage) of the editor input field.
+
+* Auto Subscriptions – This menu lets you select roles to receive emails about new topics and posts automatically. This feature is only visible at the forum level, not on groups. 
 

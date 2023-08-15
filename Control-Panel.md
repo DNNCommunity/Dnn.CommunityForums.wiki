@@ -18,11 +18,46 @@ Forum Groups are used to categorize forums. If you make a new group or wish to e
 
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/ac2cc236-9cc2-42b2-8b77-742920c6886d)
 * Forum Group – This is the name of the group that will be displayed in your forums.
-* Vanity Name – The word that you would like to appear in the URL for this forum group. Optional if Friendly URLs are disabled.
+* Vanity Name – The word that you would like to appear in the URL for this forum group. Optional if [Friendly URLs](Friendly URL settings) are disabled.
 * Active – Un-checking this box would disable the group.
 * Hidden – Making a forum hidden will completely remove it from the forum list for users who do not have permission to view it. If you hide the group that contains Active Social discussion groups, it will never be displayed in the forum list.
 * Templates – These different [templates](templates) allow you to customize the layout of different parts of the forums.
 * Email Address – The address you enter here will show up in the “from” field on email notifications sent to users. If you are using the mail connector, make sure that the email you enter here is the same as the one you enter then the mail connector settings.
 * Create Post Count - The minimum number of posts a user must have in order to create their own topic without moderation.
 * Reply Post Count - The minimum number of posts a user must have in order to reply to a topic without moderation.
+
+### Security
+
+![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/eba477c1-a210-42f0-8c2d-529450926216)
+
+This tab allows you to restrict and allow user roles in each forum group. A green check will allow a user a specific action, whereas a red dash will not let the user perform the action. In a typical public forum, Administrators will have green checks all the 
+way across, and all users will have green checks for View, Read, Create, Reply, Edit and Delete. 
+
+The individual permissions are as follows:
+* View –Can see the topic in the list, but cannot open it.
+* Read – Can see the topic subject, and click on it to see the content.
+* Create – Can see the New Topic button.
+* Reply – Can reply to a previously created topic.
+* Edit – Can edit their own posts. There may or may not be a time limit on this.
+* Delete – Can delete their own posts.
+* Lock – Can lock topics that they created.
+* Pin – Can pin topics they created. Pinning a topic makes it stay at the top of the topic list.
+* Attach – Can upload and attach files to new topics and replies.
+* Poll – Can add a poll to new topics they create.
+* Trust – Automatically bypasses moderation.
+* Subscribe – Can sign up to receive email notifications about new topics and replies.
+* Announce – Can flag their own topics as Announcements. Announcements are displayed above the normal topics list. 
+* Tag – Can add tags to topics and replies.
+* Categorize – Can specify what categories a new topic belongs to.
+* Prioritize – Can set the priority number on a topic. The priority number determines where in the topic list the topic will appear. It is similar to pinning a topic, but allows a more fine-grain specification.
+
+The moderator functions are:
+* ModApprove – Gives access to the moderation interface. Can approve, reject or delete moderated topics and replies.
+* ModMove – Move any topic to a different forum.
+* ModSplit – Moderator can split a topic and its replies into different topics.
+* ModDelete – Can delete any topic or reply in the forum.
+* ModUser – Can view registered users’ forum profiles, specifically the Admin tab.
+* ModEdit – Can edit any topic or reply.
+* ModLock – Can lock any topic.
+* ModPin – Can pin any topic.
 

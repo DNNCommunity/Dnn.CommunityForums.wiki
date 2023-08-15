@@ -93,7 +93,7 @@ The moderator functions are:
 
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/167cd343-6998-4dff-8941-418cc49bfa87)
 
-* # Of Attachments – This number denotes the amount of attachments a user can put in a single post.
+* \# Of Attachments – This number denotes the amount of attachments a user can put in a single post.
 * Maximum Size – Limits, in Kilobytes (KB), the size of attachments.
 * Allowed Extensions – Different file types, separated by commas. Only images and .zip files are allowed by default.
 * Attachment Storage – Determine if you want to store uploaded attachments directly to the file system or store them inside the portal’s database. 

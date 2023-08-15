@@ -112,3 +112,7 @@ Storing attachments in the database is much more secure.
 
 * Auto Subscriptions – This menu lets you select roles to receive emails about new topics and posts automatically. This feature is only visible at the forum level, not on groups. 
 
+## Templates
+
+The [Templates](Templates) menu provides you with an interface to edit an existing template or add your own custom templates. Editing templates is for advanced users; however, to open one, simply click its name in the list.
+

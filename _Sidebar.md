@@ -16,4 +16,5 @@
 * [Forums Viewer](Complementary-Modules-‐-Forums-Viewer)
 
 # Addenda
-* [Database model]
+* [Database model](Database-model)
+* Dependencies(Dependencies)

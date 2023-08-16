@@ -1,14 +1,14 @@
 # Getting Started
 
-* [Installation]()
-* [Configuration]()
+* [Installation](Installation)
+* [Configuration](Configuration)
 
 # Advanced Features
 
 * [Friendly URLs](Friendly-URL-Settings)
 * [DNN Search Integration](/DNN-Search-with-Forums)
-* [Templates]()
-* [Tokens]()
+* [Templates](Templates)
+* [Tokens](Tokens)
 
 # Complementary Modules
 

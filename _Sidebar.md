@@ -1,3 +1,5 @@
+[Installation](Installation)
+
 [Configuration](Configuration)
 
     [Module Settings](Configuration - Additional Module Settings)

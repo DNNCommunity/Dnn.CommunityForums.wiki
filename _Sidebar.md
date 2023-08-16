@@ -8,7 +8,7 @@
 * [Forums](Forums)
 * [Email Notifications](Notifications)
 * Polls
-* [Tags](Configuration----Control-Panel#tags)
+* [Tags](Configuration-‐-Control-Panel#tags)
 * Categories
 * Attachments
 

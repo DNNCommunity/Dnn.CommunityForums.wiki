@@ -146,4 +146,13 @@ Tags are special keywords that can be applied to posts in order to help categori
 
 ## Categories
 
-Defining categories in the control panel allows you to further organize forum content. Categories should be words or short phrases that describe common themes or types of content on your forums. To create a new category, you simply enter the name in the text box, select which forum it will belong in (optional) and then click save.
+Defining categories in the control panel allows you to further organize forum content. Categories should be words or short phrases that describe common themes or types of content on your forums. To create a new category, you simply enter the name in the text box, select which forum it will belong in (optional) and then click save. 
+
+![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/690d0463-00ef-4913-b73b-4b85a084f1fa)
+
+Categories are similar to tags but allow another level of organization. After you have created categories, 
+when a new forum post is created, you can select which categories it belongs to. 
+
+![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/db02f202-4ed1-41ac-8ff3-8f4f8b81c799)
+
+Once topics have been created using the categories, you can filter the list of topics in a forum based on which categories they belong to. A single forum post can belong to multiple categories.

@@ -8,7 +8,7 @@
 * [Forums](Forums)
 * [Email Notifications](Notifications)
 * Polls
-* Tags
+* [Tags](Tags)
 * Categories
 * Attachments
 

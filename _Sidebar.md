@@ -13,4 +13,4 @@ DNN Search Integration
 # Complementary Modules
 
 * [What's New (RSS)](Complementary-Modules---Whats-New)
-* [Forums Viewer](Complementary-Modules---Forums-Viewer)
+* [Forums Viewer](Complementary-Modules-‐-Forums-Viewer)

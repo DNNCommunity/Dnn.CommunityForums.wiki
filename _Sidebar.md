@@ -9,7 +9,7 @@
 * [Email Notifications](Notifications)
 * Polls
 * [Tags](Configuration-‐-Control-Panel#tags)
-* Categories
+* [Categories](Configuration---Control-Panel#categories)
 * Attachments
 
 # Advanced Features

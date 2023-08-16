@@ -3,7 +3,7 @@
 * [Installation](Installation)
 * [Configuration](Configuration)
 
-# Features
+# Core Forum Features
 
 * [Forums](Forums)
 * [Email Notifications](Notifications)

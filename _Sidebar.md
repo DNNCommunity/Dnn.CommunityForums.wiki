@@ -2,6 +2,5 @@
 
 [Configuration](Configuration)
 
-    [Module Settings](Configuration-‐-Additional-Forums-Settings)
-
-    [Control Panel](Configuration---Control-Panel)
+[Module Settings](Configuration-‐-Additio* nal-Forums-Settings)
+* [Control Panel](Configuration-‐-Control-Panel)

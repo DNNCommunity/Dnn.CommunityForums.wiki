@@ -23,5 +23,5 @@ Using Tokens
 
 Complementary Modules
 * [DNN Community Forums Forums Viewer](Complementary-Modules---Forums-Viewer) - lets you place a (shadow) forums instance on one or more different DNN pages, with just the desired forums
-* [DNN Community Forums What's New](Complementary-Modules---What's-New) - lets you place a news feed (with RSS) of forums information on one or more different DNN pages
+* [DNN Community Forums What's New](Complementary-Modules-‐-What's-New) - lets you place a news feed (with RSS) of forums information on one or more different DNN pages
 

@@ -7,7 +7,7 @@ Some configuration options are "global" across the Forums instance on a page. Th
 
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/da4f848a-dab0-4721-9cff-12efe0004bb1)
 
-Visit the [module settings](Configuration - Additional Module Settings) wiki page for details.
+Visit the [module settings](Configuration---Additional-Module-Settings) wiki page for details.
 
 ## Control Panel
 

@@ -6,7 +6,7 @@ This is the official forums module for the [DNN CMS](https://dnncommunity.org/Ab
 
 [Configuration](Configuration)
     [Control Panel](Configuration---Control-Panel)
-    [Additional Forums Settings](Configuration---Additional-Module-Settings)
+    [Additional Forums Settings](Configuration---Module-Settings)
 
 [Templates](Templates)
 * [Forum View Template](Forum-View-Template)

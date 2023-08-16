@@ -3,6 +3,13 @@
 * [Installation]()
 * [Configuration]()
 
+# Advanced Features
+
+Friendly URLs
+DNN Search Integration
+Templates
+Tokens
+
 # Complementary Modules
 
 * [What's New (RSS)](Complementary-Modules---Whats-New)

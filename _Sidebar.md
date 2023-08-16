@@ -28,3 +28,6 @@
 # Addenda
 * [Database model](Database-model)
 * [Dependencies](Dependencies)
+
+# Troubleshooting
+* [Error Upgrading to 7.00.07](Error-Upgrading-to-Version-07.00.07)

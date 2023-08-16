@@ -3,7 +3,7 @@
 After the Forums module has been installed, you can perform various configuration tasks. 
 
 ## Module Settings
-Some configuration options are "global" across the Forums instance on a page. Those are maintained as part of the [module settings](Configuration/Additional Module Settings), much like with any other DNN module:
+Some configuration options are "global" across the Forums instance on a page. Those are maintained as part of the [module settings](Configuration---Module-Settings), much like with any other DNN module:
 
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/da4f848a-dab0-4721-9cff-12efe0004bb1)
 

@@ -5,8 +5,8 @@
 
 # Advanced Features
 
-[Friendly URLs](Friendly-URL-Settings)
-DNN Search Integration
+* [Friendly URLs](Friendly-URL-Settings)
+* [DNN Search Integration](/DNN-Search-with-Forums)
 * [Templates]()
 * [Tokens]()
 

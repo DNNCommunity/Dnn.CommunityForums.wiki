@@ -1,5 +1,9 @@
 # DNN Community Forums Dependencies
 
+The Community Forums module requires:
+
+* DNN version 09.09.00 or higher
+
 The Community Forums module loads external libraries:
 
 ## FontAwesome 4

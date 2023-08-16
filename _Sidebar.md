@@ -7,8 +7,8 @@
 
 Friendly URLs
 DNN Search Integration
-Templates
-Tokens
+* [Templates]()
+* [Tokens]()
 
 # Complementary Modules
 

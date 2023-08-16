@@ -9,7 +9,7 @@ There are no steps unique to this module to install it.  You're able to install 
 The primary one that you will be using is simply named `DNN Community Forums`.  
 
 The other two modules are companion modules that serve other complementary purposes:
-* [DNN Community Forums Forums Viewer](Complementary-Modules---Forums-Viewer) - lets you place a (shadow) forums instance on one or more different DNN pages, with just the desired forums
+* [DNN Community Forums Forums Viewer](Complementary-Modules-‐-Forums-Viewer) - lets you place a (shadow) forums instance on one or more different DNN pages, with just the desired forums
 * [DNN Community Forums What's New](Complementary-Modules---What's-New) - lets you place a news feed (with RSS) of forums information on one or more different DNN pages
 
 ### Getting Started  

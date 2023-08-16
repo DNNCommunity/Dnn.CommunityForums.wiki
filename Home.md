@@ -9,6 +9,7 @@ Installation & Configuration
 [Configuration](Configuration)
 * [Control Panel](Configuration---Control-Panel)
 * [Additional Forums Settings](Configuration---Module-Settings)
+* [Friendly URLs](Friendly-URL-Settings)
 
 Using Templates
 

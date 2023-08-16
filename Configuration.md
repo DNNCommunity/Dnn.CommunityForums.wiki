@@ -16,4 +16,4 @@ Other configuration options, many of which are specific to each forum (or forum 
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/7c21348d-609f-4033-a28e-2277cd457482)
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/3d2db171-1307-419e-b60e-31b1aeb99600)
 
-Visit the [control panel](Congiruation/Control Panel) wiki page for details.
+Visit the [control panel](Configuration---Control-Panel) wiki page for details.

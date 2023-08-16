@@ -2,13 +2,19 @@
 
 ## How to Install  
 
-There are no steps unique to this module to install it.  You're able to install this module the same way you'd install any other module in DNN.  
+There are no steps unique to this module to install it.  You're able to install this module the same way you'd install any other module in DNN. Once installed you will see three extensions:
+![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/3cfb95b5-d6eb-49ef-b318-d8868c903cc8)
+
+The primary one that you should be using is simply named `DNN Community Forums`.  
+The other two modules are companion modules that serve other complementary purposes:
+* DNN Community Forums Forums Viewer - lets you place a (shadow) forums instance on one or more different DNN pages, with just the desired forums
+* DNN Community Forums What's New - lets you place a news feed (with RSS) of forums information on one or more different DNN pages
 
 ### Getting Started  
 
 When using this module, it's important to know that it can be set-up in numerous ways.  To make your initial experience easier, there is a wizard that will pre-configure the module for you with the most common settings, as well as adding some starter modules for you to use (or not).  
 
-1. There are 3 modules that you'll find installed.  The primary one that you should be using is simply named `DNN Community Forums`.  The other two modules are companion modules that serve other complimentary purposes.  
+1. There are 3 modules that you'll find installed. 
 
 2. When you add the `Community Forums` module to the page, it will show you a welcome message.  
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/313b3aba-b159-4408-8332-04ba8441b0cf)

@@ -3,8 +3,14 @@
 * [Installation](Installation)
 * [Configuration](Configuration)
 
+# Core Forum Features
+
+* [Forums](Forums)
+* [Email Notifications](Notifications)
+
 # Advanced Features
 
+* [Moderation](Moderation)
 * [Friendly URLs](Friendly-URL-Settings)
 * [DNN Search Integration](/DNN-Search-with-Forums)
 * [Templates](Templates)

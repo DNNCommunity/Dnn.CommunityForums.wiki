@@ -7,6 +7,10 @@
 
 * [Forums](Forums)
 * [Email Notifications](Notifications)
+* Polls
+* Tags
+* Categories
+* Attachments
 
 # Advanced Features
 

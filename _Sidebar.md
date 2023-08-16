@@ -17,4 +17,4 @@
 
 # Addenda
 * [Database model](Database-model)
-* Dependencies(Dependencies)
+* [Dependencies](Dependencies)

@@ -1,5 +1,5 @@
 # DNN Community Forums
-![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/5c7c4a37-5b1a-425c-9310-f215abee8c88)
+![image](https://raw.githubusercontent.com/DNNCommunity/Dnn.CommunityForums/dev/Dnn.CommunityForums/images/Branding/Logo/DNN-Community-Forums-Logo-Horizontal.png)
 
 This is the official forums module for the [DNN CMS](https://dnncommunity.org/About-DNN) Community.  You'll find it in use on the [Official DNN Website](https://dnncommunity.org/Forums). The forums module has been built and continues to be maintained with the goal of providing the many contemporary tools a forum-based community might need.  
 

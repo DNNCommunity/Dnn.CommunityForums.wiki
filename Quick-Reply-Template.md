@@ -12,20 +12,20 @@
 
 `[RESX:Body]`
 
-`[RESX:Bold]`
-`[RESX:BoldDesc]`
+`[RESX:Bold]` - "B"
+`[RESX:BoldDesc]` - "Make text bold" 
 
-`[RESX:Italics]`
-`[RESX:ItalicsDesc]`
+`[RESX:Italics]` - "I"
+`[RESX:ItalicsDesc]` - "Make text italics"
 
-`[RESX:Underline]`
-`[RESX:UnderlineDesc]`
+`[RESX:Underline]` - "U"
+`[RESX:UnderlineDesc]` - "Underline text"
 
-`[RESX:Quote]`
-`[RESX:QuoteDesc]`
+`[RESX:Quote]` - "Quote"
+`[RESX:QuoteDesc]`- Quote display:[quote]...[/quote]
 
-`[RESX:Image]`
-`[RESX:ImageDesc]`
+`[RESX:Image]` - "Image"
+`[RESX:ImageDesc]` - Image display:[img]image[/img]
 
-`[RESX:Code]`
-`[RESX:CodeDesc]`
+`[RESX:Code]` - "Code"
+`[RESX:CodeDesc]` - "Code display:[code]code[/code]"

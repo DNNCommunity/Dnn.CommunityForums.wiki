@@ -19,6 +19,7 @@
 |[[AF:CONTROL:PRINTER]([AF_CONTROL_PRINTER)]|A small printer icon that links to a printer friendly display.|[Topic View Template](Topic-View-Template), [Topics View Template](Topics-View-Template)|
 |[[AF:CONTROL:TAGS]([AF_CONTROL_TAGS)[/AF:CONTROL:TAGS](_AF_CONTROL_TAGS)]|The beginning and end of the tag display section.|[Topic View Template](Topic-View-Template)|
 |[[AF:CONTROL:TOGGLESUBSCRIBE]([AF_CONTROL_TOGGLESUBSCRIBE)]|The button used to change subscription status.|[Forum View Template](Forum-View-Template)|
+|[[AF:CONTROL:GROUPTOGGLE]([AF_CONTROL_GROUPTOGGLE)]|Show/Hide a group of controls in the UI.|[Quick Reply Template](Quick-Reply-Template)|
 |[[AF:ICONLINK:LASTREAD]([AF_ICONLINK_LASTREAD)]|Small arrow used to go to the last read post.|[Topics View Template](Topics-View-Template)|
 |[[AF:ICONLINK:LASTREPLY]([AF_ICONLINK_LASTREPLY)]|Small arrow used to go to the last reply in the topic.|[Topics View Template](Topics-View-Template)|
 |[[AF:PROFILE:PMLINK]([AF_PROFILE_PMLINK)]|Links to the private messaging module specified in the settings.|[Topic View Template](Topic-View-Template)|

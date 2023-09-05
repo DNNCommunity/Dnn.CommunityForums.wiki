@@ -30,7 +30,7 @@
 |[[ANNOUNCEMENTS]([ANNOUNCEMENTS)[/ANNOUNCEMENTS](_ANNOUNCEMENTS)]|This indicates the beginning and end of the announcements section.|[Topics View Template](Topics-View-Template)|
 |[[ATTACHMENTS]([ATTACHMENTS)]|Displays the attachments included with a post.|[Topic View Template](Topic-View-Template)|
 |[[BANNER]([BANNER)]|Inserts a banner add.|[Topic View Template](Topic-View-Template)|
-|[[BODY]([BODY)]|Inserts the body of a post.|[Email Template](Email-Template)|
+|[[BODY]([BODY)]|Inserts the body of a post.|[Email Template](Email-Template),[Quick Reply Template](Quick-Reply-Template)|
 |[[BODYTITLE]([BODYTITLE)]|Displays the body of a post without HTML to be used within HTML for title attributes.|[Topics View Template](Topics-View-Template)|
 |[[BREADCRUMB]([BREADCRUMB)]|The breadcrumb style forum navigation bar.|[Forum View Template](Forum-View-Template)|
 |[[COMMENTS]([COMMENTS)]|For moderation emails, the reason for the not approving the post.| [Email Template](Email-Template)|
@@ -94,6 +94,29 @@
 |[[REPLIES]([REPLIES)]|The number of replies a topic has had.|[Topics View Template](Topics-View-Template)|
 |[[REPLY]([REPLY)[/REPLY](_REPLY)]|This indicates the beginning and end of the replies section.|[Topic View Template](Topic-View-Template)|
 |[[REPLYCOUNT]([REPLYCOUNT)]|The number of replies a topic has had.|[Topic View Template](Topic-View-Template)|
+
+
+|[[RESX:FORUMHEADER]([RESX_FORUMHEADER)]|Value used to display the system defined header name for the Forum Column. The default value is "Forum".|[Forum View Template](Forum-View-Template)|
+
+|[[RESX:Bold]([RESX_Bold)]|Used to display "bold" UI element. The default value is "B".|[Quick Reply Template](Quick-Reply-Template) (New in 08.00.00)|
+|[[RESX:BoldDesc]([RESX_BoldDesc)]|Displayed when hovering over the "bold" UI element. The default value is "Make Text Bold".|[Quick Reply Template](Quick-Reply-Template) (New in 08.00.00)|
+
+|[[RESX:Italics]([RESX_Italics)]|Used to display "italics" UI editor element. The default value is "B".|[Quick Reply Template](Quick-Reply-Template) (New in 08.00.00)|
+|[[RESX:ItalicsDesc]([RESX_ItalicsDesc)]|Displayed when hovering over the "italics" UI editor element. The default value is "Make Text Bold".|[Quick Reply Template](Quick-Reply-Template) (New in 08.00.00)|
+
+|[[RESX:Underline]([RESX_Underline)]|Used to display "underline" UI editor element. The default value is "B".|[Quick Reply Template](Quick-Reply-Template) (New in 08.00.00)|
+|[[RESX:UnderlineDesc]([RESX_UnderlineDesc)]|Displayed when hovering over the "underline" UI editor element. The default value is "Make Text Bold".|[Quick Reply Template](Quick-Reply-Template) (New in 08.00.00)|
+
+|[[RESX:Quote]([RESX_Quote)]|Used to display "quote" UI editor element. The default value is "B".|[Quick Reply Template](Quick-Reply-Template) (New in 08.00.00)|
+|[[RESX:QuoteDesc]([RESX_QuoteDesc)]|Displayed when hovering over the "quote" UI editor element. The default value is "Make Text Bold".|[Quick Reply Template](Quick-Reply-Template) (New in 08.00.00)|
+
+|[[RESX:Code]([RESX_Code)]|Used to display "code" UI editor element. The default value is "B".|[Quick Reply Template](Quick-Reply-Template) (New in 08.00.00)|
+|[[RESX:CodeDesc]([RESX_CodeDesc)]|Displayed when hovering over the "code" UI editor element. The default value is "Make Text Bold".|[Quick Reply Template](Quick-Reply-Template) (New in 08.00.00)|
+
+|[[RESX:Image]([RESX_Image)]|Used to display "image" UI editor element. The default value is "B".|[Quick Reply Template](Quick-Reply-Template) (New in 08.00.00)|
+|[[RESX:ImageDesc]([RESX_ImageDesc)]|Displayed when hovering over the "image" UI editor element. The default value is "Make Text Bold".|[Quick Reply Template](Quick-Reply-Template) (New in 08.00.00)|
+
+
 |[[ROLES:ROLE1;ROLE2]([ROLES_ROLE1;ROLE2)]|Displays the role to which the author may belong. For example, {"[ROLES:Administrators;Registered Users](ROLES_Administrators;Registered-Users)"}|[Topic View Template](Topic-View-Template)|
 |[[ROWCSS]([ROWCSS)]|Displays the appropriate CSS for alternating rows.|[Topics View Template](Topics-View-Template)|
 |[[SIGNATURE]([SIGNATURE)]|The user’s signature.|[Topic View Template](Topic-View-Template)|
@@ -102,6 +125,7 @@
 |[[STARTEDBY]([STARTEDBY)]|The user who started the post.|[Topics View Template](Topics-View-Template)|
 |[[STATISTICS]([STATISTICS)]|Forum statistics.|[Forum View Template](Forum-View-Template)|
 |[[STATUS]([STATUS)]|The status of a topic.|[Topics View Template](Topics-View-Template)|
+|[[SUBJECT]([SUBJECT)]|The subject of the topic.|[Topic View Template](Topic-View-Template), [Topics View Template](Topics-View-Template), [Email Template](Email-Template),[Quick Reply Template](Quick-Reply-Template) (New in 08.00.00)|
 |[[SUBSCRIBEDFORUM]([SUBSCRIBEDFORUM)]|Inserts the words 'Subscribed Forum'. (New in 07.00.05) |[Email Template](Email-Template)|
 |[[SUBSCRIBEDFORUMNAME]([SUBSCRIBEDFORUMNAME)]|Inserts 'Subscribed Forum {forumname}'. (New in 07.00.05) |[Email Template](Email-Template)|
 |[[SUBSCRIBEDFORUMORTOPICSUBJECTFORUMNAME]([SUBSCRIBEDFORUMORTOPICSUBJECTFORUMNAME)]|"Topic {subject} on Subscribed Forum {forumname}" (if a forum subscriber) or "Subscribed Topic {subject} on Forum {forumname}" (if a topic subscriber). (New in 07.00.07)|[Email Template](Email-Template)|
@@ -109,7 +133,7 @@
 |[[SUBSCRIBEDTOPICSUBJECT]([SUBSCRIBEDTOPICSUBJECT)]|Inserts 'Subscribed Topic {subject}'. (New in 07.00.05) |[Email Template](Email-Template)|
 |[[SUBSCRIBEDTOPICFORUMNAME]([SUBSCRIBEDTOPICFORUMNAME)]|Inserts 'Subscribed Topic {subject} on Forum {forumname}'. (New in 07.00.05) |[Email Template](Email-Template)|
 |[[SUBFORUMS]([SUBFORUMS)[/SUBFORUMS](_SUBFORUMS)]|This indicates the beginning and end of the sub forums section.|[Forum View Template](Forum-View-Template), [Topics View Template](Topics-View-Template)|
-|[[SUBJECT]([SUBJECT)]|The subject of the topic.|[Topic View Template](Topic-View-Template), [Topics View Template](Topics-View-Template), [Email Template](Email-Template)|
+
 |[[TABID]([TABID)]|The id of the current tab.|[Forum View Template](Forum-View-Template)|
 |[[TEMPLATE:TOOLBAR]([TEMPLATE_TOOLBAR)]|The template used for the toolbar.|[Forum View Template](Forum-View-Template)|
 |[[TOOLBAR]([TOOLBAR)]|The toolbar that has links to profiles, the control panel, etc.|[Forum View Template](Forum-View-Template), [Topic View Template](Topic-View-Template), [Topics View Template](Topics-View-Template)|
@@ -120,10 +144,10 @@
 |[[TOPICURL]([TOPICURL)]|The direct link to a topic.|[Topics View Template](Topics-View-Template)|
 |[[TOTALREPLIES]([TOTALREPLIES)]|The total number of replies in a forum.|[Forum View Template](Forum-View-Template)|
 |[[TOTALTOPICS]([TOTALTOPICS)]|The total number of topics in a forum.|[Forum View Template](Forum-View-Template)|
-|[[TRESX:FORUMHEADER]([TRESX_FORUMHEADER)]|Value used to dsiplay the system defined header name for the Forum Column. The default value is "Forum".|[Forum View Template](Forum-View-Template)|
+|[[RESX:FORUMHEADER]([RESX_FORUMHEADER)]|Value used to display the system defined header name for the Forum Column. The default value is "Forum".|[Forum View Template](Forum-View-Template)|
 |[[USERCAPTION]([USERCAPTION)]|The caption for a user.|[Topic View Template](Topic-View-Template)|
 |[[USERID]([USERID)]|The user’s id number.|[Forum View Template](Forum-View-Template), [Topic View Template](Topic-View-Template)|
-|[[USERNAME]([USERNAME)]|The username.|[Topic View Template](Topic-View-Template)|
+|[[USERNAME]([USERNAME)]|The username.|[Topic View Template](Topic-View-Template),[Quick Reply Template](Quick-Reply-Template) (New in 08.00.00)|
 |[[USERSTATUS]([USERSTATUS)]|Shows if a user is online or offline.|[Topic View Template](Topic-View-Template)|
 |[[VIEWCOUNT]([VIEWCOUNT)]|The number of view a topic has had.|[Topic View Template](Topic-View-Template)|
 |[[VIEWS]([VIEWS)]|The number of views a topic has had.|[Topics View Template](Topics-View-Template)|

@@ -25,6 +25,8 @@ When you are done testing, copy the templates to a "custom template" using the t
 
 [PostInfo Template](PostInfo-Template)
 
+[Quick Reply Template](Quick-Reply-Template) (new in 08.00.00)
+
 [Reply Form Template](Reply-Form-Template)
 
 [System Template](System-Template)

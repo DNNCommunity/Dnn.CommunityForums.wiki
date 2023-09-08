@@ -1,3 +1,14 @@
+
+***
+
+## Note for older versions of the Community Forums
+If you have previously installed the Community Forums module--and its URL rewriter in order to use friendly URLs--that process inserted the attribute <em>runAllManagedModulesForAllRequests="true"</em> into the &lt;configuration&gt;&lt;system.webServer&gt;&lt;modules&gt; tag in web.config. 
+Per <a href="https://learn.microsoft.com/en-us/iis/configuration/system.webserver/modules/" target="_blank">Microsoft documentation</a>, this attribute is obsolete if you are running IIS 7 (plus a patch), or IIS 8+. 
+Since you <em>may</em> have other modules that require it, we have chosen to <strong>NOT</strong> remove it automatically. 
+If you have no other modules that require it, you many remove it manually.
+
+***
+
 ## Friendly URL Settings in the DNN Community Forums module
 If you are using the DNN Community Forums module, you will want to enable friendly URLs to enhance the user experience for your website as well as improve your SEO.
 
@@ -20,15 +31,6 @@ You will also have options to enable/disable the rewriter (in other words, it ca
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/2bd9372d-8a73-430c-80a9-e1c8145da05c)
 Once you enable the rewriter, remember to click 'Update' to activate the module settings.
 
-***
-
-## Note for older versions of the Community Forums
-If you have previously installed the Community Forums module--and its URL rewriter in order to use friendly URLs--that process inserted the attribute <em>runAllManagedModulesForAllRequests="true"</em> into the &lt;configuration&gt;&lt;system.webServer&gt;&lt;modules&gt; tag in web.config. 
-Per <a href="https://learn.microsoft.com/en-us/iis/configuration/system.webserver/modules/" target="_blank">Microsoft documentation</a>, this attribute is obsolete if you are running IIS 7 (plus a patch), or IIS 8+. 
-Since you <em>may</em> have other modules that require it, we have chosen to <strong>NOT</strong> remove it automatically. 
-If you have no other modules that require it, you many remove it manually.
-
-***
 
 There are several path values that can be used with the rewriter, these are defaulted when you first install the Forums module:
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/f2ad1bf5-295b-4f92-8548-b556de83caba)

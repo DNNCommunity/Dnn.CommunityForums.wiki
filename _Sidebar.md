@@ -2,6 +2,7 @@
 
 * [Installation](Installation)
 * [Configuration](Configuration)
+* [Get in Touch](Get in Touch)
 
 # Core Forum Features
 

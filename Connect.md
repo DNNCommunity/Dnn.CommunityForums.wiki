@@ -1,2 +1,2 @@
 # Get in touch!
-## How to get in touch with us and stay up to date
+## How to stay up to date on Module developments

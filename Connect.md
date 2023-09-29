@@ -1,5 +1,5 @@
-# Connect with the team!
-## How to stay up to date on Module developments and provide feedback
+# How to stay up to date on Module development?
+## Connect with the team and provide feedback
 
 We would like to get in touch with as many users of the Community Forms Module as possible for feedback and announcements.
 

@@ -5,6 +5,10 @@ Since version 08.00.00 Themes are located in the "Themes" folder.
 A Theme is essentially a folder containing all files for that Theme.
 The rendered HTML is generated from the files in the Templates folder
 
+### Create your own THeme
+When you base your theme off a Theme that comes with the Module, make sure you copy the Theme folder.
+If you edit the existing Theme, your changes will be overwritten when the module gets updated.
+
 ### Community Forums's Stylesheets Load order:   
 **/DesktopModules/ActiveForums/module.css**  
 General Module Stylesheet.  

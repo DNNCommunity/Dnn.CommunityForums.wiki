@@ -19,6 +19,7 @@
 * [Friendly URLs](Friendly-URL-Settings)
 * [DNN Search Integration](/DNN-Search-with-Forums)
 * [Templates](Templates)
+* [Theme creation](Using-&-creating-Themes)
 * [Tokens](Tokens)
 
 # Complementary Modules

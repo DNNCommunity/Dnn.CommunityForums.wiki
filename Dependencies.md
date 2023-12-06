@@ -6,13 +6,14 @@ The Community Forums module requires:
 
 The Community Forums module loads external libraries:
 
-## FontAwesome 4
+## FontAwesome 4.7
 Is used for the edit icons etc.
-As of version 8 of the module this dependency is loaded using the DNN Client Resource Management.
+As of version 8 of the module this dependency is installed to `~/DesktopModules/ActiveForums/Resources` and loaded using the DNN Client Resource Management APIs from code.
 
+If you have a CSS Include tag, like this, you no longer need it:
 `<dnn:DnnCssInclude runat="server" FilePath="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" Priority="10" Name="fontawesome" Version="4.7.0" />`
 
-This allows a DNN Theme developer to overrule this and load a newer version of FontAwesome instead.
+If you do want to use a different version of FontAwesome, you can add your own tag and load a different version of FontAwesome instead.
 
 Example:
 

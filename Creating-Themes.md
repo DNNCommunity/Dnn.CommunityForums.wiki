@@ -36,11 +36,11 @@ General Module Stylesheet.
 >Legacy (pre v8) Themes should probably load this file by adding this at the top of it's theme.CSS  
 >*@import url(../_legacy-module.css);*
 
-**/DesktopModules/ActiveForums/themes/themes.css**  
+**/DesktopModules/ActiveForums/themes/themes{.min}.css**  
 Here you can add CSS for all Themes, this file is created on install of the module but not overwritten on upgrade.
 
-**DesktopModules/ActiveForums/themes/<currenttheme>/theme.css**  
+**DesktopModules/ActiveForums/themes/<<currenttheme>>/theme{.min}.css**  
 CSS for your theme 
 
-**DesktopModules/ActiveForums/themes/<currenttheme>/custom/theme.css**  
+**DesktopModules/ActiveForums/themes/<<currenttheme>>/custom/theme{.min}.css**  
 You can use this file to overrule the CSS of an existing Theme

@@ -17,7 +17,7 @@
 
 * [Moderation](Moderation)
 * [Friendly URLs](Friendly-URL-Settings)
-* [DNN Search Integration](/DNN-Search-with-Forums)
+* [DNN Search Integration](DNN-Search-with-Forums)
 * [Templates](Templates)
 * [Theme creation](Creating-Themes)
 * [Tokens](Tokens)

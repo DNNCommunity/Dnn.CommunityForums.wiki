@@ -8,5 +8,5 @@ _Also, to take advantage of the incremental search crawling feature in DNN, set 
 * If you are using the soft-delete behavior in Community Forums, searches are now incrementally performed based on content update date including marking deleted content as inactive in the search meta data. Otherwise, full rebuild is done at each scheduled search crawler interval.
 * If you utilize tags within Community Forums, these will be included in the search metadata.
 * View permissions from the forum's security settings are included in the search metadata, so only authorized forum topic viewers should see topics within search results.
-* NOTE: In search results, the "source" display name comes from Module's display name, e.g. "Active Forums". If you want to override this, add an entry to ~/DesktopModules/Admin/SearchResults/App_LocalResources/SearchableModules.resx for the Module_[MODULENAME].text, e.g., Community Forums
+* NOTE: In search results, the "source" display name comes from Module's display name, e.g. "Active Forums". If you want to override this, add an entry to ~/DesktopModules/Admin/SearchResults/App_LocalResources/SearchableModules.resx for the Module_[MODULENAME].text, e.g., Community Forums.
 _A possible future enhancement might be to write this entry or to perhaps change the module definition ..._

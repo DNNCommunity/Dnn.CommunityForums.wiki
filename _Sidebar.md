@@ -26,8 +26,9 @@
 
 * [What's New (RSS)](Complementary-Modules-‐-What's-New)
 * [Forums Viewer](Complementary-Modules-‐-Forums-Viewer)
-# Testing
-* [Release Testing]
+
+# Checklists
+* [Release Testing](Checklist:-Release-Testing)
 
 # Addenda
 * [Database model](Database-model)

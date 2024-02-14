@@ -28,7 +28,7 @@
 * [Forums Viewer](Complementary-Modules-‐-Forums-Viewer)
 
 # Checklists
-* [Release Testing](Checklist\:-Release-Testing)
+* [Release Testing](Release-Testing-Checklist)
 
 # Addenda
 * [Database model](Database-model)

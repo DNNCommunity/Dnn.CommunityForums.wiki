@@ -13,13 +13,15 @@ Items to be tested prior to releasing a major version.
 
 ## Basic Forum Features
 1. Test user can post a new topic
-2. Test user can reply to an existing topic
-3. Verify topics/replies counts are updated
-4. Subscribe to forum, change to test user and post a topic; verify email sent
-5. Verify subscriber counts are updated
-6. Able to 'like' a topic; updates 'like' counts
-7. 'My topics', 'Active Topics', etc. display topics
+2. Test user can reply to an existing topic using “add reply”
+3. Test user can add a reply using “quick reply”
+4. Verify topics/replies counts are updated
+5. Subscribe to forum, change to test user and post a topic; verify email sent
+6. Verify subscriber counts are updated
+7. Able to 'like' a topic; updates 'like' counts
+8. 'My topics', 'Active Topics', etc. displays appropriate topics
  
 ## Advanced Forum Features
 1. Moderator/Admin able to move a topic to a different forum
 2. Enable moderation on a forum, post as a test user, and administrator can moderate 
+3. Test flood control by enabling  in module settings and posting successive topics as a test user 

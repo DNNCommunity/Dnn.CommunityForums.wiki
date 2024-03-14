@@ -17,11 +17,20 @@ Items to be tested prior to releasing a major version.
 3. Test user can add a reply using “quick reply”
 4. Verify topics/replies counts are updated
 5. Subscribe to forum, change to test user and post a topic; verify email sent
-6. Verify subscriber counts are updated
-7. Able to 'like' a topic; updates 'like' counts
-8. 'My topics', 'Active Topics', etc. displays appropriate topics
+6. Subscribe to topic while adding it, change to test user and reply to it; verify email sent
+7. Verify subscriber counts are updated
+8. Able to 'like' a topic; updates 'like' counts
+9. 'My topics', 'Active Topics', etc. displays appropriate topics
  
 ## Advanced Forum Features
 1. Moderator/Admin able to move a topic to a different forum
 2. Enable moderation on a forum, post as a test user, and administrator can moderate 
-3. Test flood control by enabling  in module settings and posting successive topics as a test user 
+3. Test flood control by enabling in module settings and posting successive topics as a test user 
+
+## Viewer Module
+1. Add viewer to a different page and configure it
+2. Verify that it properly shows content
+
+## What's New Module
+1. Add to a different page and configure it
+2. Verify that it properly shows content

@@ -30,56 +30,56 @@
 |[[ANNOUNCEMENTS]([ANNOUNCEMENTS)[/ANNOUNCEMENTS](_ANNOUNCEMENTS)]|This indicates the beginning and end of the announcements section.|[TopicsView](Topics-View-Template)|
 |[[ATTACHMENTS]([ATTACHMENTS)]|Displays the attachments included with a post.|[TopicView](Topic-View-Template)|
 |[[BANNER]([BANNER)]|Inserts a banner add.|[TopicView](Topic-View-Template)|
-|[[BODY]([BODY)]|Inserts the body of a post.|[Email](Email-Template),[QuickReply](Quick-Reply-Template)|
+|[[BODY]([BODY)]|Inserts the body of a post.|[SubscribedEmail](Email-Template),[QuickReply](Quick-Reply-Template)|
 |[[BODYTITLE]([BODYTITLE)]|Displays the body of a post without HTML to be used within HTML for title attributes.|[TopicsView](Topics-View-Template)|
 |[[BREADCRUMB]([BREADCRUMB)]|The breadcrumb style forum navigation bar.|[ForumView](Forum-View-Template)|
-|[[COMMENTS]([COMMENTS)]|For moderation emails, the reason for the not approving the post.| [Email](Email-Template)|
+|[[COMMENTS]([COMMENTS)]|For moderation emails, the reason for the not approving the post.| [SubscribedEmail](Email-Template)|
 |[[DATECREATED]([DATECREATED)]|The date the post was created.|[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
-|[[DISPLAYNAME]([DISPLAYNAME)]|The display name of the users.|[ForumView](Forum-View-Template), [Email](Email-Template)|
-|[[FIRSTNAME]([FIRSTNAME)]|The first name of the users.|[Email](Email-Template)|
+|[[DISPLAYNAME]([DISPLAYNAME)]|The display name of the users.|[ForumView](Forum-View-Template), [SubscribedEmail](Email-Template)|
+|[[FIRSTNAME]([FIRSTNAME)]|The first name of the users.|[SubscribedEmail](Email-Template)|
 |[[FORUMDESCRIPTION]([FORUMDESCRIPTION)]|The description of each forum.|[ForumView](Forum-View-Template)|
 |[[FORUMGROUPLINK]([FORUMGROUPLINK)]|The link to the forum group.|[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
 |[[FORUMICON]([FORUMICON)]|The icon next to the forum name (indicates read entries).|[ForumView](Forum-View-Template)|
 |[[FORUMICONCSS]([FORUMICON)]|FontAwsome icon next to the forum name (indicates read entries).|[ForumView](Forum-View-Template)|
 |[[FORUMICONSM]([FORUMICONSM)]|A smaller forum icon.|[ForumView](Forum-View-Template)|
-|[[FORUMLINK]([FORUMLINK)]|The hyperlink to the forum. For a text URL, use [[FORUMURL]([FORUMURL)]|[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template), [Email](Email-Template)|
+|[[FORUMLINK]([FORUMLINK)]|The hyperlink to the forum. For a text URL, use [[FORUMURL]([FORUMURL)]|[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template), [SubscribedEmail](Email-Template)|
 |[[FORUMMAINLINK]([FORUMMAINLINK)]|The link to the main forum view.|[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
-|[[FORUMNAME]([FORUMNAME)]|The name of the forum.|[ForumView](Forum-View-Template), [TopicView](Topic-View-Template), [TopicsView](Topics-View-Template), [Email](Email-Template)|
+|[[FORUMNAME]([FORUMNAME)]|The name of the forum.|[ForumView](Forum-View-Template), [TopicView](Topic-View-Template), [TopicsView](Topics-View-Template), [SubscribedEmail](Email-Template)|
 |[[FORUMS]([FORUMS)[/FORUMS](_FORUMS)]|This indicates the beginning and end of the forums section.|[ForumView](Forum-View-Template)|
 |[[FORUMSUBSCRIBE]([FORUMSUBSCRIBE)]|The button used to subscribe to a forum.|[TopicsView](Topics-View-Template)|
 |[[FORUMSUBSCRIBERCOUNT]([FORUMSUBSCRIBERCOUNT)]|Shows number of subscribers to a forum (new in 07.00.10)|[ForumView](Forum-View-Template), [TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
-|[[FORUMURL]([FORUMURL)]|The link to the forum as text. For a hyperlink to the forum, use [[FORUMLINK]([FORUMLINK)].|[Email](Email-Template)|
-|[[FULLNAME]([FULLNAME)]|The full name of the users.| [Email](Email-Template)|
+|[[FORUMURL]([FORUMURL)]|The link to the forum as text. For a hyperlink to the forum, use [[FORUMLINK]([FORUMLINK)].|[SubscribedEmail](Email-Template)|
+|[[FULLNAME]([FULLNAME)]|The full name of the users.| [SubscribedEmail](Email-Template)|
 |[[GROUP]([GROUP)[/GROUP](_GROUP)]|This indicates the beginning and end of the group display section.|[ForumView](Forum-View-Template)|
 |[[GROUPCOLLAPSE]([GROUPCOLLAPSE)]|The small arrows used to collapse the view of a forum group.|[ForumView](Forum-View-Template)|
-|[[GROUPNAME]([GROUPNAME)]|The name of a forum group.|[ForumView](Forum-View-Template), [TopicView](Topic-View-Template), [TopicsView](Topics-View-Template), [Email](Email-Template)|
+|[[GROUPNAME]([GROUPNAME)]|The name of a forum group.|[ForumView](Forum-View-Template), [TopicView](Topic-View-Template), [TopicsView](Topics-View-Template), [SubscribedEmail](Email-Template)|
 |[[GROUPSECTION]([GROUPSECTION)[/GROUPSECTION](_GROUPSECTION)]|This indicates the beginning and end of a forum group section.|[ForumView](Forum-View-Template)|
-|[[HYPERLINK]([HYPERLINK)]|A hyperlink to the topic. Same as [[LINK]([LINK)]|[Email](Email-Template)|
+|[[HYPERLINK]([HYPERLINK)]|A hyperlink to the topic. Same as [[LINK]([LINK)]|[SubscribedEmail](Email-Template)|
 |[[INTERESTS]([INTERESTS)]|The user’s interests.|[TopicView](Topic-View-Template)|
 |[[JUMPTO]([JUMPTO)]|A small drop down list of the forums, allowing fast navigation.|[ForumView](Forum-View-Template), [TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
-|[[LASTNAME]([LASTNAME)]|The last name of the users.| [Email](Email-Template)|
+|[[LASTNAME]([LASTNAME)]|The last name of the users.| [SubscribedEmail](Email-Template)|
 |[[LASTPOST]([LASTPOST)[/LASTPOST](_LASTPOST)]|This indicates the start and end of the last post section.|[ForumView](Forum-View-Template), [TopicsView](Topics-View-Template)|
 |[[LASTPOSTDATE]([LASTPOSTDATE)]|The date of the latest post.|[ForumView](Forum-View-Template), [TopicsView](Topics-View-Template)|
 |[[LASTPOSTDISPLAYNAME]([LASTPOSTDISPLAYNAME)]|The user who made the last post.|[TopicsView](Topics-View-Template)|
 |[[LASTPOSTSUBJECT:XX]([LASTPOSTSUBJECT_XX)]|The title of the latest topic. Replace XX with the number of characters you want to display.|[ForumView](Forum-View-Template)|
-|[[LINK]([LINK)]|A hyperlink to the topic. Same as [[HYPERLINK]([HYPERLINK)]. For URL as text, use [[LINKURL]([LINKURL)]|[Email](Email-Template)|
-|[[LINKURL]([LINKURL)]|The URL for the topic as text. For hyperlink, use [[LINK]([LINK)] |[Email](Email-Template)|
+|[[LINK]([LINK)]|A hyperlink to the topic. Same as [[HYPERLINK]([HYPERLINK)]. For URL as text, use [[LINKURL]([LINKURL)]|[SubscribedEmail](Email-Template)|
+|[[LINKURL]([LINKURL)]|The URL for the topic as text. For hyperlink, use [[LINK]([LINK)] |[SubscribedEmail](Email-Template)|
 |[[LOCATION]([LOCATION)]|The user’s location.|[TopicView](Topic-View-Template)|
 |[[MEMBERSINCE]([MEMBERSINCE)]|The date when the user registered their account.|[TopicView](Topic-View-Template)|
 |[[MINISEARCH]([MINISEARCH)]|The small search box.|[TopicsView](Topics-View-Template)|
 |[[MODIPADDRESS]([MODIPADDRESS)]|The IP address of the user. Only visible by moderators.|[TopicView](Topic-View-Template)|
 |[[MODULEID]([MODULEID)]|The id of the module.|[ForumView](Forum-View-Template)|
-|[[NEWPOST]([NEWPOST)]|If a new posting (not a reply), inserts 'a new post'. For replies, use [[NEWREPLY]([NEWREPLY)]. For either, use [[NEWPOST]([NEWPOST)][[NEWREPLY]([NEWREPLY)] and the correct one will be substituted. (New in 07.00.05)|[Email](Email-Template)|
-|[[NEWREPLY]([NEWREPLY)]|If a reply, inserts 'a new reply'. For new posts, use [[NEWPOST]([NEWPOST)]. For either, use [[NEWPOST]([NEWPOST)][[NEWREPLY]([NEWREPLY)] and the correct one will be substituted. (New in 07.00.05)|[Email](Email-Template)|
+|[[NEWPOST]([NEWPOST)]|If a new posting (not a reply), inserts 'a new post'. For replies, use [[NEWREPLY]([NEWREPLY)]. For either, use [[NEWPOST]([NEWPOST)][[NEWREPLY]([NEWREPLY)] and the correct one will be substituted. (New in 07.00.05)|[SubscribedEmail](Email-Template)|
+|[[NEWREPLY]([NEWREPLY)]|If a reply, inserts 'a new reply'. For new posts, use [[NEWPOST]([NEWPOST)]. For either, use [[NEWPOST]([NEWPOST)][[NEWREPLY]([NEWREPLY)] and the correct one will be substituted. (New in 07.00.05)|[SubscribedEmail](Email-Template)|
 |[[NOPAGING]([NOPAGING)]|This token removes the pager. Useful for blog type posts.|[TopicView](Topic-View-Template)|
 |[[OCCUPATION]([OCCUPATION)]|The user’s occupation.|[TopicView](Topic-View-Template)|
 |[[PAGER1]([PAGER1)]|The menu of page numbers.|[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
 |[[PAGER2]([PAGER2)]|Another menu of page numbers.|[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
 |[[POLLRESULTS]([POLLRESULTS)]|This is the graph of results from a poll.|[TopicView](Topic-View-Template)|
 |[[PORTALID]([PORTALID)]|The id of the current portal.|[ForumView](Forum-View-Template)|
-|[[POSTDATE]([POSTDATE)]|The date of the post.|[TopicView](Topic-View-Template), [Email](Email-Template)|
-|[[POSTEDORREPLIEDTO]([POSTEDORREPLIEDTO)]|If a new posting (not a reply), inserts 'posted'; for a reply, inserts 'replied to'. (New in 07.00.07)|[Email](Email-Template)|
-|[[POSTEDTO]([POSTEDTO)]|If a new posting (not a reply), inserts 'posted to'. For replies, use [[REPLIEDTO]([REPLIEDTO)]. For either, use [[POSTEDTO]([POSTEDTO)][[REPLIEDTO]([REPLIEDTO)] and the correct one will be substituted. (New in 07.00.05) |[Email](Email-Template)|
+|[[POSTDATE]([POSTDATE)]|The date of the post.|[TopicView](Topic-View-Template), [SubscribedEmail](Email-Template)|
+|[[POSTEDORREPLIEDTO]([POSTEDORREPLIEDTO)]|If a new posting (not a reply), inserts 'posted'; for a reply, inserts 'replied to'. (New in 07.00.07)|[SubscribedEmail](Email-Template)|
+|[[POSTEDTO]([POSTEDTO)]|If a new posting (not a reply), inserts 'posted to'. For replies, use [[REPLIEDTO]([REPLIEDTO)]. For either, use [[POSTEDTO]([POSTEDTO)][[REPLIEDTO]([REPLIEDTO)] and the correct one will be substituted. (New in 07.00.05) |[SubscribedEmail](Email-Template)|
 |[[POSTICON]([POSTICON)]|The icon a user chooses for their topic.|[TopicsView](Topics-View-Template)|
 |[[POSTID]([POSTID)]|The id of the individual post.|[TopicView](Topic-View-Template)|
 |[[POSTINFO]([POSTINFO)]|Displays the postinfo template.|[TopicView](Topic-View-Template)|
@@ -90,7 +90,7 @@
 |[[QUICKREPLY]([QUICKREPLY)]|The quick reply form.|[TopicView](Topic-View-Template)|
 |[[RANKDISPLAY]([RANKDISPLAY)]|Displays the picture representing a user’s rank.|[TopicView](Topic-View-Template)|
 |[[RANKNAME]([RANKNAME)]|The name of a users rank.|[TopicView](Topic-View-Template)|
-|[[REPLIEDTO]([REPLIEDTO)]|If a reply, inserts 'replied to'. For new posts, use [[POSTEDTO]([POSTEDTO)]. For either, use [[POSTEDTO]([POSTEDTO)][[REPLIEDTO]([REPLIEDTO)] and the correct one will be substituted. (New in 07.00.05)|[Email](Email-Template)|
+|[[REPLIEDTO]([REPLIEDTO)]|If a reply, inserts 'replied to'. For new posts, use [[POSTEDTO]([POSTEDTO)]. For either, use [[POSTEDTO]([POSTEDTO)][[REPLIEDTO]([REPLIEDTO)] and the correct one will be substituted. (New in 07.00.05)|[SubscribedEmail](Email-Template)|
 |[[REPLIES]([REPLIES)]|The number of replies a topic has had.|[TopicsView](Topics-View-Template)|
 |[[REPLY]([REPLY)[/REPLY](_REPLY)]|This indicates the beginning and end of the replies section.|[TopicView](Topic-View-Template)|
 |[[REPLYCOUNT]([REPLYCOUNT)]|The number of replies a topic has had.|[TopicView](Topic-View-Template)|
@@ -116,13 +116,13 @@
 |[[STARTEDBY]([STARTEDBY)]|The user who started the post.|[TopicsView](Topics-View-Template)|
 |[[STATISTICS]([STATISTICS)]|Forum statistics.|[ForumView](Forum-View-Template)|
 |[[STATUS]([STATUS)]|The status of a topic.|[TopicsView](Topics-View-Template)|
-|[[SUBJECT]([SUBJECT)]|The subject of the topic.|[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template), [Email](Email-Template),[QuickReply](Quick-Reply-Template) (New in 08.00.00)|
-|[[SUBSCRIBEDFORUM]([SUBSCRIBEDFORUM)]|Inserts the words 'Subscribed Forum'. (New in 07.00.05) |[Email](Email-Template)|
-|[[SUBSCRIBEDFORUMNAME]([SUBSCRIBEDFORUMNAME)]|Inserts 'Subscribed Forum {forumname}'. (New in 07.00.05) |[Email](Email-Template)|
-|[[SUBSCRIBEDFORUMORTOPICSUBJECTFORUMNAME]([SUBSCRIBEDFORUMORTOPICSUBJECTFORUMNAME)]|"Topic {subject} on Subscribed Forum {forumname}" (if a forum subscriber) or "Subscribed Topic {subject} on Forum {forumname}" (if a topic subscriber). (New in 07.00.07)|[Email](Email-Template)|
-|[[SUBSCRIBEDTOPIC]([SUBSCRIBEDTOPIC)]|Inserts the words 'Subscribed Topic'. (New in 07.00.05)|[Email](Email-Template)|
-|[[SUBSCRIBEDTOPICSUBJECT]([SUBSCRIBEDTOPICSUBJECT)]|Inserts 'Subscribed Topic {subject}'. (New in 07.00.05) |[Email](Email-Template)|
-|[[SUBSCRIBEDTOPICFORUMNAME]([SUBSCRIBEDTOPICFORUMNAME)]|Inserts 'Subscribed Topic {subject} on Forum {forumname}'. (New in 07.00.05) |[Email](Email-Template)|
+|[[SUBJECT]([SUBJECT)]|The subject of the topic.|[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template), [SubscribedEmail](Email-Template),[QuickReply](Quick-Reply-Template) (New in 08.00.00)|
+|[[SUBSCRIBEDFORUM]([SUBSCRIBEDFORUM)]|Inserts the words 'Subscribed Forum'. (New in 07.00.05) |[SubscribedEmail](Email-Template)|
+|[[SUBSCRIBEDFORUMNAME]([SUBSCRIBEDFORUMNAME)]|Inserts 'Subscribed Forum {forumname}'. (New in 07.00.05) |[SubscribedEmail](Email-Template)|
+|[[SUBSCRIBEDFORUMORTOPICSUBJECTFORUMNAME]([SUBSCRIBEDFORUMORTOPICSUBJECTFORUMNAME)]|"Topic {subject} on Subscribed Forum {forumname}" (if a forum subscriber) or "Subscribed Topic {subject} on Forum {forumname}" (if a topic subscriber). (New in 07.00.07)|[SubscribedEmail](Email-Template)|
+|[[SUBSCRIBEDTOPIC]([SUBSCRIBEDTOPIC)]|Inserts the words 'Subscribed Topic'. (New in 07.00.05)|[SubscribedEmail](Email-Template)|
+|[[SUBSCRIBEDTOPICSUBJECT]([SUBSCRIBEDTOPICSUBJECT)]|Inserts 'Subscribed Topic {subject}'. (New in 07.00.05) |[SubscribedEmail](Email-Template)|
+|[[SUBSCRIBEDTOPICFORUMNAME]([SUBSCRIBEDTOPICFORUMNAME)]|Inserts 'Subscribed Topic {subject} on Forum {forumname}'. (New in 07.00.05) |[SubscribedEmail](Email-Template)|
 |[[SUBFORUMS]([SUBFORUMS)[/SUBFORUMS](_SUBFORUMS)]|This indicates the beginning and end of the sub forums section.|[ForumView](Forum-View-Template), [TopicsView](Topics-View-Template)|
 |[[TABID]([TABID)]|The id of the current tab.|[ForumView](Forum-View-Template)|
 |[[TEMPLATE:TOOLBAR]([TEMPLATE_TOOLBAR)]|The template used for the toolbar.|[ForumView](Forum-View-Template)|

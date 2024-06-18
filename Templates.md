@@ -33,6 +33,12 @@ When you are done testing, copy the templates to a "custom template" using the t
 
 [TopicEditor](Topic-Form-Template)
 
+[Toolbar](Toolbar-Template)
+
+[ToolbarSearchPopup](ToolbarSearchPopup-Template)
+
+[TopicSplitButtons](TopicSplitButtons-Template)
+
 [TopicView](Topic-View-Template)
 
 [TopicsView](Topics-View-Template)

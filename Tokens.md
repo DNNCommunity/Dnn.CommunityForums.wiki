@@ -29,7 +29,7 @@
 |[[AF:UI:MINIPAGER]]([AF_UI_MINIPAGER])|The small display of page numbers by a topic.|[TopicsView](Topics-View-Template)|
 |[[AF:URL:LASTREAD]]([AF_URL_LASTREAD])|The link to the last post the user read.|[TopicsView](Topics-View-Template)|
 |[[AF:URL:LASTREPLY]]([AF_URL_LASTREPLY])|The link to the last reply in the topic.|[TopicsView](Topics-View-Template)|
-|[[ANNOUNCEMENTS]]([ANNOUNCEMENTS)[/ANNOUNCEMENTS](_ANNOUNCEMENTS])|This indicates the beginning and end of the announcements section.|[TopicsView](Topics-View-Template)|
+|[[ANNOUNCEMENTS]]([ANNOUNCEMENTS)|This indicates the beginning and end of the announcements section.|[TopicsView](Topics-View-Template)|
 |[[ATTACHMENTS]]([ATTACHMENTS])|Displays the attachments included with a post.|[TopicView](Topic-View-Template)|
 |[[BANNER]]([BANNER])|Inserts a banner add.|[TopicView](Topic-View-Template)|
 |[[BODY]]([BODY])|Inserts the body of a post.|[SubscribedEmail](Email-Template),[QuickReply](Quick-Reply-Template)|

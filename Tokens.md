@@ -24,8 +24,8 @@
 |[[AF:ICONLINK:LASTREPLY]([AF_ICONLINK_LASTREPLY)]|Small arrow used to go to the last reply in the topic.|[TopicsView](Topics-View-Template)|
 |[[AF:PROFILE:PMLINK]([AF_PROFILE_PMLINK)]|Links to the private messaging module specified in the settings.|[TopicView](Topic-View-Template)|
 |[[AF:PROFILE:PMURL]([AF_PROFILE_PMURL)]|Broad URL to the private messaging module.|[TopicView](Topic-View-Template)|
-|[[[AF:UI:SECTION:POSTICONS]]([[AF:UI:SECTION:POSTICONS]]|Denotes section to be used for Post Icons; if Post Icons not enabled for forum, entire section is removed.|[TopicEditor(Topic-Editor-Template)|
-|[[[[AF:UI:SECTION:PROPERTIES]]([[[AF:UI:SECTION:PROPERTIES]]]|Denotes section to be used for Topic Properties; if Topic Properties not configured for forum, entire section is removed.|[TopicEditor(Topic-Editor-Template)|
+|[[AF:UI:SECTION:POSTICONS]]([AF:UI:SECTION:POSTICONS]|Denotes section to be used for Post Icons; if Post Icons not enabled for forum, entire section is removed.|[TopicEditor(Topic-Editor-Template)|
+|[[AF:UI:SECTION:PROPERTIES]([AF:UI:SECTION:PROPERTIES]|Denotes section to be used for Topic Properties; if Topic Properties not configured for forum, entire section is removed.|[TopicEditor(Topic-Editor-Template)|
 |[[AF:UI:MINIPAGER]([AF_UI_MINIPAGER)]|The small display of page numbers by a topic.|[TopicsView](Topics-View-Template)|
 |[[AF:URL:LASTREAD]([AF_URL_LASTREAD)]|The link to the last post the user read.|[TopicsView](Topics-View-Template)|
 |[[AF:URL:LASTREPLY]([AF_URL_LASTREPLY)]|The link to the last reply in the topic.|[TopicsView](Topics-View-Template)|

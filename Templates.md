@@ -17,24 +17,24 @@ When you are done testing, copy the templates to a "custom template" using the t
  ![Control Panel](img/ControlPanel-Edit-Template.png)
 
 # Template Types
-[Email Template](Email-Template) 
+[SubscribedEmail](Email-Template) 
 
-[Forum View Template](Forum-View-Template)
+[ForumView](Forum-View-Template)
 
-[ModEmail Template](ModEmail-Template)
+[ModEmail](ModEmail-Template)
 
-[PostInfo Template](PostInfo-Template)
+[PostInfo](PostInfo-Template)
 
-[Quick Reply Template](Quick-Reply-Template) (new in 08.00.00)
+[QuickReply](Quick-Reply-Template) (new in 08.00.00)
 
-[Reply Form Template](Reply-Form-Template)
+[ReplyEditor](Reply-Form-Template)
 
 [System Template](System-Template)
 
-[Topic Form Template](Topic-Form-Template)
+[TopicEditor(Topic-Form-Template)
 
-[Topic View Template](Topic-View-Template)
+[TopicView](Topic-View-Template)
 
-[Topics View Template](Topics-View-Template)
+[TopicsView](Topics-View-Template)
 
-[User Profile Template](User-Profile-Template)
+[UserProfile](User-Profile-Template)

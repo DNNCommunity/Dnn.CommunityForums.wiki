@@ -31,7 +31,8 @@
 * [Release Testing](Release-Testing-Checklist)
 
 # Addenda
-* [Database model](Database-model)
+* Database Models
+  * [Database model 08.00](Database-model 08.00)
 * [Dependencies](Dependencies)
 
 # Troubleshooting

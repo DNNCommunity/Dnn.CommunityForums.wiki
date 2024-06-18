@@ -31,7 +31,7 @@ When you are done testing, copy the templates to a "custom template" using the t
 
 [System Template](System-Template)
 
-[TopicEditor(Topic-Form-Template)
+[TopicEditor](Topic-Form-Template)
 
 [TopicView](Topic-View-Template)
 

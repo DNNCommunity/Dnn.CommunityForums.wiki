@@ -32,7 +32,7 @@
 
 # Addenda
 * Database Models
-  * [Database model 08.00](Database-model 08.00)
+  * [Database model 08.00](Database-model-08.00.00)
 * [Dependencies](Dependencies)
 
 # Troubleshooting

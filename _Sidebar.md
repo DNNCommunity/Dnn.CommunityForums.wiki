@@ -32,7 +32,9 @@
 
 # Addenda
 * Database Models
-  * [Database model version 8.0](Database-Model-‐-Version-8.0)
+  * [Database model version 8.1](Database-Model-‐-Version-8.1)
+  * Previous Versions
+    * [Database model version 8.0](Database-Model-‐-Version-8.0)
 * [Dependencies](Dependencies)
 
 # Troubleshooting

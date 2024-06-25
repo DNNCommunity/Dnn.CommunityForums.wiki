@@ -29,6 +29,8 @@
 
 # Checklists
 * [Release Testing](Release-Testing-Checklist)
+* [Release Packaging](Release-Packaging-Checklist)
+* [Theme Packaging](Theme-Packaging-Checklist)
 
 # Addenda
 * Database Models

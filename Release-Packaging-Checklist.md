@@ -33,6 +33,9 @@
 * Install on local copy of dnncommunity.org
 
 # Post release to GitHub.com
+* Go back to draft release
+* Add binaries
+* Publish release
 
 # Announce on Awareness Channels
 * Github discussions

@@ -12,11 +12,13 @@
 
 # Creating a new RC release 
 * From `dev` branch, draft a new release
+  * Copy release notes from the project to the release in GitHub  
   * Select `Set as a pre-release` option 
   * Select `Create a discussion for this release` 
   * Update the discussion content body to make the release download more obvious. 
 
 # Creating a new GA release
+* Copy release notes from the project to the release in GitHub  
 * Merge `dev` and `master` branches  
 * From `master` branch, draft a new release
   * Select `Set as latest release` 

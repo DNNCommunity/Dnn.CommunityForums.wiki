@@ -10,6 +10,17 @@
   * Create issue and pull request for release notes. 
   * Merge release notes to `dev`. 
 
+# Packaging  
+* First, ensure you're on the `dev` or `master` branch, based on the type of release you'll be creating  
+* Ensure the branch is updated from the appropriate Git remote  
+* Build the solution in `debug` mode. 
+* If successful, now build the solution in `release` mode. 
+* Find the package in the `website` folder one level up from the solution.  
+  * Look in the `~/website/Install/Module/` folder for the installation and symbols packages.  
+* Test the installation package using [EVS](https://evs.dnnsoftware.com/).  
+* Verify the package can install and upgrade. 
+* Move forward with the next respective distribution steps. 
+
 # Creating a new RC release 
 * From `dev` branch, draft a new release
   * Copy release notes from the project to the release in GitHub  

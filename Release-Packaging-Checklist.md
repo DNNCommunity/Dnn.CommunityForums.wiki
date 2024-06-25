@@ -1,17 +1,25 @@
-# Code tree preparation
-* Ensure all outstanding pull requests intended for release have been merged to `dev` branch
+# Code tree preparation  
+* Ensure all outstanding pull requests intended for release have been merged to `dev` branch. 
 
-# Create new release
+# Update release notes  
+* Note: GitHub has an option to do this during "draft new release", but Will uses a different process, so ...
+  * Query the milestone to show all Issues and PRs. 
+  * Update the release notes to include all Issues in the milestone. 
+  * Update the release notes to include any PRs that didn't have an Issue.  
+  * Prioritize the order of the release notes to have the most important updates at the top of each respective section. 
+  * Create issue and pull request for release notes. 
+  * Merge release notes to `dev`. 
+
+# Creating a new RC release 
+* From `dev` branch, draft a new release
+  * Select `Set as a pre-release` option 
+  * Select `Create a discussion for this release` 
+  * Update the discussion content body to make the release download more obvious. 
+
+# Creating a new GA release
+* Merge `dev` and `master` branches  
 * From `master` branch, draft a new release
-  * If RC, select `Set as a pre-release` option
-  * If production release, select `Set as latest release`
-  * Select `Create a discussion for this release`
-
-# Update release notes
-* Note: github has an option to do this during "draft new release", but Will uses different process, so ...
-  * Create release notes and convert to HTML ?
-  * Create issue and pull request for release notes
-  * Merge release notes to `dev`
+  * Select `Set as latest release` 
 
 # Verify manifests
 * Versions correct for Forums module, Forums Viewer and What's Next module
@@ -30,7 +38,7 @@
 
 # Verify Extension 
 * DNN EVS (https://evs.dnnsoftware.com/)
-* Install on local copy of dnncommunity.org
+* Install on a local copy of dnncommunity.org
 
 # Post release to GitHub.com
 * Go back to draft release
@@ -38,5 +46,5 @@
 * Publish release
 
 # Announce on Awareness Channels
-* Github discussions
+* GitHub discussions
 * dnncommunity.org Announcements forum (or blog post?)

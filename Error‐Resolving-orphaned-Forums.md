@@ -137,3 +137,6 @@ You can use the script below to detect and repair issues with missing Forum Grou
 `WHERE g.ForumGroupId IS NULL;`
 
 `*/`
+
+After you run the script, you will see the orphaned forums:
+![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/39c68550-96fa-4734-9533-2d572c10f139)

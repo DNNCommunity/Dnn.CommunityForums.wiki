@@ -41,4 +41,5 @@
 
 # Troubleshooting
 * [Error Upgrading to 7.00.07](Error-Upgrading-to-Version-07.00.07)
-* [Error Orphaned Permissions](Error-Resolving-Orphaned-Permissions)
+* [Error Orphaned Forums](Error-Resolving-Orphaned-Forums)
+* [Error Orphaned Permissions](Error-resolving-orphaned-permissions-for-Forums-or-Forum-Groups)

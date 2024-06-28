@@ -1,4 +1,4 @@
-`
+
 
 /* 
 
@@ -21,6 +21,7 @@
 // CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER 
 // DEALINGS IN THE SOFTWARE.
 //
+
 */
 
 /*
@@ -33,22 +34,18 @@
 
 /* Run these two commands to see if you have orphaned permissions */
 
+`SELECT f.ForumId, f.ForumName, f.PermissionsId `
+`FROM [dbo].[activeforums_Forums] f`
+`LEFT OUTER JOIN  [dbo].[activeforums_Permissions] p`
+`ON p.PermissionsId = f.PermissionsId `
+`WHERE p.PermissionsId IS NULL;`
 
-PRINT 'Forums with missing Permissions';
-PRINT '-------------------------------';
-SELECT f.ForumId, f.ForumName, f.PermissionsId 
-FROM  [dbo].[activeforums_Forums] f
-LEFT OUTER JOIN  [dbo].[activeforums_Permissions] p
-ON p.PermissionsId = f.PermissionsId 
-WHERE p.PermissionsId IS NULL;
 
-PRINT 'Forum Groups with missing Permissions';
-PRINT '-------------------------------------';
-SELECT g.ForumGroupId, g.GroupName, g.PermissionsId 
-FROM  [dbo].[activeforums_Groups] g
-LEFT OUTER JOIN  [dbo].[activeforums_Permissions] p
-ON p.PermissionsId = g.PermissionsId 
-WHERE p.PermissionsId IS NULL;
+`SELECT g.ForumGroupId, g.GroupName, g.PermissionsId `
+`FROM [dbo].[activeforums_Groups] g`
+`LEFT OUTER JOIN  [dbo].[activeforums_Permissions] p`
+`ON p.PermissionsId = g.PermissionsId `
+`WHERE p.PermissionsId IS NULL;`
 
 
 /* 
@@ -59,76 +56,75 @@ If you are in doubt, please post an issue on https://github.com/DNNCommunity/Dnn
 
 /*
 
-INSERT INTO [dbo].[activeforums_Permissions]
-           ([CanView]
-           ,[CanRead]
-           ,[CanCreate]
-           ,[CanReply]
-           ,[CanEdit]
-           ,[CanDelete]
-           ,[CanLock]
-           ,[CanPin]
-           ,[CanAttach]
-           ,[CanPoll]
-           ,[CanBlock]
-           ,[CanTrust]
-           ,[CanSubscribe]
-           ,[CanAnnounce]
-           ,[CanModApprove]
-           ,[CanModMove]
-           ,[CanModSplit]
-           ,[CanModDelete]
-           ,[CanModUser]
-           ,[CanModEdit]
-           ,[CanModLock]
-           ,[CanModPin]
-           ,[CanTag]
-           ,[CanCategorize]
-           ,[CanPrioritize])
-     VALUES
-           ('||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||',
-           '||||')
+`INSERT INTO [dbo].[activeforums_Permissions]`
+           `([CanView]`
+           `,[CanRead]`
+           `,[CanCreate]`
+           `,[CanReply]`
+           `,[CanEdit]`
+           `,[CanDelete]`
+           `,[CanLock]`
+           `,[CanPin]`
+           `,[CanAttach]`
+           `,[CanPoll]`
+           `,[CanBlock]`
+           `,[CanTrust]`
+           `,[CanSubscribe]`
+           `,[CanAnnounce]`
+           `,[CanModApprove]`
+           `,[CanModMove]`
+           `,[CanModSplit]`
+           `,[CanModDelete]`
+           `,[CanModUser]`
+           `,[CanModEdit]`
+           `,[CanModLock]`
+           `,[CanModPin]`
+           `,[CanTag]`
+           `,[CanCategorize]`
+           `,[CanPrioritize])`
+     `VALUES`
+           `('||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||',`
+           `'||||');`
 
-DECLARE @PermissionId int = SCOPE_IDENTITY();
+`DECLARE @PermissionId int = SCOPE_IDENTITY();`
 
-UPDATE f 
-SET PermissionsId = @PermissionId
-FROM [dbo].[activeforums_Forums] f
-LEFT OUTER JOIN  [dbo].[activeforums_Permissions] p
-ON p.PermissionsId = f.PermissionsId 
-WHERE p.PermissionsId IS NULL;
+`UPDATE f `
+`SET PermissionsId = @PermissionId`
+`FROM [dbo].[activeforums_Forums] f`
+`LEFT OUTER JOIN  [dbo].[activeforums_Permissions] p`
+`ON p.PermissionsId = f.PermissionsId `
+`WHERE p.PermissionsId IS NULL;`
 
-UPDATE g
-SET PermissionsId = @PermissionId
-FROM  [dbo].[activeforums_Groups] g
-LEFT OUTER JOIN  [dbo].[activeforums_Permissions] p
-ON p.PermissionsId = g.PermissionsId 
-WHERE p.PermissionsId IS NULL;
+`UPDATE g`
+`SET PermissionsId = @PermissionId`
+`FROM  [dbo].[activeforums_Groups] g`
+`LEFT OUTER JOIN  [dbo].[activeforums_Permissions] p`
+`ON p.PermissionsId = g.PermissionsId `
+`WHERE p.PermissionsId IS NULL;`
 
 */
 
 
-`

@@ -5,8 +5,7 @@ If you have a very old version of DNN Community Forums (perhaps from when it was
 We've added a little bit of protection into the DNN Community Forums so that -- if you ever do encounter this, rather than an ugly crash, you will get some alerts posted to the DNN Admin Log:
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/4f20d250-045e-41dd-bb80-fd856e4cf078)
 
-You can use the script below to detect and repair issues with orphaned forums / missing Forum Group for a Forum.
-You can use (Error-resolving-missing-permissions-for-forums-or-forumgroups)
+You can use the script below to detect and repair issues with missing Forum Group for a Forum.
 
 `/* `
 `//`

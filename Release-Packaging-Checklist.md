@@ -57,6 +57,7 @@
 * Go back to draft release
 * Add binaries
 * Publish release
+* Close milestone
 
 # Announce on Awareness Channels
 * GitHub discussions

@@ -33,7 +33,36 @@ Forum Groups are used to categorize forums. If you make a new group or wish to e
 * Create Post Count - The minimum number of posts a user must have in order to create their own topic without moderation.
 * Reply Post Count - The minimum number of posts a user must have in order to reply to a topic without moderation.
 
-### Security
+
+### Security (v 8.2 and newer)
+
+![image](https://github.com/user-attachments/assets/b32940cb-07c4-40da-8111-a4712221151f)
+
+This tab allows you to restrict and allow user roles in each forum group. A green check will allow a user a specific action, whereas a red dash will not let the user perform the action. In a typical public forum, Administrators will have green checks all the way across, and all users will have green checks for View, Read, Create, Reply, Edit and Delete. You can add a security role from the drop down box. Clicking the red X next to a role will delete that role from the list.
+
+The individual permissions are as follows:
+* _View_ – Can see the topic in the list but cannot open it.
+* _Read_ – Can see the topic subject and click on it to see the content.
+* _Create_ – Can see the _New Topic_ button.
+* _Reply_ – Can reply to a previously created topic.
+* _Edit_ – Can edit their own posts. There may or may not be a time limit on this. Users with _Moderate_ + _Edit_ can edit any topic in the Forum / Forum Group.
+* _Delete_ – Can delete their own posts. Users with _Moderate_ + _Delete_ can delete any topic in the Forum / Forum Group.
+* _Move_ – Users can move their own topic to a different forum (if they have Create access on that forum as well). Users with _Moderate_ + _Move_ can move any topic in the Forum / Forum Group.
+* _Lock_ – Can lock topics that they created. Users with _Moderate_ + _Lock_ can lock any topic in the Forum / Forum Group.
+* _Pin_ – Can pin topics they created. Pinning a topic makes it stay at the top of the topic list. Users with _Moderate_ + _Pin_ can pin any topic in the Forum / Forum Group.
+* _Split_ – Users can split a topic and its replies into different topics. Users with _Moderate_ + _Split_ can split any topic in a Forum / Forum Group.
+* _Attach_ – Can upload and attach files to new topics and replies.
+* _Poll_ – Can add a poll to new topics they create.
+* _Trust_ – Automatically bypasses moderation (if configured for Forum / Forum Group).
+* _Subscribe_ – Can sign up to receive email notifications about new topics and replies.
+* _Announce_ – Can flag their own topics as Announcements. Announcements are displayed above the normal topics list. 
+* _Tag_ – Can add tags to topics and replies.
+* _Categorize_ – Can specify what categories a new topic belongs to.
+* _Prioritize_ – Can set the priority number on a topic. The priority number determines where in the topic list the topic will appear. It is similar to pinning a topic but allows a more fine-grain specification.
+
+* _Moderate_ – Gives access to the moderation interface. Can approve, reject or delete moderated topics and replies. When combined with _Edit_, _Delete_, _Split_, _Lock_, and _Pin_, those actions can be performed on any topic in the Forum / Forum Group.
+
+### Security (v 8.1 and prior)
 
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/eba477c1-a210-42f0-8c2d-529450926216)
 

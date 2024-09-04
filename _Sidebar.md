@@ -21,6 +21,7 @@
 * [Templates](Templates)
 * [Theme creation](Creating-Themes)
 * [Tokens](Tokens)
+  * [CSS Class Tokens (new in 8.2)](s)
 
 # Complementary Modules
 

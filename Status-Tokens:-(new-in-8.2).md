@@ -3,9 +3,9 @@ New in 08.02.00.
 
 Three new tokens added to return a CSS class based on status of forum, topic, and/or post.
 
-`[FORUM:STATUSCSSCLASS]` - Can be used in `Forum View` template
-`[FORUMTOPIC:STATUSCSSCLASS]` - Can be used in `Forum View` and `Topics View` template
-`[FORUMPOST:STATUSCSSCLASS]` - Can be used in `Forum View`, `Topics View` template, and `Topic View` template
+* `[FORUM:STATUSCSSCLASS]` - Can be used in `Forum View` template
+* `[FORUMTOPIC:STATUSCSSCLASS]` - Can be used in `Forum View` and `Topics View` template
+* `[FORUMPOST:STATUSCSSCLASS]` - Can be used in `Forum View`, `Topics View` template, and `Topic View` template
 
 ## `[FORUM:STATUSCSSCLASS]`
 

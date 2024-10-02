@@ -15,13 +15,13 @@ Inject resource tokens:
 ## Diagrams
 
 ### ForumView
-![Tokens Forum View2](./img/Tokens-ForumView2.png)
+![Tokens Forum View2](img/Tokens-ForumView2.png)
 
 ### TopicsView
-![Tokens Topics View](./img/Tokens-TopicsView.png)
+![Tokens Topics View](img/Tokens-TopicsView.png)
 
 ### TopicView
-![Tokens Topic View2](./img/Tokens-TopicView2.png)
+![Tokens Topic View2](img/Tokens-TopicView2.png)
 
 ## Forum User ([FORUMUSER:\*])
 

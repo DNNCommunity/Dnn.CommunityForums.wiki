@@ -42,7 +42,7 @@
 |[[FORUMDESCRIPTION]]([FORUMDESCRIPTION])|The description of each forum.|[ForumView](Forum-View-Template)|
 |[[FORUMGROUPLINK]]([FORUMGROUPLINK])|The link to the forum group.|[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
 |[[FORUMICON]]([FORUMICON])|The icon next to the forum name (indicates read entries).|[ForumView](Forum-View-Template)|
-|[[FORUMICONCSS]]([FORUMICON])|FontAwsome icon next to the forum name (indicates read entries).|[ForumView](Forum-View-Template)|
+|[[FORUMICONCSS]]([FORUMICON])|FontAwesome icon next to the forum name (indicates read entries).|[ForumView](Forum-View-Template)|
 |[[FORUMICONSM]]([FORUMICONSM])|A smaller forum icon.|[ForumView](Forum-View-Template)|
 |[[FORUMLINK]]([FORUMLINK])|The hyperlink to the forum. For a text URL, use [[FORUMURL]]([FORUMURL])|[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template), [SubscribedEmail](Email-Template)|
 |[[FORUMMAINLINK]]([FORUMMAINLINK])|The link to the main forum view.|[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|

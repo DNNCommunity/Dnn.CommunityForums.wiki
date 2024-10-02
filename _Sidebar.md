@@ -20,7 +20,7 @@
 * [DNN Search Integration](Features/DNN-Search-with-Forums)
 * [Templates](Templates/Templates)
 * [Theme creation](Themes/Creating-Themes)
-* [Tokens](Tokens/Tokens)
+* [Tokens](Tokens/TokenReference)
   * [Status CSS Class Tokens (new in 8.2)](Tokens/Status-CSS-Class-Tokens)
 
 # Complementary Modules

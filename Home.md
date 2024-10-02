@@ -27,7 +27,7 @@ The Community Forums module enables you and your fellow community members to com
 ## Using Tokens
 
 [How Token Replacement Works (DNN Community Forums 8.2 +)] (Tokens/TokenReplacement)
-[Token Reference (DNN Community Forums 8.2 +)] (Tokens/Tokens)
+[Token Reference (DNN Community Forums 8.2 +)] (Tokens/TokenReference)
 ["Legacy" Token Replacements (DNN Community Forums 8.2 +)](Tokens/LegacyTokenMapping)
 ["Legacy" Tokens (DNN Community Forums 8.1.2 and prior)](Tokens/LegacyTokens)
 

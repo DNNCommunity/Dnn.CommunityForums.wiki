@@ -1,5 +1,4 @@
-
-New in 08.02.00.
+# New "status" tokens (new in 08.02.00)
 
 Three new tokens added to return a CSS class based on status of forum, topic, and/or post.
 

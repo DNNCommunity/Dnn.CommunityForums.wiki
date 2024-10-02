@@ -1,32 +1,32 @@
 # Getting Started
 
-* [Installation](Installation/Installation)
-* [Configuration](Configuration/Configuration)
+* [Installation](Installation)
+* [Configuration](Configuration)
 * [Get in Touch](Connect)
 
 # Core Forum Features
 
-* [Forums](Features/Forums)
-* [Email Notifications](Features/Notifications)
+* [Forums](Forums)
+* [Email Notifications](Notifications)
 * Polls
-* [Tags](Configuration/Control-Panel#tags)
-* [Categories](Configuration/Control-Panel#categories)
+* [Tags](Control-Panel#tags)
+* [Categories](Control-Panel#categories)
 * Attachments
 
 # Advanced Features
 
-* [Moderation](Features/Moderation)
-* [Friendly URLs](Configuration/Friendly-URL-Settings)
-* [DNN Search Integration](Features/DNN-Search-with-Forums)
-* [Templates](Templates/Templates)
-* [Theme creation](Themes/Creating-Themes)
-* [Tokens](Tokens/TokenReference)
-  * [Status CSS Class Tokens (new in 8.2)](Tokens/Status-CSS-Class-Tokens)
+* [Moderation](Moderation)
+* [Friendly URLs](Friendly-URL-Settings)
+* [DNN Search Integration](DNN-Search-with-Forums)
+* [Templates](Templates)
+* [Theme creation](Creating-Themes)
+* [Tokens](TokenReference)
+  * [Status CSS Class Tokens (new in 8.2)](Status-CSS-Class-Tokens)
 
 # Complementary Modules
 
-* [What's New (RSS)](/Complementary-Modules/What's-New)
-* [Forums Viewer](Complementary-Modules/Forums-Viewer)
+* [What's New (RSS)](Complementary-Modules-What's-New)
+* [Forums Viewer](Complementary-Modules-Forums-Viewer)
 
 # Checklists
 * [Release Testing](Release-Testing-Checklist)
@@ -35,9 +35,9 @@
 
 # Addenda
 * Database Models
-  * [Database model version 8.1](Database-Models/Database-Model-Version-8.1.md)
+  * [Database model version 8.1](Database-Model-Version-8.1.md)
   * Previous Versions
-    * [Database model version 8.0](Database-Models/Database-Model-Version-8.0.md)
+    * [Database model version 8.0](Database-Model-Version-8.0.md)
 * [Dependencies](Dependencies)
 
 # Troubleshooting

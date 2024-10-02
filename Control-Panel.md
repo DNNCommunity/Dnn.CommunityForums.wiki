@@ -28,7 +28,7 @@ Forum Groups are used to categorize forums. If you make a new group or wish to e
 * Vanity Name – The word that you would like to appear in the URL for this forum group. Optional if [Friendly URLs](Friendly URL settings) are disabled.
 * Active – Un-checking this box would disable the group.
 * Hidden – Making a forum hidden will completely remove it from the forum list for users who do not have permission to view it. If you hide the group that contains Active Social discussion groups, it will never be displayed in the forum list.
-* Templates – These different [templates](Templates/templates) allow you to customize the layout of different parts of the forums.
+* Templates – These different [templates](templates) allow you to customize the layout of different parts of the forums.
 * Email Address – The address you enter here will show up in the “from” field on email notifications sent to users. If you are using the mail connector, make sure that the email you enter here is the same as the one you enter then the mail connector settings.
 * Create Post Count - The minimum number of posts a user must have in order to create their own topic without moderation.
 * Reply Post Count - The minimum number of posts a user must have in order to reply to a topic without moderation.
@@ -143,7 +143,7 @@ Storing attachments in the database is much more secure.
 
 ## Templates
 
-The [Templates](Templates/Templates) menu provides you with an interface to edit an existing template or add your own custom templates. Editing templates is for advanced users; however, to open one, simply click its name in the list.
+The [Templates](Templates) menu provides you with an interface to edit an existing template or add your own custom templates. Editing templates is for advanced users; however, to open one, simply click its name in the list.
 
 
 ## Filters

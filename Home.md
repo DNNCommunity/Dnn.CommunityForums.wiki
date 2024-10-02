@@ -12,28 +12,28 @@ The Community Forums module enables you and your fellow community members to com
 
 [Installation](Installation)
 
-[Configuration](Configuration/Configuration)
-* [Control Panel](Configuration/Control-Panel)
-* [Additional Forums Settings](Configuration/Module-Settings)
-* [Friendly URLs](Configuration/Friendly-URL-Settings)
+[Configuration](Configuration)
+* [Control Panel](Control-Panel)
+* [Additional Forums Settings](Module-Settings)
+* [Friendly URLs](Friendly-URL-Settings)
 
 ## Using Templates
 
-[Templates](Templates/Templates)
-* [Forum View Template](Templates/Forum-View-Template)
-* [Topics View Template](Templates/Topics-View-Template)
-* [Topic View Template](Templates/Topic-View-Template)
+[Templates](Templates)
+* [Forum View Template](Forum-View-Template)
+* [Topics View Template](Topics-View-Template)
+* [Topic View Template](Topic-View-Template)
 
 ## Using Tokens
 
-[How Token Replacement Works (DNN Community Forums 8.2 +)] (Tokens/TokenReplacement)
-[Token Reference (DNN Community Forums 8.2 +)] (Tokens/TokenReference)
-["Legacy" Token Replacements (DNN Community Forums 8.2 +)](Tokens/LegacyTokenMapping)
-["Legacy" Tokens (DNN Community Forums 8.1.2 and prior)](Tokens/LegacyTokens)
+[How Token Replacement Works (DNN Community Forums 8.2 +)] (TokenReplacement)
+[Token Reference (DNN Community Forums 8.2 +)] (TokenReference)
+["Legacy" Token Replacements (DNN Community Forums 8.2 +)](LegacyTokenMapping)
+["Legacy" Tokens (DNN Community Forums 8.1.2 and prior)](LegacyTokens)
 
 ## Complementary Modules
-* [DNN Community Forums Forums Viewer](Complementary-Modules/Forums-Viewer) - lets you place a (shadow) forums instance on one or more different DNN pages, with just the desired forums
-* [DNN Community Forums What's New](Complementary-Modules/What's-New) - lets you place a news feed (with RSS) of forums information on one or more different DNN pages
+* [DNN Community Forums Forums Viewer](Complementary-Modules-Forums-Viewer) - lets you place a (shadow) forums instance on one or more different DNN pages, with just the desired forums
+* [DNN Community Forums What's New](Complementary-Modules-What's-New) - lets you place a news feed (with RSS) of forums information on one or more different DNN pages
 
 ## System Requirements
 * DNN Community Forums requires DNN Platform 09.09.00 or higher

@@ -10,19 +10,19 @@ The Community Forums module enables you and your fellow community members to com
 
 ## Installation & Configuration
 
-[Installation](/Installation)
+[Installation](./Installation)
 
-[Configuration](/Configuration/Configuration)
-* [Control Panel](/Configuration/Control-Panel)
-* [Additional Forums Settings](/Configuration/Module-Settings)
-* [Friendly URLs](/Configuration/Friendly-URL-Settings)
+[Configuration](./Configuration/Configuration)
+* [Control Panel](./Configuration/Control-Panel)
+* [Additional Forums Settings](./Configuration/Module-Settings)
+* [Friendly URLs](./Configuration/Friendly-URL-Settings)
 
 ## Using Templates
 
-[Templates](/Templates/Templates)
-* [Forum View Template](/Templates/Forum-View-Template)
-* [Topics View Template](/Templates/Topics-View-Template)
-* [Topic View Template](/Templates/Topic-View-Template)
+[Templates](./Templates/Templates)
+* [Forum View Template](./Templates/Forum-View-Template)
+* [Topics View Template](./Templates/Topics-View-Template)
+* [Topic View Template](./Templates/Topic-View-Template)
 
 ## Using Tokens
 

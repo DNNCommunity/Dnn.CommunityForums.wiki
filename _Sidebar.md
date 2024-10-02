@@ -22,6 +22,7 @@
 * [Theme creation](Creating-Themes)
 * [Tokens](TokenReference)
   * [Status CSS Class Tokens (new in 8.2)](Status-CSS-Class-Tokens)
+  * [Legacy Token Replacement (new in 8.2](LegacyTokenMapping)
 
 # Complementary Modules
 

@@ -25,7 +25,7 @@
 
 # Complementary Modules
 
-* [What's New (RSS)](./Complementary-Modules/What's-New)
+* [What's New (RSS)](/Complementary-Modules/What's-New)
 * [Forums Viewer](./Complementary-Modules/Forums-Viewer)
 
 # Checklists

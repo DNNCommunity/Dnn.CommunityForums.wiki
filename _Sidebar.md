@@ -6,8 +6,8 @@
 
 # Core Forum Features
 
-* [Forums](./Features/Forums)
-* [Email Notifications](./Features/Notifications)
+* [Forums](Features/Forums)
+* [Email Notifications](Features/Notifications)
 * Polls
 * [Tags](./Configuration/Control-Panel#tags)
 * [Categories](./Configuration/Control-Panel#categories)

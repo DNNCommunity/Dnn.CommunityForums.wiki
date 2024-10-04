@@ -13,7 +13,7 @@ For Example, `[GROUPNAME]` will now be replaced by `[FORUMGROUP:FORUMGROUPLINK|<
 Notice, that the HTML--that was previously hard-coded in the module--is now injected after the bar ("|") in the new token; the HTML for each of the *legacy* replacements comes from `App_LocalResources\LegacyTokenResources.resx`.
 Also,that the replacement token now supports *embedded* tokens.  
 
-**The *legacy* token replacement feature will be supported through version 10.00.00, and will then be removed**. If you use your own themes and templates, please use this table to see which *legacy* tokens are replace by which *updated* tokens.
+**The *legacy* token replacement feature will be supported through version 10.00.00, and will then be removed**. If you use your own themes and templates, please use this table to see which *legacy* tokens are replaced by which *updated* tokens.
 
 Lastly, each time a *legacy token* is replaced, an alert will be written to the DNN Admin Log:
 ![Legacy Token Replacement Admin Log](img/LegacyTokenReplacement-AdminLog.png)

@@ -36,13 +36,13 @@
 
 # Addenda
 * Database Models
-  * [Database model version 8.2](Database-Model-Version-82.md)
+  * [Database model version 8.2](Database-Model-Version-8.2)
   * Previous Versions
-    * [Database model version 8.1](Database-Model-Version-81.md)
-    * [Database model version 8.0](Database-Model-Version-80.md)
+    * [Database model version 8.1](Database-Model-Version-8.1)
+    * [Database model version 8.0](Database-Model-Version-8.0)
 * [Dependencies](Dependencies)
 
 # Troubleshooting
-* [Error Upgrading to 7.00.07](Error-Upgrading-to-Version-07.00.07.md)
+* [Error Upgrading to 7.00.07](Error-Upgrading-to-Version-07.00.07)
 * [Error Orphaned Forums](Error‐Resolving-orphaned-Forums)
 * [Error Orphaned Permissions](Error‐resolving-orphaned-permissions-for-Forums-or-Forum-Groups)

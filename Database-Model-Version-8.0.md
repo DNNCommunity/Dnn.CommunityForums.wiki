@@ -1,1 +1,1 @@
-![Database Diagram 80](img/database-diagram-80.png)
+![Database Diagram 80](database-diagram-80.png)

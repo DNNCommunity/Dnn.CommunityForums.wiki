@@ -26,10 +26,10 @@ The Community Forums module enables you and your fellow community members to com
 
 ## Using Tokens
 
-[How Token Replacement Works (DNN Community Forums 8.2 +)] (TokenReplacement)
-[Token Reference (DNN Community Forums 8.2 +)] (TokenReference)
-["Legacy" Token Replacements (DNN Community Forums 8.2 +)](LegacyTokenMapping)
-["Legacy" Tokens (DNN Community Forums 8.1.2 and prior)](LegacyTokens)
+* [How Token Replacement Works (DNN Community Forums 8.2 +)] (TokenReplacement)
+* [Token Reference (DNN Community Forums 8.2 +)] (TokenReference)
+* ["Legacy" Token Replacements (DNN Community Forums 8.2 +)](LegacyTokenMapping)
+* ["Legacy" Tokens (DNN Community Forums 8.1.2 and prior)](LegacyTokens)
 
 ## Complementary Modules
 * [DNN Community Forums Forums Viewer](Complementary-Modules-Forums-Viewer) - lets you place a (shadow) forums instance on one or more different DNN pages, with just the desired forums

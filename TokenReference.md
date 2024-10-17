@@ -273,7 +273,7 @@ Note: All of these tokens render a UI element, and apply the DNN Community Forum
 ## Template Insertion Tokens 
 
 |Token | Description | Used in Templates |
-| -------------------------- | - | - |- |-|
+| -------------------------- | - | - |
 | [DCF:TEMPLATE-POSTACTIONS] |Injects the "post actions" template.  | [TopicView](Topic-View-Template)|
 | [DCF:TEMPLATE-TOPICACTIONS] |Injects the "topic actions" template.  | [TopicsView](Topics-View-Template)|
 | [DCF:TEMPLATE-TOOLBAR] |Injects the "tool bar" template.  | Injected as part of module |

@@ -34,7 +34,7 @@ In addition, these user tokens are specific to DNN Community Forums:
 | [FORUMUSER:AVATAR]|||
 | [FORUMUSER:USERPROFILELINK]|||
 | [FORUMUSER:USERCAPTION]|The caption for a user.||
-| [FORUMUSER:SIGNATURE]|The user’s signature.|||[TopicView](Topic-View-Template)|
+| [FORUMUSER:SIGNATURE]|The userï¿½s signature.|||[TopicView](Topic-View-Template)|
 | [FORUMUSER:DISPLAYNAME]|DNN user's display name for registered users. User-entered name for anonymous forum users, if feature enabled. | user1|
 | [FORUMUSER:DATECREATED]|||
 | [FORUMUSER:DATEUPDATED]|||
@@ -48,7 +48,7 @@ In addition, these user tokens are specific to DNN Community Forums:
 | [FORUMUSER:ANSWERCOUNT]|||
 | [FORUMUSER:REWARDPOINTS]|||
 | [FORUMUSER:TOTALPOINTS]|||
-| [FORUMUSER:RANKDISPLAY]|Displays the picture representing a user’s rank.|||[TopicView](Topic-View-Template)|
+| [FORUMUSER:RANKDISPLAY]|Displays the picture representing a userï¿½s rank.|||[TopicView](Topic-View-Template)|
 | [FORUMUSER:RANKNAME]|The name of a users rank.|||[TopicView](Topic-View-Template)|
 | [FORUMUSER:USERSTATUS]|Shows if a user is online or offline.|||[TopicView](Topic-View-Template)|
 | [FORUMUSER:USERSTATUSCSS]|||
@@ -256,19 +256,28 @@ Note: All of these tokens render a UI element, and apply the DNN Community Forum
 
 |Token | Description | Sample Value | Template Example | Used in Templates |
 | -------------------------- | - | - |- |-|
-| [DCF:TOOLBAR-FORUMS-ONCLICK] |Injects the UI code used to load the main forum "home" page.  | `https://localhost/en-us/Forums`|  `[DCF:TOOLBAR-FORUMS-ONCLICK|<a href="{0}"><i class="fa fa-home fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:FORUMS]</span></a>]` |[Toolbar](Toolbar-Template)|
-| [DCF:TOOLBAR-CONTROLPANEL-ONCLICK] |Injects the UI code used to load the module [Control Panel](Control-Panel) page. Only rendered for portal administrators or superusers.  |`https://localhost/en-us/Forums/ctl/EDIT/mid/510`|  `[DCF:TOOLBAR-CONTROLPANEL-ONCLICK|<a href="{0}"><i class="fa fa-bars fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:ControlPanel]</span></a>\]` |[Toolbar](Toolbar-Template)|
-| [DCF:TOOLBAR-UNANSWERED-ONCLICK] |Injects the UI code used to load a page with topics marked as questions, but have not been marked as "resolved". | `https://localhost/en-us/Forums/afv/grid/afgt/unanswered`| `[DCF:TOOLBAR-UNANSWERED-ONCLICK|<a href="{0}"><i class="fa fa-comment-o fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:Unanswered]</span></a>]` |[Toolbar](Toolbar-Template)|
-| [DCF:TOOLBAR-UNRESOLVED-ONCLICK] |Injects the UI code used to load a page with topics marked as questions, but have not been marked as "resolved". |`https://localhost/en-us/Forums/afv/grid/afgt/unresolved` | `[DCF:TOOLBAR-UNRESOLVED-ONCLICK|<a href="{0}"><i class="fa fa-question fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:Unresolved]</span></a>]` |[Toolbar](Toolbar-Template)|
+| [DCF:TOOLBAR-FORUMS-ONCLICK] |Injects the UI code used to load the main forum "home" page.  | `https://localhost/en-us/Forums`|  `[DCF:TOOLBAR-FORUMS-ONCLICK\|<a href="{0}"><i class="fa fa-home fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:FORUMS]</span></a>]` |[Toolbar](Toolbar-Template)|
+| [DCF:TOOLBAR-CONTROLPANEL-ONCLICK] |Injects the UI code used to load the module [Control Panel](Control-Panel) page. Only rendered for portal administrators or superusers.  |`https://localhost/en-us/Forums/ctl/EDIT/mid/510`|  `[DCF:TOOLBAR-CONTROLPANEL-ONCLICK\|<a href="{0}"><i class="fa fa-bars fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:ControlPanel]</span></a>\]` |[Toolbar](Toolbar-Template)|
+| [DCF:TOOLBAR-UNANSWERED-ONCLICK] |Injects the UI code used to load a page with topics marked as questions, but have not been marked as "resolved". | `https://localhost/en-us/Forums/afv/grid/afgt/unanswered`| `[DCF:TOOLBAR-UNANSWERED-ONCLICK\|<a href="{0}"><i class="fa fa-comment-o fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:Unanswered]</span></a>]` |[Toolbar](Toolbar-Template)|
+| [DCF:TOOLBAR-UNRESOLVED-ONCLICK] |Injects the UI code used to load a page with topics marked as questions, but have not been marked as "resolved". |`https://localhost/en-us/Forums/afv/grid/afgt/unresolved` | `[DCF:TOOLBAR-UNRESOLVED-ONCLICK\|<a href="{0}"><i class="fa fa-question fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:Unresolved]</span></a>]` |[Toolbar](Toolbar-Template)|
 | [DCF:TOOLBAR-ANNOUNCEMENTS-ONCLICK] |Injects the UI code used to load a page with topics marked as "announcements". | `https://localhost/en-us/Forums/afv/grid/afgt/announcements`| `[DCF:TOOLBAR-ANNOUNCEMENTS-ONCLICK|<a href="{0}"><i class="fa fa-bullhorn fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:Announcements]</span></a>]` |[Toolbar](Toolbar-Template)|
-| [DCF:TOOLBAR-ACTIVETOPICS-ONCLICK] |Injects the UI code used to load a page with posts having most recent views. |`https://localhost/en-us/Forums/afv/grid/afgt/activetopics` | `[DCF:TOOLBAR-ACTIVETOPICS-ONCLICK|<a href="{0}"><i class="fa fa-fire fa-fw fa-grey"></i><span class="dcf-link-text">[RESX:ActiveTopics]</span></a>]` |[Toolbar](Toolbar-Template)|
-| [DCF:TOOLBAR-MOSTLIKED-ONCLICK] |Injects the UI code used to load a page with posts having most recent "likes".| `https://localhost/en-us/Forums/afv/grid/afgt/mostliked`|  `[DCF:TOOLBAR-MOSTLIKED-ONCLICK|<a href="{0}"><i class="fa fa-thumbs-o-up fa-fw fa-grey"></i><span class="dcf-link-text">[RESX:MostLiked]</span></a>]`|[Toolbar](Toolbar-Template)|
-| [DCF:TOOLBAR-MOSTREPLIES-ONCLICK] |Injects the UI code used to load a page with topics having most recent replies.|`https://localhost/en-us/Forums/afv/grid/afgt/mostreplies` |  `[DCF:TOOLBAR-MOSTREPLIES-ONCLICK|<a href="{0}"><i class="fa fa-comments fa-fw fa-grey"></i><span class="dcf-link-text">[RESX:MostReplies]</span></a>]`|[Toolbar](Toolbar-Template)|
-| [DCF:TOOLBAR-NOTREAD-ONCLICK] |Injects the UI code used to load a page with the user's unread posts. Not rendered for unauthenticated users.   |`https://localhost/en-us/Forums/afv/grid/afgt/notread` |`[DCF:TOOLBAR-NOTREAD-ONCLICK|<a href="{0}"><i class="fa fa-eye-slash fa-fw fa-grey"></i><span class="dcf-link-text">[RESX:NotRead]</span></a>]`  |[Toolbar](Toolbar-Template)|
-| [DCF:TOOLBAR-MYTOPICS-ONCLICK] |Injects the UI code used to load a page with the user's own posts. Not rendered for unauthenticated users.   |`https://localhost/en-us/Forums/afv/grid/afgt/mytopics` | `[DCF:TOOLBAR-MYTOPICS-ONCLICK|<a href="{0}"><i class="fa fa-user fa-fw fa-grey"></i><span class="dcf-link-text">[RESX:MyTopics]</span></a>]`|[Toolbar](Toolbar-Template)|
-| [DCF:TOOLBAR-MODERATE-ONCLICK] |Injects the UI code used to load the page for [moderating pending content](Moderation). Only rendered for portal administrators, superusers, or users assigned to a role with "Moderate" security.   |`https://localhost/en-us/Forums/afv/modtopics` |  `[DCF:TOOLBAR-MODERATE-ONCLICK|<a href="{0}"><i class="fa fa-wrench fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:Moderate]</span></a>]` |[Toolbar](Toolbar-Template)|
-| [DCF:TOOLBAR-MYSETTINGS-ONCLICK] |Injects the UI code used to load the page for managing a user's forum preferences. | `https://localhost/en-us/Forums/afv/grid/afgt/afprofile` | `[DCF:TOOLBAR-MYSETTINGS-ONCLICK|<a href="{0}"><i class="fa fa-cog fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:MySettings]</span></a>]` |[Toolbar](Toolbar-Template)|
-| [DCF:TOOLBAR-MYSUBSCRIPTIONS-ONCLICK] |Injects the UI code load the page for managing a user's subscriptions. Not rendered for unauthenticated users.  |`https://localhost/en-us/Forums/afv/grid/afgt/afsubscriptions` | `[DCF:TOOLBAR-MYSUBSCRIPTIONS-ONCLICK|<a href="{0}"><i class="fa fa-envelope fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:MySubscriptions]</span></a>]` |[Toolbar](Toolbar-Template)|
+| [DCF:TOOLBAR-ACTIVETOPICS-ONCLICK] |Injects the UI code used to load a page with posts having most recent views. |`https://localhost/en-us/Forums/afv/grid/afgt/activetopics` | `[DCF:TOOLBAR-ACTIVETOPICS-ONCLICK\|<a href="{0}"><i class="fa fa-fire fa-fw fa-grey"></i><span class="dcf-link-text">[RESX:ActiveTopics]</span></a>]` |[Toolbar](Toolbar-Template)|
+| [DCF:TOOLBAR-MOSTLIKED-ONCLICK] |Injects the UI code used to load a page with posts having most recent "likes".| `https://localhost/en-us/Forums/afv/grid/afgt/mostliked`|  `[DCF:TOOLBAR-MOSTLIKED-ONCLICK\|<a href="{0}"><i class="fa fa-thumbs-o-up fa-fw fa-grey"></i><span class="dcf-link-text">[RESX:MostLiked]</span></a>]`|[Toolbar](Toolbar-Template)|
+| [DCF:TOOLBAR-MOSTREPLIES-ONCLICK] |Injects the UI code used to load a page with topics having most recent replies.|`https://localhost/en-us/Forums/afv/grid/afgt/mostreplies` |  `[DCF:TOOLBAR-MOSTREPLIES-ONCLICK\|<a href="{0}"><i class="fa fa-comments fa-fw fa-grey"></i><span class="dcf-link-text">[RESX:MostReplies]</span></a>]`|[Toolbar](Toolbar-Template)|
+| [DCF:TOOLBAR-NOTREAD-ONCLICK] |Injects the UI code used to load a page with the user's unread posts. Not rendered for unauthenticated users.   |`https://localhost/en-us/Forums/afv/grid/afgt/notread` |`[DCF:TOOLBAR-NOTREAD-ONCLICK\|<a href="{0}"><i class="fa fa-eye-slash fa-fw fa-grey"></i><span class="dcf-link-text">[RESX:NotRead]</span></a>]`  |[Toolbar](Toolbar-Template)|
+| [DCF:TOOLBAR-MYTOPICS-ONCLICK] |Injects the UI code used to load a page with the user's own posts. Not rendered for unauthenticated users.   |`https://localhost/en-us/Forums/afv/grid/afgt/mytopics` | `[DCF:TOOLBAR-MYTOPICS-ONCLICK\|<a href="{0}"><i class="fa fa-user fa-fw fa-grey"></i><span class="dcf-link-text">[RESX:MyTopics]</span></a>]`|[Toolbar](Toolbar-Template)|
+| [DCF:TOOLBAR-MODERATE-ONCLICK] |Injects the UI code used to load the page for [moderating pending content](Moderation). Only rendered for portal administrators, superusers, or users assigned to a role with "Moderate" security.   |`https://localhost/en-us/Forums/afv/modtopics` |  `[DCF:TOOLBAR-MODERATE-ONCLICK\|<a href="{0}"><i class="fa fa-wrench fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:Moderate]</span></a>]` |[Toolbar](Toolbar-Template)|
+| [DCF:TOOLBAR-MYSETTINGS-ONCLICK] |Injects the UI code used to load the page for managing a user's forum preferences. | `https://localhost/en-us/Forums/afv/grid/afgt/afprofile` | `[DCF:TOOLBAR-MYSETTINGS-ONCLICK\|<a href="{0}"><i class="fa fa-cog fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:MySettings]</span></a>]` |[Toolbar](Toolbar-Template)|
+| [DCF:TOOLBAR-MYSUBSCRIPTIONS-ONCLICK] |Injects the UI code load the page for managing a user's subscriptions. Not rendered for unauthenticated users.  |`https://localhost/en-us/Forums/afv/grid/afgt/afsubscriptions` | `[DCF:TOOLBAR-MYSUBSCRIPTIONS-ONCLICK\|<a href="{0}"><i class="fa fa-envelope fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:MySubscriptions]</span></a>]` |[Toolbar](Toolbar-Template)|
+
+## Template Insertion Tokens 
+
+|Token | Description | Used in Templates |
+| -------------------------- | - | - |- |-|
+| [DCF:TEMPLATE-POSTACTIONS] |Injects the "post actions" template.  | [TopicView](Topic-View-Template)|
+| [DCF:TEMPLATE-TOPICACTIONS] |Injects the "topic actions" template.  | [TopicsView](Topics-View-Template)|
+| [DCF:TEMPLATE-TOOLBAR] |Injects the "tool bar" template.  | Injected as part of module |
+| [DCF:TEMPLATE-TOOLBARSEARCHPOPUP] |Injects the "tool bar search popup" template.  |[Toolbar](Toolbar-Template)|
 
 ## Utility Tokens 
 |Token | Description | Sample Value | Template Example | Used in Templates |

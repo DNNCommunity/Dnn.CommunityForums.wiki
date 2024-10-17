@@ -27,7 +27,11 @@ When you are done testing, copy the templates to a "custom template" using the t
 
 [QuickReply](Quick-Reply-Template) (new in 08.00.00)
 
+[PostActions](PostActions-Template) (new in 08.02.00)
+
 [ReplyEditor](Reply-Form-Template)
+
+[SearchResults](SearchResults-Template) (new in 08.02.00)
 
 [System Template](System-Template)
 
@@ -35,9 +39,13 @@ When you are done testing, copy the templates to a "custom template" using the t
 
 [Toolbar](Toolbar-Template)
 
-[ToolbarSearchPopup](ToolbarSearchPopup-Template)
+[ToolbarSearchPopup](ToolbarSearchPopup-Template) (new in 08.01.00)
 
-[TopicSplitButtons](TopicSplitButtons-Template)
+[TopicActions](TopicActions-Template) (new in 08.02.00)
+
+[TopicResults](TopicResults-Template) (new in 08.02.00)
+
+[TopicSplitButtons](TopicSplitButtons-Template) (new in 08.01.00)
 
 [TopicView](Topic-View-Template)
 

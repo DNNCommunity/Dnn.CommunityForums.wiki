@@ -3,8 +3,12 @@
 
 You can inject values using standard DNN tokens using the following prefixes:
 - [USER:\*]
+  - (Use [FORUMAUTHORUSER:\*] in post (topic/reply) templates to inject values using DNN [USER] tokens for user in context of author. In other words, [USER:USERNAME] injects the username of the user viewing the page, while [FORUMAUTHORUSER:USERNAME] injects username of the author of the post.
 - [PROFILE:\*]
+  - (Use [FORUMAUTHORPROFILE:\*] in post (topic/reply) templates to inject values using DNN [PROFILE] tokens for user in context of author. In other words, [PROFILE:x] injects the x of the user viewing the page, while [FORUMAUTHORPROFILE:x] injects x of the author of the post.
 - [MEMBERSHIP:\*]
+  - (Use [FORUMAUTHORMEMBERSHIP:\*] in post (topic/reply) templates to inject values using DNN [MEMBERSHIP] tokens for user in context of author. In other words, [MEMBERSHIP:x] injects the x of the user viewing the page, while [FORUMAUTHORMEMBERSHIP:x] injects x of the author of the post.
+
 - [TAB:\*]
 - [MODULE:\*]
 - [PORTAL:\*]
@@ -52,6 +56,40 @@ In addition, these user tokens are specific to DNN Community Forums:
 | [FORUMUSER:RANKNAME]|The name of a users rank.|||[TopicView](Topic-View-Template)|
 | [FORUMUSER:USERSTATUS]|Shows if a user is online or offline.|||[TopicView](Topic-View-Template)|
 | [FORUMUSER:USERSTATUSCSS]|||
+
+## Forum Author ([FORUMAUTHOR:\*])
+
+Any standard DNN user token can be used: 
+- [FORUMAUTHORPROFILE:\*] for [PROFILE:\*]
+- [FORUMAUTHORUSER:\*] for [USER:\*]
+- [FORUMAUTHORMEMBERSHIP:\*] for [MEMBERSHIP:\*]
+
+In addition, these user tokens are specific to DNN Community Forums:
+
+|Token | Description | Sample Value | Template Example | Used in Templates |
+| -------------------------- | - | - |- |- |
+| [FORUMAUTHOR:AVATAR]|||
+| [FORUMAUTHOR:USERPROFILELINK]|||
+| [FORUMAUTHOR:USERCAPTION]|The caption for a user.||
+| [FORUMAUTHOR:SIGNATURE]|The user�s signature.|||[TopicView](Topic-View-Template)|
+| [FORUMAUTHOR:DISPLAYNAME]|DNN user's display name for registered users. User-entered name for anonymous forum users, if feature enabled. | user1|
+| [FORUMAUTHOR:DATECREATED]|||
+| [FORUMAUTHOR:DATEUPDATED]|||
+| [FORUMAUTHOR:DATELASTPOST]|||
+| [FORUMAUTHOR:DATELASTREPLY]|||
+| [FORUMAUTHOR:DATELASTACTIVITY]|||
+| [FORUMAUTHOR:POSTCOUNT]|The total number of topics and replies created by a user.||
+| [FORUMAUTHOR:REPLYCOUNT]|The total number of replies created by a user.||
+| [FORUMAUTHOR:TOPICCOUNT]|The total number of topics created by a user.||
+| [FORUMAUTHOR:VIEWCOUNT]|||
+| [FORUMAUTHOR:ANSWERCOUNT]|||
+| [FORUMAUTHOR:REWARDPOINTS]|||
+| [FORUMAUTHOR:TOTALPOINTS]|||
+| [FORUMAUTHOR:RANKDISPLAY]|Displays the picture representing a user�s rank.|||[TopicView](Topic-View-Template)|
+| [FORUMAUTHOR:RANKNAME]|The name of a users rank.|||[TopicView](Topic-View-Template)|
+| [FORUMAUTHOR:USERSTATUS]|Shows if a user is online or offline.|||[TopicView](Topic-View-Template)|
+| [FORUMAUTHOR:USERSTATUSCSS]|||
+
 
 ## Forum Group ([FORUMGROUP:\*])
 |Token | Description | Sample Value | Template Example | Used in Templates |
@@ -278,18 +316,22 @@ Note: All of these tokens render a UI element, and apply the DNN Community Forum
 | [DCF:TEMPLATE-TOPICACTIONS] |Injects the "topic actions" template.  | [TopicsView](Topics-View-Template)|
 | [DCF:TEMPLATE-TOOLBAR] |Injects the "tool bar" template.  | Injected as part of module |
 | [DCF:TEMPLATE-TOOLBARSEARCHPOPUP] |Injects the "tool bar search popup" template.  |[Toolbar](Toolbar-Template)|
+| [DCF:LOGINLINK] |Injects the DNN login URL  | |
+| [DCF:LOGINPOPUPLINK] |Injects the "topic actions" template.  | | 
 
 ## Utility Tokens 
-|Token | Description | Sample Value | Template Example | Used in Templates |
-| -------------------------- | - | - |- |-|
-| [ADDREPLY] |Renders a button used to add a reply. | |  |[TopicsView](Topics-View-Template)|
-| [ADDTOPIC] |Renders a button used to add a new topic. | |  |[TopicView](Topic-View-Template)|
-| [AF:CONTROL:ADDFAVORITE] | Adds a button that will add the page to the browser favorites menu.| |  |[ForumView](Forum-View-Template)|
-| [AF:CONTROL:EMAIL] | A small envelope icon used for emailing posts.| |  |[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
-| [AF:CONTROL:PRINTER] | A small printer icon that links to a printer friendly display.| |  |[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
-|[BANNER] |Inserts a banner ad.  | |  |[TopicView](Topic-View-Template)|
-|[BREADCRUMB]|The breadcrumb style forum navigation bar.|||[ForumView](Forum-View-Template)|
-|[JUMPTO]|A small drop down list of the forums, allowing fast navigation.|||[ForumView](Forum-View-Template), [TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
-|[MINISEARCH]|The small search box.|||[TopicsView](Topics-View-Template)|
-|[QUICKREPLY]|The quick reply form.|||[TopicView](Topic-View-Template)|
-|[WHOSONLINE]|A list of the currently online users.|||[ForumView](Forum-View-Template)|
+|Token | Description | Template Example | Used in Templates |
+| -------------------------- | - |- |-|
+| [DCF:LOGINLINK] |Injects the DNN login URL   |`[DCF:LOGINLINK|Please <a href="{0}">login</a> to join the conversation.]`||
+| [DCF:LOGINPOPUPLINK] |Injects DNN login popup URL |  `[DCF:LOGINPOPULINK|Please <a href="[DCF:LOGINLINK]" onclick="return `{0}`;">login</a> to join the conversation|Please <a href="[DCF:LOGINLINK]">login</a> to join the conversation.]`||
+| [ADDREPLY] |Renders a button used to add a reply. |   |[TopicsView](Topics-View-Template)|
+| [ADDTOPIC] |Renders a button used to add a new topic. | |[TopicView](Topic-View-Template)|
+| [AF:CONTROL:ADDFAVORITE] | Adds a button that will add the page to the browser favorites menu. |  |[ForumView](Forum-View-Template)|
+| [AF:CONTROL:EMAIL] | A small envelope icon used for emailing posts. |  |[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
+| [AF:CONTROL:PRINTER] | A small printer icon that links to a printer friendly display.|  |[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
+|[BANNER] |Inserts a banner ad.  |  |[TopicView](Topic-View-Template)|
+|[BREADCRUMB]|The breadcrumb style forum navigation bar.||[ForumView](Forum-View-Template)|
+|[JUMPTO]|A small drop down list of the forums, allowing fast navigation.||[ForumView](Forum-View-Template), [TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
+|[MINISEARCH]|The small search box.||[TopicsView](Topics-View-Template)|
+|[QUICKREPLY]|The quick reply form.||[TopicView](Topic-View-Template)|
+|[WHOSONLINE]|A list of the currently online users.||[ForumView](Forum-View-Template)|

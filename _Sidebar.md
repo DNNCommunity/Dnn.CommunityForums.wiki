@@ -1,6 +1,7 @@
 # Getting Started
 
 * [Installation](Installation)
+  * [Upgrading to 8.0](Upgrading-to-Version-8.0)
 * [Configuration](Configuration)
 * [Get in Touch](Connect)
 

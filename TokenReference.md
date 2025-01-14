@@ -346,7 +346,7 @@ Note: All of these tokens render a UI element, and apply the DNN Community Forum
 ## Utility Tokens 
 |Token | Description | Template Example | Used in Templates |
 | -------------------------- | - |- |-|
-| [DCF:LOGINLINK] |Injects the DNN login URL   `[DCF:LOGINLINK\|`Please <a href="{0}">login</a> to join the conversation.]`||
+| [DCF:LOGINLINK] |Injects the DNN login URL   |[DCF:LOGINLINK\|`Please <a href="{0}">login</a> to join the conversation.]`||
 | [DCF:LOGINPOPUPLINK] |Injects DNN login popup URL |[DCF:LOGINPOPULINK\|`Please <a href="[DCF:LOGINLINK]" onclick="return `{0}`;">login</a> to join the conversation|Please <a href="[DCF:LOGINLINK]">login</a> to join the conversation.]`||
 | [ADDREPLY] |Renders a button used to add a reply. |   |[TopicsView](Topics-View-Template)|
 | [ADDTOPIC] |Renders a button used to add a new topic. | |[TopicView](Topic-View-Template)|

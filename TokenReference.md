@@ -344,28 +344,10 @@ Note: All of these tokens render a UI element, and apply the DNN Community Forum
 | [DCF:LOGINPOPUPLINK] |Injects the "topic actions" template.  | | 
 
 ## Utility Tokens 
-<<<<<<< HEAD
-|Token | Description | Sample Value | Template Example | Used in Templates |
-| -------------------------- | - | - |- |-|
-| [DCF:LOGINLINK] |Returns link to DNN login page. | https://localhost/en-us/Login?returnurl=%2fen-us%2fForums | [DCF:LOGINLINK\|Please `<a href="{0}">login</a>` to post a reply. |[TopicsView](Topics-View-Template)|
-| [DCF:LOGINPOPUPLINK] |Returns link to DNN login page if popups allowed. |`<a id="dnn_dnnLogin_enhancedLoginLink" title="Login" class="LoginLink" rel="nofollow" onclick="return dnnModal.show('https://localhost/en-us/Login?returnurl=/en-us/Forums&amp;popUp=true',/*showReturn*/true,300,650,true,'')" href="https://localhost/en-us/Login?returnurl=%2fen-us%2fForums">Login</a>` | [DCF:LOGINLINK\|Please `<a href="{0}"[DCF:LOGINPOPUPLINK\| onclick="return {0};"]>login</a>` to post a reply.]|[TopicView](Topic-View-Template),[TopicsView](Topics-View-Template)|
-| [ADDREPLY] |Renders a button used to add a reply. | |  |[TopicsView](Topics-View-Template)|
-| [ADDTOPIC] |Renders a button used to add a new topic. | |  |[TopicView](Topic-View-Template)|
-| [AF:CONTROL:ADDFAVORITE] | Adds a button that will add the page to the browser favorites menu.| |  |[ForumView](Forum-View-Template)|
-| [AF:CONTROL:EMAIL] | A small envelope icon used for emailing posts.| |  |[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
-| [AF:CONTROL:PRINTER] | A small printer icon that links to a printer friendly display.| |  |[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
-|[BANNER] |Inserts a banner ad.  | |  |[TopicView](Topic-View-Template)|
-|[BREADCRUMB]|The breadcrumb style forum navigation bar.|||[ForumView](Forum-View-Template)|
-|[JUMPTO]|A small drop down list of the forums, allowing fast navigation.|||[ForumView](Forum-View-Template), [TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
-|[MINISEARCH]|The small search box.|||[TopicsView](Topics-View-Template)|
-|[QUICKREPLY]|The quick reply form.|||[TopicView](Topic-View-Template)|
-|[WHOSONLINE]|A list of the currently online users.|||[ForumView](Forum-View-Template)|
-
-=======
 |Token | Description | Template Example | Used in Templates |
 | -------------------------- | - |- |-|
-| [DCF:LOGINLINK] |Injects the DNN login URL   |`[DCF:LOGINLINK|Please <a href="{0}">login</a> to join the conversation.]`||
-| [DCF:LOGINPOPUPLINK] |Injects DNN login popup URL |  `[DCF:LOGINPOPULINK|Please <a href="[DCF:LOGINLINK]" onclick="return `{0}`;">login</a> to join the conversation|Please <a href="[DCF:LOGINLINK]">login</a> to join the conversation.]`||
+| [DCF:LOGINLINK] |Injects the DNN login URL   `[DCF:LOGINLINK\|`Please <a href="{0}">login</a> to join the conversation.]`||
+| [DCF:LOGINPOPUPLINK] |Injects DNN login popup URL |[DCF:LOGINPOPULINK\|`Please <a href="[DCF:LOGINLINK]" onclick="return `{0}`;">login</a> to join the conversation|Please <a href="[DCF:LOGINLINK]">login</a> to join the conversation.]`||
 | [ADDREPLY] |Renders a button used to add a reply. |   |[TopicsView](Topics-View-Template)|
 | [ADDTOPIC] |Renders a button used to add a new topic. | |[TopicView](Topic-View-Template)|
 | [AF:CONTROL:ADDFAVORITE] | Adds a button that will add the page to the browser favorites menu. |  |[ForumView](Forum-View-Template)|
@@ -377,4 +359,4 @@ Note: All of these tokens render a UI element, and apply the DNN Community Forum
 |[MINISEARCH]|The small search box.||[TopicsView](Topics-View-Template)|
 |[QUICKREPLY]|The quick reply form.||[TopicView](Topic-View-Template)|
 |[WHOSONLINE]|A list of the currently online users.||[ForumView](Forum-View-Template)|
->>>>>>> 7780f15d9a025c15821967f8cf70fc5b1b7f20fd
+

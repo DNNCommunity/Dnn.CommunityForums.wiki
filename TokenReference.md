@@ -336,23 +336,23 @@ Note: All of these tokens render a UI element, and apply the DNN Community Forum
 
 |Token | Description | Used in Templates |
 | -------------------------- | - | - |
-| [DCF:TEMPLATE-POSTACTIONS] |Injects the "post actions" template.  | [TopicView](Topic-View-Template)|
-| [DCF:TEMPLATE-TOPICACTIONS] |Injects the "topic actions" template.  | [TopicsView](Topics-View-Template)|
-| [DCF:TEMPLATE-TOOLBAR] |Injects the "tool bar" template.  | Injected as part of module |
-| [DCF:TEMPLATE-TOOLBARSEARCHPOPUP] |Injects the "tool bar search popup" template.  |[Toolbar](Toolbar-Template)|
-| [DCF:LOGINLINK] |Injects the DNN login URL  | |
-| [DCF:LOGINPOPUPLINK] |Injects the "topic actions" template.  | | 
+|[DCF:TEMPLATE-POSTACTIONS] |Injects the "post actions" template.  | [TopicView](Topic-View-Template)|
+|[DCF:TEMPLATE-TOPICACTIONS] |Injects the "topic actions" template.  | [TopicsView](Topics-View-Template)|
+|[DCF:TEMPLATE-TOOLBAR] |Injects the "tool bar" template.  | Injected as part of module |
+|[DCF:TEMPLATE-TOOLBARSEARCHPOPUP] |Injects the "tool bar search popup" template.  |[Toolbar](Toolbar-Template)|
+|[DCF:LOGINLINK] |Injects the DNN login URL  | |
+|[DCF:LOGINPOPUPLINK] |Injects the "topic actions" template.  | | 
 
 ## Utility Tokens 
 |Token | Description | Template Example | Used in Templates |
 | -------------------------- | - |- |-|
-| [DCF:LOGINLINK] |Injects the DNN login URL   |[DCF:LOGINLINK\|`Please <a href="{0}">login</a> to join the conversation.]`||
-| [DCF:LOGINPOPUPLINK] |Injects DNN login popup URL |[DCF:LOGINPOPULINK\|`Please <a href="[DCF:LOGINLINK]" onclick="return '{0}';">login</a> to join the conversation\|Please <a href="[DCF:LOGINLINK]">login</a> to join the conversation.]`||
-| [ADDREPLY] |Renders a button used to add a reply. |   |[TopicsView](Topics-View-Template)|
-| [ADDTOPIC] |Renders a button used to add a new topic. | |[TopicView](Topic-View-Template)|
-| [AF:CONTROL:ADDFAVORITE] | Adds a button that will add the page to the browser favorites menu. |  |[ForumView](Forum-View-Template)|
-| [AF:CONTROL:EMAIL] | A small envelope icon used for emailing posts. |  |[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
-| [AF:CONTROL:PRINTER] | A small printer icon that links to a printer friendly display.|  |[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
+|[DCF:LOGINLINK] |Injects the DNN login URL   |[DCF:LOGINLINK\|`Please <a href="{0}">login</a> to join the conversation.]`||
+|[DCF:LOGINPOPUPLINK] |Injects DNN login popup URL |[DCF:LOGINPOPULINK\|`Please <a href="[DCF:LOGINLINK]" onclick="return '{0}';">login</a> to join the conversation\|Please <a href="[DCF:LOGINLINK]">login</a> to join the conversation.]`||
+|[ADDREPLY] |Renders a button used to add a reply. |   |[TopicsView](Topics-View-Template)|
+|[ADDTOPIC] |Renders a button used to add a new topic. | |[TopicView](Topic-View-Template)|
+|[AF:CONTROL:ADDFAVORITE] | Adds a button that will add the page to the browser favorites menu. |  |[ForumView](Forum-View-Template)|
+|[AF:CONTROL:EMAIL] | A small envelope icon used for emailing posts. |  |[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
+|[AF:CONTROL:PRINTER] | A small printer icon that links to a printer friendly display.|  |[TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
 |[BANNER] |Inserts a banner ad.  |  |[TopicView](Topic-View-Template)|
 |[BREADCRUMB]|The breadcrumb style forum navigation bar.||[ForumView](Forum-View-Template)|
 |[JUMPTO]|A small drop down list of the forums, allowing fast navigation.||[ForumView](Forum-View-Template), [TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|

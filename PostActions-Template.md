@@ -1,7 +1,7 @@
 # PostActions
 (New template in 08.02.00)
 
-Can be injected into [[TopicView|(Templates/Topic-View-Template)]] template using token [DCF:TOOLBAR:POSTACTIONS]
+Injected into [[TopicView|(Topic-View-Template)]] template using token [DCF:TEMPLATE-POSTACTIONS]
 
 ## Delivered Template
 `<ul>`

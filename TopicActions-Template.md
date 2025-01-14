@@ -1,6 +1,8 @@
 # TopicActions
 (New template in 08.02.00)
 
+Injected into [[TopicsView|(Topics-View-Template)]] template using token [DCF:TEMPLATE-TOPICACTIONS]
+
 ## Delivered Template
 
 `[FORUMTOPIC:ACTIONQUICKEDITONCLICK|<a href="javascript:void(0)" title="[RESX:TopicQuickEdit]" onclick="{0}"><i class="fa fa-cog fa-fw fa-blue"></i></a>]`

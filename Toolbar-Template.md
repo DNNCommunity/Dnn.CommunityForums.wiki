@@ -1,7 +1,7 @@
 # Toolbar
 
 Automatically injected into module views.
-Can be injected into [ForumView](Templates/Forum-View-Template)] template using token \[TOOLBAR\]
+Can be injected into [ForumView](Forum-View-Template)] template using token [DCF:TEMPLATE-TOOLBAR]
 
 ## Delivered/Sample Template
 

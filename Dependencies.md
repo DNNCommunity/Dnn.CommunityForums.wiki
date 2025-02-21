@@ -2,7 +2,8 @@
 
 The Community Forums module requires:
 
-* DNN version 09.09.00 or higher
+* DNN Community Forums 8.x requires DNN version 09.09.00 or higher
+* NOTE: DNN Community Forums 9.0 will require DNN version 09.11.00 or higher
 
 The Community Forums module loads external libraries:
 

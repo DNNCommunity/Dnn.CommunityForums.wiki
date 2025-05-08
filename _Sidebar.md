@@ -49,3 +49,4 @@
 * [Error Upgrading to 7.00.07](Error-Upgrading-to-Version-07.00.07)
 * [Error Orphaned Forums](Error‐Resolving-orphaned-Forums)
 * [Error Orphaned Permissions](Error‐resolving-orphaned-permissions-for-Forums-or-Forum-Groups)
+* [Error Deleting a topic](Error-deleting-a-topic)

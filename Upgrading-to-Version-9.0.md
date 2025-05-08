@@ -25,6 +25,7 @@ The customized template then displays:
 ![image](https://github.com/user-attachments/assets/3a50feef-f678-47de-a36f-61d72d44cced)
 
 In V9, this changes. You don’t assign individual templates anymore. You just specify an (optional) string as a file name suffix for desired forums or groups.
+
 ![image](https://github.com/user-attachments/assets/d3656bd9-edbc-45f9-9eab-287283f96492)
 
 You make your edits directly on the file (using the editor of your choice):

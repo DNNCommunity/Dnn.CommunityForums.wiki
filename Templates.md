@@ -1,4 +1,4 @@
-# Template Usage
+# Template Usage (v8.x and prior)
 In the Control Pane and Module Settings you can select what Templates the module should use.   
 
 When you select "Default" the default Templates stored in the "\DesktopModules\ActiveForums\config\templates" folder are used. 

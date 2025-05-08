@@ -3,6 +3,8 @@
 
 [ForumView](Forum-View-Template)
 
+[Likes](Likes-Template)
+
 [ModEmail](ModEmail-Template)
 
 [PostInfo](PostInfo-Template)

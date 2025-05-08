@@ -9,5 +9,9 @@ This prevents PUT and DELETE APIs.
 ![image](https://github.com/user-attachments/assets/41f99af3-3691-4062-ab82-4eb58fdea5d6)
 
 See also these for further discussion
+
+https://github.com/DNNCommunity/Dnn.CommunityForums/issues/1277
+
 https://github.com/dnnsoftware/Dnn.Platform/issues/6027
+
 https://github.com/2sic/2sxc/issues/2205

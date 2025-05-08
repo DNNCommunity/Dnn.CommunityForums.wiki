@@ -5,9 +5,7 @@ Starting in version 8, templates are stored in files rather than in the database
 
 # (v9 and newer)
 
-In prior versions, when you wanted to customize a template used in the Forums module, you would copy the existing template (in the control panel) and change it. For example, you might want to put some text on a moderated forum’s “topics view” page, so you create a new template:
-
-![image](https://github.com/user-attachments/assets/aa52bb0c-2274-41a6-801c-e07ff6fc6918)
+In prior versions, when you wanted to customize a template used in the Forums module, you would copy the existing template (in the control panel) and change it. For example, you might want to put some text on a moderated forum’s “topics view” page, so you create a new template.
 
 In V9, this changes. You don’t assign individual templates anymore. You just specify an (optional) string as a file name suffix for desired forums or groups.
 

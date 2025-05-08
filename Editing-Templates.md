@@ -15,17 +15,30 @@ In this example, I want to have two versions of a particular template; one for m
 
 ![image](https://github.com/user-attachments/assets/d3656bd9-edbc-45f9-9eab-287283f96492)
 
-You then navigate to the `templates` folder for your selected theme
-(it's under \DesktopModules\ActiveForums....)
+
+## Determine which template file needs to be copied & customized
+ 
+( Note: template files are in \DesktopModules\ActiveForums....)
+
+The `templates` folder under your selected theme probably only includes templates that have been customized for that theme. 
+
+
 ![image](https://github.com/user-attachments/assets/3bb43c2d-c953-4806-bcac-55660f30e916)
 
-The `templates` folder under your selected theme probably only includes templates that have been customized for that theme. There are many more templates shipped with the Forums module, so you might have to go to this folder to get the file that you want to customize and copy:
+There are many more templates shipped with the Forums module, so you might have to go to this folder to get the file that you want to customize and copy:
 ![image](https://github.com/user-attachments/assets/5706f0bb-1012-4d58-8155-9ee81cfa27a0)
 
-
 Copy the template file and rename to match the new filename suffix you entered above, and then make your edits directly on the file (using the editor of your choice):
+
+Here I've copied the "standard" `TopicsView.ascx` from my theme, and renamed the copy to be `TopicsView-Moderated.ascx`.
  
 ![image](https://github.com/user-attachments/assets/f88d24a6-862e-4aaa-92be-59e3e0f86737)
+
+Once you've saved your customized template, it will then be used.
+If you are working on customizing templates, make sure you turn off template caching, and turn it back on later.
+![image](https://github.com/user-attachments/assets/e993ed6a-c85d-4693-bc59-a1577b9fa647)
+
+## Template loading in action
 
 If there’s a matching file, it will get used; if not, it will use the default (for your theme, or if not part of your theme, it will use the module’s defaults)
 
@@ -38,12 +51,4 @@ With a match,
 ![image](https://github.com/user-attachments/assets/d986f2e4-7047-4401-8d60-59c056a229e1)
 
 This works across all templates. No more database table. No longer necessary to specifically set each template for each forum group and/or forum.
-
-Lastly, if you are working on templates, make sure you turn off template caching, and turn it back on later.
-![image](https://github.com/user-attachments/assets/e993ed6a-c85d-4693-bc59-a1577b9fa647)
-
-
-
-
-
 

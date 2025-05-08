@@ -12,6 +12,15 @@ First, if you're upgrading from a version earlier than 8.0, you NEED to view the
 
 _(tl;dr if you've never used customized templates with the Forums module, you probably can skip this section...)_
 
+Community Forums 9.0 enhances the way templates are retrieved by using a naming convention of `TemplateName{-suffix}.ascx` where the suffix is assigned to desired forum groups/forums. This eliminates control panel assignments for each forum group and/or forum to specific templates. For example, if you want a customized `TopicsView` template for moderated forums, create a `TopicsView-moderated.ascx` template, and use _moderated_ as the filename suffix for moderated forums.
+
+If in prior versions you had customized templates, you will need to manually handle this migration by:
+- determining which forums use which customized templates
+- moving those templates to use the proper naming convention and customization suffix
+- assigning the suffix to the affected forum groups/forums
+
+It sounds like a lot of work, but it's really simple.
+
 In prior versions, when you wanted to customize a template used in the Forums module, you would copy the existing template (in the control panel) and change it. For example, you might want to put some text on a moderated forum’s “topics view” page, so you create a new template:
 
 ![image](https://github.com/user-attachments/assets/aa52bb0c-2274-41a6-801c-e07ff6fc6918)

@@ -33,12 +33,12 @@
 * [What's New (RSS)](Complementary-Modules-What's-New)
 * [Forums Viewer](Complementary-Modules-Forums-Viewer)
 
-# Checklists
+# Developing
+* [Setting Up Development Environment](Developer-Environment)
+* [Implementing Database Changes](Implementing-Database-Changes)
 * [Release Testing](Release-Testing-Checklist)
 * [Release Packaging](Release-Packaging-Checklist)
 * [Theme Packaging](Theme-Packaging-Checklist)
-
-# Addenda
 * Database Models
   * [Database model version 8.2](Database-Model-Version-8.2)
   * Previous Versions

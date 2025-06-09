@@ -1,5 +1,3 @@
-# Implementing a Database Change
-
 To make a database change to a DNN module, you need:
  
 1. a SQL script, which is packaged as part of a `xx.yy.zz.SqlDataProvider` file. Depending on where we are in a release, there may be an existing .SqlDataProvider file if there are previous pull requests for the in-process version. Otherwise, you need to create an empty file. Don't get hung up on the xx.yy.zz versioning, as the project owners will review and adjust if needed. 

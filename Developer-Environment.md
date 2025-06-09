@@ -4,7 +4,7 @@
 
 ## VS Code
 Generally, we use Visual Studio but you can now work with the project in VS Code if desired.
-(requires C# Dev Kit)
+(requires [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit))
 
  
 ## SQL Server 

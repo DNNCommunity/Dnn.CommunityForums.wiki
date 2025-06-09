@@ -23,7 +23,6 @@ https://stackoverflow.com/questions/2095318/how-to-add-database-script-in-dnn-cu
 And here is a pull request within our project that includes the .SqlDataProvider file, but no manifest
 https://github.com/DNNCommunity/Dnn.CommunityForums/pull/1104
 
-Lastly, here is a wiki on DNN module development
-https://www.dnnsoftware.com/wiki/module-development
+Lastly, here is a wiki on DNN module development: https://www.dnnsoftware.com/wiki/module-development
 (some of this is old but still applicable).
 

@@ -1,6 +1,13 @@
 # Code tree preparation  
 * Ensure all outstanding pull requests intended for release have been merged to `dev` branch. 
 
+# Verify manifests
+* Versions correct for Forums module, Forums Viewer and What's Next module
+* SQL script present and versions correct
+* Cleanup script (if applicable for given version) in manifest and present in solution
+* Create issue and pull request for manifest changes
+* Merge manifest updates to `dev`
+
 # Update release notes  
 * Note: GitHub has an option to do this during "draft new release", but Will uses a different process, so ...
   * Query the milestone to show all Issues and PRs. 
@@ -33,13 +40,6 @@
 * Merge `dev` and `master` branches  
 * From `master` branch, draft a new release
   * Select `Set as latest release` 
-
-# Verify manifests
-* Versions correct for Forums module, Forums Viewer and What's Next module
-* SQL script present and versions correct
-* Cleanup script (if applicable for given version) in manifest and present in solution
-* Create issue and pull request for manifest changes
-* Merge manifest updates to `dev`
 
 # Update `master` branch
 * Sync `dev` branch to `master` branch

@@ -21,7 +21,7 @@ You need to create your own fork of DNN Community Forums. Within your own fork, 
 Always use at least the minimum supported version; see [Dependencies](Dependencies).
 Install a baseline DNN instance; you can use [NvQuickSite](https://www.nvquicksite.com/) as a starting point.
 
-Additional References:
+## Additional References
 
 [Dependencies](Dependencies)
 

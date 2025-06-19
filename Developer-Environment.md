@@ -3,10 +3,6 @@
 ## Visual Studio 2022 (any edition)
 Install `ASP.NET and web development` workload, which includes .NET Framework 4.8.x and WebForms
 
-## .NET Framework 2.0
-Currently, the module build process includes a very old .DLL (`MSBuild.Community.Tasks.dll`) that targets .NET Framework 2.0. For the module build process to complete successfully, you need to install .NET Framework 3.5, which includes .NET Framework 2.0.
-https://learn.microsoft.com/en-us/dotnet/framework/install/dotnet-35-windows
-
 ## VS Code
 Generally, we use Visual Studio but you can now work with the project in VS Code if desired.
 (requires [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit))

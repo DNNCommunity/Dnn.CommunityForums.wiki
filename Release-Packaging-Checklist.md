@@ -20,8 +20,12 @@
 # Packaging  
 * First, ensure you're on the `dev` or `master` branch, based on the type of release you'll be creating  
 * Ensure the branch is updated from the appropriate Git remote  
-* Build the solution in `debug` mode. 
-* If successful, now build the solution in `release` mode. 
+
+
+## Local build in Visual Studio
+* Build first for `debug` (to create .pdb files)
+* If successful, now build the solution in `release` mode (to build package file)
+
 * Find the package in the `website` folder one level up from the solution.  
   * Look in the `~/website/Install/Module/` folder for the installation and symbols packages.  
 * Test the installation package using [EVS](https://evs.dnnsoftware.com/).  
@@ -35,30 +39,42 @@
   * Select `Create a discussion for this release` 
   * Update the discussion content body to make the release download more obvious. 
 
-# Creating a new GA release
-* Copy release notes from the project to the release in GitHub  
-* Merge `dev` and `master` branches  
-* From `master` branch, draft a new release
-  * Select `Set as latest release` 
-
-# Update `master` branch
-* Sync `dev` branch to `master` branch
-* Sync local repo copy of `master`
-
-# Local build in Visual Studio
-* Build first for `debug` (to create .pdb files)
-* Build for `release` (to build package file)
-
-# Verify Extension 
+## Verify Extension 
 * DNN EVS (https://evs.dnnsoftware.com/)
 * Install on a local copy of dnncommunity.org
 
-# Post release to GitHub.com
+## Post release to GitHub.com
 * Go back to draft release
 * Add binaries
+  * Look in the `~/website/Install/Module/` folder for the installation and symbols packages.  
+* Publish release
+
+## Announce on Awareness Channels
+* GitHub discussions
+* dnncommunity.org Announcements forum (or blog post?)
+
+# Creating a new GA release
+* Copy release notes from the project to the release in GitHub  
+
+## Update `master` branch
+* Sync local repo copy of `master`
+* Merge `dev` and `master` branches  
+
+* From `master` branch, draft a new release
+  * Select `Set as latest release` 
+
+
+## Verify Extension 
+* DNN EVS (https://evs.dnnsoftware.com/)
+* Install on a local copy of dnncommunity.org
+
+## Post release to GitHub.com
+* Go back to draft release
+* Add binaries
+  * Look in the `~/website/Install/Module/` folder for the installation and symbols packages.  
 * Publish release
 * Close milestone
 
-# Announce on Awareness Channels
+## Announce on Awareness Channels
 * GitHub discussions
 * dnncommunity.org Announcements forum (or blog post?)

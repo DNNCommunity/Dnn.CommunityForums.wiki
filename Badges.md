@@ -58,3 +58,8 @@ To get started, new installations and upgrades of DNN Community Forums will be c
 * Engaged Reader - awarded once a user has read 10 topics
 * Avid Reader - awarded once a user has read 20 topics
 * MVP - awarded manually by the administrator
+
+## Tokens / Templates
+
+New tokens added with \[BADGE:*\] prefix :
+See [user badge tokens](TokenReference#user-badge-badge)

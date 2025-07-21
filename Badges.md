@@ -1,13 +1,36 @@
 New in 09.00.00, badges are a way to reward forum users for their participation.
 Once awarded, badges remain with the user forever. Badges can be manually removed by an administrator. Note however, that this is really only effective for a manually awarded badge, since removing an automatically-awarded badge will just be re-awarded in the future.
 
+## Control Panel
+
+Badges are managed in the Control Panel:
+
+<img width="962" height="273" alt="image" src="https://github.com/user-attachments/assets/cd6830b0-edf5-4eff-9fde-fd00b50f1b86" />
+
+### Badge Options
+
+<img width="598" height="643" alt="image" src="https://github.com/user-attachments/assets/4e112494-d153-4898-bbd0-db001a6522a0" />
+
+* Badge - name of the badge
+* Description - will display as a popup tooltip over the badge; used to describe the badge and how it is awarded
+* Sort Order - badges with higher numbers are display more prominently in the user's profile
+* Metric - how a badge award is determined (see below)
+* Threshold - combined with the metric to determine how badge is award (see below)
+* Image - what badge image to display (images are stored in `DNNCommunityForums/badges` under portal root
+* Send user a notification when awarded - will send a DNN notification to the user when badge is awarded
+* Don't send an older user a notification when backfilling awards - prevents sending badge award notifications to existing users when first awarding badges after an upgrade
+
 ## Scheduled job
 
 Badges that are based on metrics are awarded automatically using a scheduled job that runs (by default) daily.
 
+<img width="684" height="815" alt="image" src="https://github.com/user-attachments/assets/b0567636-855b-4a47-b4c6-8a5986a76bcb" />
+
+
 ## Badge Images
 
 Badge images are stored in the "DNNCommunity/Badges" folder in the Portal root:
+
 <img width="360" height="163" alt="image" src="https://github.com/user-attachments/assets/be3045af-3df1-4f8f-a9ab-1e7360096397" />
 
 ## Metrics

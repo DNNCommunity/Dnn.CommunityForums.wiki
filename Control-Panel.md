@@ -190,7 +190,8 @@ Once topics have been created using the categories, you can filter the list of t
 (new in 09.01.00)
 
 Badges are configured in the Control Panel:
-<img width="360" height="102" alt="image" src="https://github.com/user-attachments/assets/67f587e4-398f-468a-a07a-506ac57d96fd" />
+<img width="962" height="273" alt="image" src="https://github.com/user-attachments/assets/eb4a99ca-e579-4f49-be42-6c96502d8fbb" />
+
 
 For more information on badges: 
 [Badges](Badges)

@@ -143,7 +143,7 @@ Storing attachments in the database is much more secure.
 
 ## Templates
 
-The [Templates](Templates) menu provides you with an interface to edit an existing template or add your own custom templates. Editing templates is for advanced users; however, to open one, simply click its name in the list.
+Templates have been updated in 09.00.00, and no longer require the Control Panel. See [Templates](Templates).
 
 
 ## Filters
@@ -185,3 +185,7 @@ when a new forum post is created, you can select which categories it belongs to.
 ![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/db02f202-4ed1-41ac-8ff3-8f4f8b81c799)
 
 Once topics have been created using the categories, you can filter the list of topics in a forum based on which categories they belong to. A single forum post can belong to multiple categories.
+
+## Badges
+(new in 09.01.00)
+[Badges](Badges)

@@ -54,8 +54,9 @@ In addition, these user tokens are specific to DNN Community Forums:
 | [FORUMUSER:TOTALPOINTS]||
 | [FORUMUSER:RANKDISPLAY]|Displays the picture representing a user'�'s rank.||[TopicView](Topic-View-Template)|
 | [FORUMUSER:RANKNAME]|The name of a users rank.||[TopicView](Topic-View-Template)|
-| [FORUMUSER:USERSTATUS]|Shows if a user is online or offline.||[TopicView](Topic-View-Template)|
+| [FORUMUSER:USERSTATUS]||[TopicView](Topic-View-Template)|
 | [FORUMUSER:USERSTATUSCSS]||
+| [FORUMUSER:BADGES]|Displays badges awarded to user (new in 09.01.00); use \[FORUMUSER:BADGES:nn\] where nn is number of badges to display; otherwise 5 badges will display|[UserBadge](User-Badge-Template)|[ProfileInfo](Profile-Info-Template)
 
 ## Forum Author ([FORUMAUTHOR:\*])
 
@@ -89,6 +90,9 @@ In addition, these user tokens are specific to DNN Community Forums:
 | [FORUMAUTHOR:RANKNAME]|The name of a users rank.|||[TopicView](Topic-View-Template)|
 | [FORUMAUTHOR:USERSTATUS]|Shows if a user is online or offline.|||[TopicView](Topic-View-Template)|
 | [FORUMAUTHOR:USERSTATUSCSS]|||
+| [FORUMAUTHOR:BADGES]|Displays badges awarded to user (new in 09.01.00); use \[FORUMAUTHOR:BADGES:nn\] where nn is number of badges to display; otherwise 5 badges will display|[UserBadge](User-Badge-Template)|[ProfileInfo](Profile-Info-Template)
+
+
 
 
 ## Forum Group ([FORUMGROUP:\*])
@@ -297,6 +301,16 @@ Note: All of these tokens render a UI element, and apply the DNN Community Forum
 |[FORUMLIKE:USERFIRSTNAME]  | The first name of the user who liked the post or reply.| | |
 |[FORUMLIKE:USERLASTNAME]  | The last name of the user who liked the post or reply.| | |
 |[FORUMLIKE:USEREMAIL]  | The email of the user who liked the post or reply.| | |
+
+## User Badge ([BADGE:\*])
+
+|Token | Description | Used in Templates |
+| -------------------------- | - | -|
+|[BADGE:ID] |The (internal) primary key id of the badge. | 
+|[BADGE:NAME] |The name of the badge. | [UserBadge](User-Badge-Template)|
+|[BADGE:DESCRIPTION] |The (longer) description of the badge. | [UserBadge](User-Badge-Template)|
+|[BADGE:IMAGEURL] |The URL of the badge image; use \[BADGE:IMAGEURL:nn\] where nn is width/height to display. | [UserBadge](User-Badge-Template)|
+|[BADGE:DATEASSIGNED] |The date/time the badge was assigned to the user. | [UserBadge](User-Badge-Template)|
 
 ## Email Notification Tokens 
 |Token | Description | Template Example | Used in Templates |

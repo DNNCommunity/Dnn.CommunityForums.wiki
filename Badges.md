@@ -29,7 +29,7 @@ Badges that are based on metrics are awarded automatically using a scheduled job
 
 ## Badge Images
 
-Badge images are stored in the "DNNCommunity/Badges" folder in the Portal root:
+Badge images are stored in the `DNNCommunity/Badges` folder in the Portal root:
 
 <img width="360" height="163" alt="image" src="https://github.com/user-attachments/assets/be3045af-3df1-4f8f-a9ab-1e7360096397" />
 

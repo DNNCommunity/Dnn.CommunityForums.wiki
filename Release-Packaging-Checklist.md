@@ -1,6 +1,9 @@
 # Code tree preparation  
 * Ensure all outstanding pull requests intended for release have been merged to `dev` branch. 
 
+# Update Assembly versions
+* Update the version in the .csproj files for the project
+
 # Verify manifests
 * Versions correct for Forums module, Forums Viewer and What's Next module
 * SQL script present and versions correct

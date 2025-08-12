@@ -308,7 +308,9 @@ Note: All of these tokens render a UI element, and apply the DNN Community Forum
 | -------------------------- | - | -|
 |[BADGE:ID] |The (internal) primary key id of the badge. | 
 |[BADGE:NAME] |The name of the badge. | [UserBadge](User-Badge-Template)|
+|[BADGE:AWARDCOUNT] |The number of times the user has earned this badge. | [UserBadge](User-Badge-Template)|
 |[BADGE:DESCRIPTION] |The (longer) description of the badge. | [UserBadge](User-Badge-Template)|
+|[BADGE:IMAGEMARKUP] |HTML markup to display with the badge.| [UserBadge](User-Badge-Template)|
 |[BADGE:IMAGEURL] |The URL of the badge image; use \[BADGE:IMAGEURL:nn\] where nn is width/height to display. | [UserBadge](User-Badge-Template)|
 |[BADGE:DATEASSIGNED] |The date/time the badge was assigned to the user. | [UserBadge](User-Badge-Template)|
 

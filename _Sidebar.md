@@ -16,7 +16,7 @@
 * [Tags](Control-Panel#tags)
 * [Categories](Control-Panel#categories)
 * Attachments
-* [Badges](Badges) (new in 9.1)
+* [Badges](Badges) (upcoming in 9.2)
 
 # Advanced Features
 

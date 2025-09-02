@@ -187,7 +187,7 @@ when a new forum post is created, you can select which categories it belongs to.
 Once topics have been created using the categories, you can filter the list of topics in a forum based on which categories they belong to. A single forum post can belong to multiple categories.
 
 ## Badges
-(new in 09.01.00)
+(new in 09.02.00)
 
 Badges are configured in the Control Panel:
 <img width="962" height="273" alt="image" src="https://github.com/user-attachments/assets/eb4a99ca-e579-4f49-be42-6c96502d8fbb" />

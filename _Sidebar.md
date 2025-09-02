@@ -16,7 +16,10 @@
 * [Tags](Control-Panel#tags)
 * [Categories](Control-Panel#categories)
 * Attachments
-* [Badges](Badges) (upcoming in 9.2)
+* [Avatar injection](Avatar-Injection) (new in 9.1)
+* [Recycle Bin](Recycle-Bin) (new in 9.1)
+* [Badges](Badges) (new in 9.2)
+* [user Mentions](User-Mentions) (new in 9.3)
 
 # Advanced Features
 

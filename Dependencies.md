@@ -3,7 +3,7 @@
 The Community Forums module requires:
 
 * DNN Community Forums 8.x requires DNN version 09.09.00 or higher
-* NOTE: DNN Community Forums 9.0 will require DNN version 09.11.00 or higher
+* DNN Community Forums 9.s requires DNN version 09.11.00 or higher
 
 The Community Forums module loads external libraries:
 
@@ -26,5 +26,9 @@ The DNN Client Resource Management will do a comparison for all extensions  with
 
 More information: [DNN Client Resource Management documentation](https://docs.dnncommunity.org/content/tutorials/client-resources/index.html)
 
+
+
+## DataTables.Net 2.3.3
+As of version 9.1 of the module, this dependency is installed to `~/DesktopModules/ActiveForums/Resources` and loaded using the DNN Client Resource Management APIs from code. It is a JavaScript library to wrap HTML tables to add paging, search, etc.; used for legacy WebForms GridView controls.
 
 ## NewtonSoft JSON 13.0.3

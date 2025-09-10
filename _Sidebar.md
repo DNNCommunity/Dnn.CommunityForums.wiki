@@ -59,4 +59,4 @@
 
 
 # Migrations
-* [Migration from DNN Core Forums (v5)] (Migration-from-DNN-Forums-5)
+* [Migration from DNN Core Forums (v5)](Migration-from-DNN-Forums-5)

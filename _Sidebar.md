@@ -56,3 +56,7 @@
 * [Error Orphaned Forums](Error‐Resolving-orphaned-Forums)
 * [Error Orphaned Permissions](Error‐resolving-orphaned-permissions-for-Forums-or-Forum-Groups)
 * [Error Deleting a topic](Error-deleting-a-topic)
+
+
+# Migrations
+* [Migration from DNN Core Forums (v5)] (Migration-from-DNN-Forums-5)

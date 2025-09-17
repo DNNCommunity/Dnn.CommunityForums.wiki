@@ -145,7 +145,11 @@ In addition, these user tokens are specific to DNN Community Forums:
 | [FORUM:RSSLINK]         ||   
 | [FORUM:SOCIALGROUPID]   ||   
 | [FORUM:STATUSCSSCLASS] |CSS class indicating status of a forum. See [Status-CSS-Class-Token](Status-CSS-Class-Token) || 
-| [FORUM:SUBSCRIBERCOUNT] |Shows number of subscribers to a forum (new in 07.00.10)||  [ForumView](Forum-View-Template), [TopicView](Topic-View-Template), [TopicsView](Topics-View-Template)|
+| [FORUM:SUBSCRIBERCOUNT] |Shows number of subscribers to a forum (new in 07.00.10)||  [ForumView](Forum-View-Template), [TopicsView](Topics-View-Template), [TopicView](Topic-View-Template)|
+| [FORUM:SUBSCRIBEONCLICK] |Injects the UI code used to subscribe/unsubscribe to a forum (new in 09.01.00)||  [ForumView](Forum-View-Template), [TopicsView](Topics-View-Template), [TopicView](Topic-View-Template)|
+| [FORUM:SUBSCRIBED] |Returns true/false if subscribed to a forum (new in 09.01.00)||  [ForumView](Forum-View-Template), [TopicsView](Topics-View-Template), [TopicView](Topic-View-Template)|
+| [FORUM:SUBSCRIBE-UNSUBSCRIBE-LABEL] |Renders \[RESX:Subscribe\] or \[RESX:Unsubscribe\] based on user's subscription status (new in 09.01.00)||  [ForumView](Forum-View-Template), [TopicsView](Topics-View-Template), [TopicView](Topic-View-Template)|
+| [FORUM:SUBSCRIBE-UNSUBSCRIBE-CSSCLASS] |Renders dnnPrimaryAction (for subscribe button) or dnnSecondaryAction (for an unsubscribe button) based on user's subscription status (new in 09.01.00)||  [ForumView](Forum-View-Template), [TopicsView](Topics-View-Template), [TopicView](Topic-View-Template)|
 | [FORUM:TOTALREPLIES]  |The total number of replies in a forum.||[ForumView](Forum-View-Template)|
 | [FORUM:TOTALTOPICS]   |The total number of topics in a forum.||[ForumView](Forum-View-Template)|
 | [FORUM:THEMELOCATION]||
@@ -212,6 +216,10 @@ In addition, these user tokens are specific to DNN Community Forums:
 |[FORUMTOPIC:ICONUNPINNED]  | | 
 |[FORUMTOPIC:ICONLOCKED]  | | 
 |[FORUMTOPIC:ICONUNLOCKED]  | | 
+| [FORUMTOPIC:SUBSCRIBEONCLICK] |Injects the UI code used to subscribe/unsubscribe to a topic (new in 09.01.00)|| [TopicsView](Topics-View-Template), [TopicView](Topic-View-Template)|
+| [FORUMTOPIC:SUBSCRIBED] |Returns true/false if subscribed to a forum (new in 09.01.00)||  [TopicsView](Topics-View-Template), [TopicView](Topic-View-Template)|
+| [FORUMTOPIC:SUBSCRIBE-UNSUBSCRIBE-LABEL] |Renders \[RESX:Subscribe\] or \[RESX:Unsubscribe\] based on user's subscription status (new in 09.01.00)|| [TopicsView](Topics-View-Template), [TopicView](Topic-View-Template)|
+| [FORUMTOPIC:SUBSCRIBE-UNSUBSCRIBE-CSSCLASS] |Renders dnnPrimaryAction (for subscribe button) or dnnSecondaryAction (for an unsubscribe button) based on user's subscription status (new in 09.01.00)|| [TopicsView](Topics-View-Template), [TopicView](Topic-View-Template)|
 
 ## Topic Actions ([FORUMTOPIC:ACTIONxxxxONCLICK])
 Note: All of these tokens render a UI element, and apply the DNN Community Forums security. For example, even if you have [FORUMTOPIC:ACTIONDELETEONCLICK] in a template, the delete UI element is only rendered when the user viewing the page as the appropriate security access to delete.

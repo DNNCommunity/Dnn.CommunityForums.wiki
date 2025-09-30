@@ -29,5 +29,6 @@ You're technically already ready to use the module...  Have fun!
 
 ## Minimum DNN Version  
 
-- DNN Platform 9.9 or newer  
+* DNN Community Forums 8.x requires DNN version 09.09.00 or higher
+* DNN Community Forums 9.x requires DNN version 09.11.00 or higher
 

@@ -1,4 +1,7 @@
 New in 09.02.00, badges are a way to reward forum users for their participation.
+<img width="1426" height="1082" alt="image" src="https://github.com/user-attachments/assets/73ff25b4-7634-47dd-972f-9b89a1548ed9" />
+
+
 Once awarded, badges remain with the user forever. Badges can be manually removed by an administrator. Note however, that this is really only effective for a manually awarded badge (an automatically-awarded badge will just be re-awarded in the future).
 
 ## Control Panel

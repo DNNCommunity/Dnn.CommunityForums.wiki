@@ -52,13 +52,15 @@ To get started, new installations and upgrades of DNN Community Forums will be c
 
 * New Member - awarded to a new user
 * New Poster - awarded upon first topic posted
-* Engaged Poster - awarded once a user has posted 10 topics
-* Avid Poster - awarded once a user has posted 20 topics
-* Helpful Replier - awarded once a user has replied 10 times
-* Most Liked - awarded once a user's posts have been 'liked' 20 times
-* Engaged Reader - awarded once a user has read 10 topics
-* Avid Reader - awarded once a user has read 20 topics
+* Engaged Poster - awarded to a user who has posted 10 topics during a 90-day interval
+* Avid Poster - awarded to a user posting 20 topics during a 30-day interval
+* Helpful Replier - awarded to a user who replies 5 times during a 30-day interval
+* Most Liked - awarded to a user whose posts are 'liked' 20 times during a 90 day interval
+* Engaged Reader - awarded to a user who reads 10 topics during a 30-day interval
+* Avid Reader - awarded to a user who reads 60 topics during a 90-day interval 
 * MVP - awarded manually by the administrator
+* Lifesaver - awarded manually by the administrator
+* Dedicated User - awarded manually by the administrator
 
 ## Tokens / Templates
 

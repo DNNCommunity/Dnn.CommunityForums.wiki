@@ -51,7 +51,8 @@
     * [Database model version 8.0](Database-Model-Version-8.0)
 * [Dependencies](Dependencies)
 
-# Troubleshooting
+# Tips & Troubleshooting
+* [Entering HTML & XML for display](How-To-Enter-XML-HTML)
 * [Error Upgrading to 7.00.07](Error-Upgrading-to-Version-07.00.07)
 * [Error Orphaned Forums](Error‐Resolving-orphaned-Forums)
 * [Error Orphaned Permissions](Error‐resolving-orphaned-permissions-for-Forums-or-Forum-Groups)

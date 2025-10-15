@@ -1,35 +1,61 @@
 Often when posting in a forum, you need to add HTML or XML that you want to display as code rather than be inherently rendered by the browser. This requires the extra step of wrapping you HTML or XML in `<pre>` and/or `<code>` tags. Here are some examples.
 
 # Entering HTML for rendering
-## Using FCKeditor in "UI" mode
+## Using CKeditor in "UI" mode
+
+Using the CKeditor UI, style the HTML as you want it to render; in this example, we're using a "Heading 1" tag, and setting a color for some text:
 <img width="680" height="221" alt="image" src="https://github.com/user-attachments/assets/8cf2b8f3-f1cd-47b1-b6f2-fe19a3b148e9" />
 <img width="706" height="283" alt="image" src="https://github.com/user-attachments/assets/0065fad7-ec4c-4ac3-a523-c88098dec14d" />
+
+After styling, the content displays in the UI editor:
+
 <img width="683" height="222" alt="image" src="https://github.com/user-attachments/assets/e5c10f28-42ca-4831-b1cb-8f531f4d5d8b" />
+
+And once the post is submitted, it will display:
+
 <img width="706" height="278" alt="image" src="https://github.com/user-attachments/assets/170a8384-8488-4551-8cf9-3fae5f5a8289" />
 
-## Using FCKeditor in "Source" mode
+## Using CKeditor in "Source" mode
+
+When entering in the "Source" mode in CKeditor, directly enter the HTML:
+
 <img width="680" height="222" alt="image" src="https://github.com/user-attachments/assets/0186ffbc-07b8-4e05-95c8-8e8c9e74aa6f" />
+
 <img width="706" height="278" alt="image" src="https://github.com/user-attachments/assets/170a8384-8488-4551-8cf9-3fae5f5a8289" />
 
-## Using FCKeditor in "Quick Reply" box
+## Using "Quick Reply" box
 <img width="715" height="249" alt="image" src="https://github.com/user-attachments/assets/fcc7dff7-9fa1-49bf-b536-4ddcd6ea5e82" />
 <img width="708" height="281" alt="image" src="https://github.com/user-attachments/assets/eae4c250-ca7e-4917-b1a6-28822b1f236a" />
 
 
 # Entering HTML as documentation
 
-## Using FCKeditor in "UI" mode
+## Using CKeditor in "UI" mode
 <img width="685" height="217" alt="image" src="https://github.com/user-attachments/assets/b32cffba-3d94-47fb-8659-afb22559d0d9" />
 <img width="681" height="221" alt="image" src="https://github.com/user-attachments/assets/fbb03429-cce5-4aa6-99f6-33312575c57d" />
 <img width="708" height="276" alt="image" src="https://github.com/user-attachments/assets/55c2f588-6c4a-428d-ab46-dd3a8ba9c5fb" />
 
 
-## Using FCKeditor in "Source" mode
+## Using CKeditor in "Source" mode
+
+
+When entering in the "Source" mode in CKeditor, using directly-enter HTML, wrap the HTML in `<code>` tags:
+
 <img width="671" height="177" alt="image" src="https://github.com/user-attachments/assets/fc63552c-ccd5-4739-a560-ebffce7411d4" />
+
 <img width="709" height="283" alt="image" src="https://github.com/user-attachments/assets/cf6e7fe1-3ae8-4c14-8c81-5d7e784ba5e9" />
 
 
-## Using FCKeditor in "Quick Reply" box
+## Using "Quick Reply" box
+
+
+Enter the HTML, but wrap in [CODE] tags:
+<img width="717" height="253" alt="image" src="https://github.com/user-attachments/assets/ff8b9589-e4a2-4b79-9d68-9799cd37e565" />
+<img width="714" height="254" alt="image" src="https://github.com/user-attachments/assets/e9c4a3fb-8b69-43c4-9752-9f8310e0b6d9" />
+<img width="714" height="257" alt="image" src="https://github.com/user-attachments/assets/abb9283a-f3a3-4d92-b70f-b239f1472e73" />
+<img width="709" height="278" alt="image" src="https://github.com/user-attachments/assets/37e675a0-6744-49f7-954d-87e54cbc1358" />
+
+
 # Entering XML as documentation
 ## Using FCKeditor in "UI" mode
 <img width="714" height="373" alt="image" src="https://github.com/user-attachments/assets/617d4f18-85be-4467-bd29-35ee194db9bf" />

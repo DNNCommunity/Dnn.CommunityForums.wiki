@@ -23,6 +23,7 @@
 
 # Advanced Features
 
+* [Entering HTML & XML for display](How-To-Enter-XML-HTML)
 * [Moderation](Moderation)
 * [Friendly URLs](Friendly-URL-Settings)
 * [DNN Search Integration](DNN-Search-with-Forums)

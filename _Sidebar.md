@@ -23,7 +23,7 @@
 
 # Advanced Features
 
-* [Entering HTML & XML for display](How-To-Enter-XML-HTML)
+* [Entering HTML & XML for display](How-To-Enter-XML-&-HTML-for-displaying---documentation)
 * [Moderation](Moderation)
 * [Friendly URLs](Friendly-URL-Settings)
 * [DNN Search Integration](DNN-Search-with-Forums)
@@ -53,7 +53,7 @@
 * [Dependencies](Dependencies)
 
 # Tips & Troubleshooting
-* [Entering HTML & XML for display](How-To-Enter-XML-HTML)
+* [Entering HTML & XML for display](How-To-Enter-XML-&-HTML-for-displaying---documentation)
 * [Error Upgrading to 7.00.07](Error-Upgrading-to-Version-07.00.07)
 * [Error Orphaned Forums](Error‐Resolving-orphaned-Forums)
 * [Error Orphaned Permissions](Error‐resolving-orphaned-permissions-for-Forums-or-Forum-Groups)

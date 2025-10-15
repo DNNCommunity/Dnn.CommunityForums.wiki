@@ -20,6 +20,16 @@ And once the post is submitted, it will display; note that the CSS defined for C
 
 <img width="706" height="278" alt="image" src="https://github.com/user-attachments/assets/170a8384-8488-4551-8cf9-3fae5f5a8289" />
 
+## Using CKEditor in "UI" mode (with limited UI)
+
+If you don't have the style options available in the CKEditor, you need to enter HTML markup directly:
+
+<img width="681" height="187" alt="image" src="https://github.com/user-attachments/assets/1cb33cf6-3f47-4b8e-94fd-a385af93288e" />
+
+And once the post is submitted, it will display; note that the CSS defined for CKEditor may differ from the CSS styles defined in your forum instance's [theme](Creating-Themes):
+
+<img width="718" height="249" alt="image" src="https://github.com/user-attachments/assets/ff1a4770-f290-46bc-9f0d-773bf9711e07" />
+
 ## Using CKEditor in "Source" mode (often only available to Administrators)
 
 When entering in the "Source" mode in CKEditor, directly enter the HTML:
@@ -71,6 +81,19 @@ The HTML will display as readable HTML rather than being rendered:
 
 <img width="709" height="283" alt="image" src="https://github.com/user-attachments/assets/cf6e7fe1-3ae8-4c14-8c81-5d7e784ba5e9" />
 
+## Using CKEditor in "UI" mode (with limited UI)
+
+
+Directly enter the HTML, but wrap in `<code>` tags:
+
+<img width="686" height="191" alt="image" src="https://github.com/user-attachments/assets/61fe17f1-f36a-4c66-8d63-45bbe81ca076" />
+
+
+When the forum post is displayed, the HTML will display as readable HTML:
+
+<img width="719" height="249" alt="image" src="https://github.com/user-attachments/assets/fbc3bbe5-53b2-40b9-bc8f-35ff606f6880" />
+
+
 
 ## Using "Quick Reply" box
 
@@ -116,6 +139,17 @@ When entering in "Source" mode in CKEditor, enter HTML--but wrap the XML in `<co
 When the forum post is displayed, the XML will display as readable XML:
 
 <img width="708" height="273" alt="image" src="https://github.com/user-attachments/assets/9a2a1186-ecb2-4955-9468-957fface3202" />
+
+## Using CKEditor in "UI" mode (with limited UI)
+
+Enter the desired XML wrapped in `<code>` tags:
+
+<img width="681" height="267" alt="image" src="https://github.com/user-attachments/assets/792630af-541c-4f7b-89af-92adcfecac91" />
+
+When the forum post is displayed, the XML will display as readable XML:
+
+<img width="714" height="242" alt="image" src="https://github.com/user-attachments/assets/358f07d5-be35-4c41-b362-fcc49832fb7d" />
+
 
 ## Using "Quick Reply" box
 

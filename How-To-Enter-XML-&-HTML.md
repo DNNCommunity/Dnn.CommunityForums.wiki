@@ -1,7 +1,7 @@
 
 Often when posting in a forum, you need to add HTML or XML that you want to render as HTML. Other times you might want to display as code rather than be inherently rendered by the browser. 
 
-We've made some recent improvements to how HTML and XML are rendered so that you can use forum posts for either directly rendering HTML vs. displaying HTML/XML for documenting something in a post. Note that instructing the browser to _not_ render the HTML or XML requires the extra step of wrapping your HTML or XML in `<pre>` and/or `<code>` tags. We expect to continue improving this process, but in the meantime, here are some examples and tips.
+We've made some recent improvements to how HTML and XML are rendered so that you can use forum posts for either directly rendering HTML vs. displaying HTML/XML for documenting something in a post. Note that instructing the browser to _not_ render the HTML or XML requires the extra step of wrapping your HTML or XML inside `<code>` and `</code>` tags. We expect to continue improving this process, but in the meantime, here are some examples and tips.
 
 # Entering HTML for rendering
 

@@ -5,7 +5,7 @@ We've made some recent improvements to how HTML and XML are rendered so that you
 
 # Entering HTML for rendering
 
-## Using CKEditor in "UI" mode
+## Using CKEditor in "UI" mode (with full UI)
 
 Using the CKEditor UI, style the HTML as you want it to render; in this example, we're using a "Heading 1" paragraph format and setting a color for some text:
 
@@ -20,7 +20,7 @@ And once the post is submitted, it will display; note that the CSS defined for C
 
 <img width="706" height="278" alt="image" src="https://github.com/user-attachments/assets/170a8384-8488-4551-8cf9-3fae5f5a8289" />
 
-## Using CKEditor in "Source" mode
+## Using CKEditor in "Source" mode (often only available to Administrators)
 
 When entering in the "Source" mode in CKEditor, directly enter the HTML:
 
@@ -43,7 +43,7 @@ It will render as entered:
 
 # Entering HTML as documentation
 
-## Using CKEditor in normal ("UI") mode
+## Using CKEditor in "UI" mode (with full UI)
 
 1. Enter the desired HTML and select the entire snippet
 2. Click on the "paragraph format" dropdown
@@ -93,7 +93,7 @@ The resulting post will display as readable HTML:
 
 # Entering XML as documentation
 
-## Using CKEditor in "UI" mode
+## Using CKEditor in "UI" mode (with full UI)
 
 1. Enter the desired XML and select the entire snippet
 2. Click on the "paragraph format" dropdown

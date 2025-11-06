@@ -3,9 +3,16 @@
 ## Visual Studio 2022 (any edition)
 Install `ASP.NET and web development` workload, which includes .NET Framework 4.8.x and WebForms
 
+
+
 ## VS Code
 Generally, we use Visual Studio but you can now work with the project in VS Code if desired.
 (requires [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit))
+
+## Additional Components
+
+We use some JavaScript components that are packaged as `npm` (Node Package Manager) modules, and we use [gulp](https://gulp.js) for building themes, so you need to install [node.js](https://nodejs.org/en/download) in order to build the module. (we currently use 22.21.0 but use whatever recent LTS version)
+
 
 ## SQL Server 
 (any edition; preferably 2012 or higher)

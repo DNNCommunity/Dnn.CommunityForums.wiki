@@ -1,7 +1,7 @@
 # How to Create Your Own DNN Community Forums Theme
 
 You can create your own theme from scratch, but starting with one of the default themes is usually easier.
-There’s one requirement: if you want to use the **SCSS** or **LESS** files included with a theme, you need to have **Node.js** and **Gulp (version 4)** installed on your computer.
+There’s one requirement: if you want to use the **SCSS** or **LESS** files included with a theme, you need to have **Node.js** and **Gulp CLI (version 4 for now)** installed on your computer.
 
 ---
 

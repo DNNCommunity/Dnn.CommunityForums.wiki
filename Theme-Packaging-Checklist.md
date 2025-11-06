@@ -18,9 +18,7 @@ There’s one requirement: if you want to use the **SCSS** or **LESS** files inc
 
 5. Open the folder in **VS Code**.
 
-6. *(Removed step — not needed.)*
-
-7. In the command window, type:
+6. In the command window, type:
 
    ```
    npm install
@@ -29,7 +27,7 @@ There’s one requirement: if you want to use the **SCSS** or **LESS** files inc
    This will install all the Node modules required to build the theme.
    You can ignore any security warnings, as we’re not running this on a server.
 
-8. Now type:
+7. Now type:
 
    ```
    gulp
@@ -37,17 +35,17 @@ There’s one requirement: if you want to use the **SCSS** or **LESS** files inc
 
    and press **Enter**.
 
-9. When you edit the `.scss` files, the `theme.css` file should be automatically re-generated.
+8. When you edit the `.scss` files, the `theme.css` file should be automatically re-generated.
 
-10. Place a test Forums module on your site.
+9. Place a test Forums module on your site.
 
-11. Go to **Module Settings > DNN Community Forums Settings**:
+10. Go to **Module Settings > DNN Community Forums Settings**:
 
     * **a.** Under **Theme**, select your custom theme.
     * **b.** Open **Advanced Settings**, and under **Enable Template Caching**, select **No**.
       *(Do not disable this on a live site.)*
 
-12. You should now be all set to develop your own theme.
+11. You should now be all set to develop your own theme.
 
 ---
 
@@ -58,6 +56,7 @@ gulp source
 ```
 
 ---
+
 
 
 

@@ -34,5 +34,8 @@ This editor option is now the default for a new installation, and if you are upg
 
 ### User Mentions Security
 
-Which user roles can mention other users in a post:
-<img width="1400" height="1479" alt="image" src="https://github.com/user-attachments/assets/e68dc2cb-60e9-4f0b-a6d4-f0afa99a63e2" />
+For new installations, this is enabled for Administrators and Registered Users.
+For upgrades, this will be set to match the security for "Edit".
+
+You can then maintain the individual roles in the security matrix; this specifies which user roles can mention other users in a post:
+<img alt="image" src="https://github.com/user-attachments/assets/e68dc2cb-60e9-4f0b-a6d4-f0afa99a63e2" />

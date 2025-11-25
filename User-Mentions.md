@@ -1,4 +1,5 @@
 # User Mentions
+
 ## Mentioning a User
 
 When you are typing in the post editor, type the `@` symbol and (at least) 3 (or more) characters, which are matched against users' display names, and you are presented with a list of one or more users:
@@ -9,14 +10,6 @@ After you select the desired user, their DNN avatar and a link to their user pro
 
 <img width="436" height="227" alt="image" src="https://github.com/user-attachments/assets/b6a04a0e-136c-4400-8704-2478a380096e" />
 
-## Control Panel / Feature Settings
-
-In the control panel, there is now a feature setting that lets you select the "editor" for each forum, forum group, or default for the module (remember that you can have forums inherit from groups, and groups inherit from module defaults, so you might only need to set this for the module defaults and it will flow downward):
-
-<img width="676" height="491" alt="image" src="https://github.com/user-attachments/assets/c03f3431-f170-4a5b-a842-ee110ccbb111" />
-
-This editor option is now the default for a new installation, and if you are upgrading, and it was previously set to `Default DNN Editor`, it will change to the new `DNN CKEditor4 plus Forums plugins` option. 
-
 ## User Mention Notifications
 
 When you are mentioned in a post, you will receive a DNN notification: 
@@ -26,3 +19,20 @@ When you are mentioned in a post, you will receive a DNN notification:
 There is also a user option where you can disable/enable these notifications:
 
 <img width="595" height="456" alt="image" src="https://github.com/user-attachments/assets/9712175d-b9a1-47b3-b9dc-04181ec4748d" />
+
+## Control Panel / Feature Settings
+
+In the control panel, there is now a feature setting that lets you select the "editor" for each forum, forum group, or default for the module (remember that you can have forums inherit from groups, and groups inherit from module defaults, so you might only need to set this for the module defaults and it will flow downward):
+
+<img width="676" height="491" alt="image" src="https://github.com/user-attachments/assets/c03f3431-f170-4a5b-a842-ee110ccbb111" />
+
+This editor option is now the default for a new installation, and if you are upgrading, and it was previously set to `Default DNN Editor`, it will change to the new `DNN CKEditor4 plus Forums plugins` option. 
+
+### Enable / Disable User Mentions
+
+### User Mentions Selection / Visibility
+
+### User Mentions Security
+
+Which user roles can mention other users in a post:
+<img width="1400" height="1479" alt="image" src="https://github.com/user-attachments/assets/e68dc2cb-60e9-4f0b-a6d4-f0afa99a63e2" />

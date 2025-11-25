@@ -14,7 +14,7 @@ After you select the desired user, their DNN avatar and a link to their user pro
 
 When you are mentioned in a post, you will receive a DNN notification: 
 
-<img width="719" height="387" alt="image" src="https://github.com/user-attachments/assets/8302f263-27ec-4b71-9e97-3221b33777c4" />
+<img  alt="image" src="https://github.com/user-attachments/assets/8302f263-27ec-4b71-9e97-3221b33777c4" />
 
 There is also a user option where you can disable/enable these notifications:
 
@@ -40,7 +40,7 @@ In the forums Features section of the control panel, you can enable/disable ment
 
 1. First, you can limit the "visibility" of which users are displayed when selecting users to mention. 
 
-<img width="1418" height="1063" alt="image" src="https://github.com/user-attachments/assets/26d6d205-1ab8-49d3-8ceb-c0dfd89cbc34" />
+<img alt="image" src="https://github.com/user-attachments/assets/26d6d205-1ab8-49d3-8ceb-c0dfd89cbc34" />
 
 * Only Friends -- this limits your selection to just those users with which you are "friends"
 * Registered Users -- any registered users but neither Administrators nor Super Users

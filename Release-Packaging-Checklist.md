@@ -50,6 +50,7 @@
 * Go back to draft release
 * Add binaries
   * Look in the `~/website/Install/Module/` folder for the installation and symbols packages.  
+  * **For an RC, append -RC1, etc. to .zip packages**
 * Publish release
 
 ## Announce on Awareness Channels

@@ -153,6 +153,7 @@ In addition, these user tokens are specific to DNN Community Forums:
 | [FORUM:TOTALREPLIES]  |The total number of replies in a forum.||[ForumView](Forum-View-Template)|
 | [FORUM:TOTALTOPICS]   |The total number of topics in a forum.||[ForumView](Forum-View-Template)|
 | [FORUM:THEMELOCATION]||
+| [FORUM:TOOLBAR-SEARCHTEXT] |Injects the text resource [RESX:SearchSingleForum]. | `Search Single Forum`|  `[FORUM:TOOLBAR-SEARCHTEXT\|<span class="dcf-search-link-text">{0}</span>]|[ToolbarSearchPopup](ToolbarSearchPopup-Template)|
 
 ## Topic ([FORUMTOPIC:\*])
 |Token | Description | Template Example | Used in Templates |
@@ -355,6 +356,8 @@ Note: All of these tokens render a UI element, and apply the DNN Community Forum
 | [DCF:TOOLBAR-MYSETTINGS-ONCLICK] |Injects the UI code used to load the page for managing a user's forum preferences. | `https://localhost/en-us/Forums/afv/grid/afgt/afprofile` | `[DCF:TOOLBAR-MYSETTINGS-ONCLICK\|<a href="{0}"><i class="fa fa-cog fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:MySettings]</span></a>]` |[Toolbar](Toolbar-Template)|
 | [DCF:TOOLBAR-MYSUBSCRIPTIONS-ONCLICK] |Injects the UI code load the page for managing a user's subscriptions. Not rendered for unauthenticated users.  |`https://localhost/en-us/Forums/afv/grid/afgt/afsubscriptions` | `[DCF:TOOLBAR-MYSUBSCRIPTIONS-ONCLICK\|<a href="{0}"><i class="fa fa-envelope fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:MySubscriptions]</span></a>]` |[Toolbar](Toolbar-Template)|
 | [DCF:TOOLBAR-MYSUBSCRIPTIONS-ONCLICK] |Injects the UI code load the page for managing a user's subscriptions. Not rendered for unauthenticated users.  |`https://localhost/en-us/Forums/afv/grid/afgt/afsubscriptions` | `[DCF:TOOLBAR-MYSUBSCRIPTIONS-ONCLICK\|<a href="{0}"><i class="fa fa-envelope fa-fw fa-blue"></i><span class="dcf-link-text">[RESX:MySubscriptions]</span></a>]` |[Toolbar](Toolbar-Template)|
+| [DCF:TOOLBAR-SEARCHURL] |Injects the link to load the module's search page.  | `https://localhost/en-us/Forums/afv/search`|  `[DCF:TOOLBAR-SEARCHURL\|<a class="dcf-search-option-advanced" href="{0}">[RESX:SearchAdvanced]</a>]|[ToolbarSearchPopup](ToolbarSearchPopup-Template)|
+| [DCF:TOOLBAR-SEARCHTEXT] |Injects the text resource [RESX:SearchAllForums]. | `Search All Forums`|  `[DCF:TOOLBAR-SEARCHTEXT\|<span class="dcf-search-link-text">{0}</span>]|[ToolbarSearchPopup](ToolbarSearchPopup-Template)|
 
 ## Template Insertion Tokens 
 

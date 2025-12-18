@@ -13,7 +13,7 @@
 * [Forums](Forums)
 * [Email Notifications](Notifications)
 * Polls
-* [Tags](Control-Panel#tags)
+* [Tags](Tags)
 * [Categories](Control-Panel#categories)
 * Attachments
 * [Avatar injection](Avatar-Injection) (new in 9.1)

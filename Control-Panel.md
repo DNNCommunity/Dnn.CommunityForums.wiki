@@ -171,7 +171,10 @@ Note: Setting Min and Max values that contradict, i.e. 10-20 and 15-25 will simp
 
 ## Tags
 
-Tags are special keywords that can be applied to posts in order to help categorize and organize them. Normally the search function will scan words used in the title of a topic; however, the user’s post might pertain to a subject that they have not specifically mentioned. Tagging a topic shows which subjects relate to the post. To add or edit a tag, just type in the keyword and click Save. Later, when making a post a user can choose to use a created tag in conjunction with their subject.
+Tags are special keywords that can be applied to topics to help categorize and organize them. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/f666f2cb-dd10-4659-9db0-02ba6b736001" />
+
 
 ## Categories
 

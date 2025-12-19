@@ -55,6 +55,11 @@ Two aspects of security are related to tags:
 
 ### Managing Tags
 
+Users with Administrator access to the Community Forums Control Panel can manage tags that are available across the module:
+
+<img alt="image" src="https://github.com/user-attachments/assets/9181e9c6-9b95-424c-92b5-622181947962" />
+
+
 To add or edit a tag, just type in the keyword, change the tag name and click Save. This will change the name of the tag across all forums / topics in which it is used. If you delete a tag, it will be deleted from the associated topic (although the original content of the post itself will not change).
 
 <img alt="image" src="https://github.com/user-attachments/assets/31d534a1-36b5-40c1-8082-24c884a5f11f" />

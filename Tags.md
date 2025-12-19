@@ -56,4 +56,4 @@ Tags are integrated into Community Forums search:
 Tags are also integrated into DNN Search:
 <img  alt="image" src="https://github.com/user-attachments/assets/449c96cf-6cf0-44b5-8a0d-302e5038c62c" />
 
-See also: [DNN Search Integration](DNN-Search-Integration).
+See also: [DNN Search Integration](DNN-Search-with-Forums).

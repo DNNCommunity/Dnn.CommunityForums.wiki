@@ -5,9 +5,9 @@ Tags are keywords that can be associated to topics to organize them. While the C
 
 Note that Tags are defined across the module and are not specific to individual forums or forum groups.
 
-As shown below, tags can be entered:
-1. into both the originating post and any subsequent replies
-2. tags across the originating post and subsequent replies are gathered together and associated with the topic (i.e. originating post and any replies), and are then available both in Community Forums and DNN search.
+As shown below, tags:
+1. can be entered into both the originating post and any subsequent replies
+2. from the originating post and subsequent replies are gathered together and associated with the topic (i.e. originating post and any replies) and are then available in Community Forums and DNN search.
 
 <img  alt="image" src="https://github.com/user-attachments/assets/886a7e89-15d6-4cea-9160-ef99d72b401b" />
 

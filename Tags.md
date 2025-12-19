@@ -1,14 +1,29 @@
 
 # About Tags
 
-Tags are special keywords that can be applied to topics to organize them. Normally the search function will scan words used in the title of a topic; however, the user’s post might pertain to a subject that they have not specifically mentioned. Tagging a topic shows which subjects relate to the topic. 
-Tags are defined across the module, and are not specific to individual forums or forum groups.
+Tags are keywords that can be associated to topics to organize them. While the Community Forums and DNN searches across the title and body of topics, having tags allows for special emphasis on particular keywords. Tags are defined across the module and are not specific to individual forums or forum groups.
+
+As shown below, tags can be entered:
+1. into both the originating post and any subsequent replies
+2. tags across the originating post and subsequent replies are gathered together and associated with the topic (i.e. originating post and any replies), and are then available both in Community Forums and DNN search.
+
+<img  alt="image" src="https://github.com/user-attachments/assets/886a7e89-15d6-4cea-9160-ef99d72b401b" />
 
 ## Entering tags in posts
+
+To enter a tag in a post, press the `#` key, and enter your tag (without any spaces). If existing tags exist that match yours, you will be presented with a dropdown list from which to select:
+<img alt="image" src="https://github.com/user-attachments/assets/b1d007e6-5019-463c-9854-a05770b7f013" />
+
+Additionally, if the posting user has "Tag" permission and enters a new #tag that is not known, it will be added to the list of tags available across the module.
+
+Once you submit your post, the tag will now include a link to the Community Forums search page for that tag (more on that below):
+
+<img alt="image" src="https://github.com/user-attachments/assets/5e9378ae-2bb7-43ae-80fe-3dd5373174dc" />
+
+
 ## Editing tags in posts
-
-
-## What happens when a tag entered
+Users with "Tag" permission on the topic's forum (see below) can further edit the tags associated with the topic.
+<img alt="image" src="https://github.com/user-attachments/assets/7c50469d-1890-4d57-80a0-9beb79375556" />
 
 ## Security
 
@@ -29,4 +44,14 @@ To add or edit a tag, just type in the keyword, change the tag name and click Sa
 
 ## Forums Search and Tags
 
+Tags are integrated into Community Forums search:
+
+<img alt="image" src="https://github.com/user-attachments/assets/519c0998-0737-4209-b17d-83c1d47b4224" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/28b84d69-0e64-40f9-84d9-f90e0f5e59d5" />
+
+
 ## DNN Search and Tags
+
+Tags are also integrated into DNN Search:
+<img  alt="image" src="https://github.com/user-attachments/assets/449c96cf-6cf0-44b5-8a0d-302e5038c62c" />

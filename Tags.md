@@ -1,7 +1,9 @@
 
 # About Tags
 
-Tags are keywords that can be associated to topics to organize them. While the Community Forums and DNN searches across the title and body of topics, having tags allows for special emphasis on particular keywords. Tags are defined across the module and are not specific to individual forums or forum groups.
+Tags are keywords that can be associated to topics to organize them. While the Community Forums and DNN searches across the title and body of topics, having tags allows for special emphasis on particular keywords. 
+
+Note that Tags are defined across the module and are not specific to individual forums or forum groups.
 
 As shown below, tags can be entered:
 1. into both the originating post and any subsequent replies

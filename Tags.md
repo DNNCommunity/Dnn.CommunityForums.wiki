@@ -27,7 +27,20 @@ Once you submit your post, the tag will now include a link to the Community Foru
 Users with "Tag" permission on the topic's forum (see below) can further edit the tags associated with the topic.
 <img alt="image" src="https://github.com/user-attachments/assets/7c50469d-1890-4d57-80a0-9beb79375556" />
 
-## Security
+## Control Panel
+
+### Editor Selection
+
+Tags are currently powered by some custom plugins for the CKEditor4 HTML editor provided with DNN. We have a new editor option that allows you to select this editor instead of the default DNN editor. 
+
+This editor option is now the default for a new installation, and if you are upgrading, and it was previously set to `Default DNN Editor`, it will change to the new `DNN CKEditor4 plus Forums plugins` option. 
+
+In the control panel, there is now a feature setting that lets you select the "editor" for each forum, forum group, or default for the module (remember that you can have forums inherit from groups, and groups inherit from module defaults, so you might only need to set this for the module defaults and it will flow downward):
+
+<img alt="image" src="https://github.com/user-attachments/assets/c03f3431-f170-4a5b-a842-ee110ccbb111" />
+
+
+### Security
 
 <img  alt="image" src="https://github.com/user-attachments/assets/a6a542ea-452c-43d1-9c66-2741b304bfdf" />
 
@@ -39,7 +52,7 @@ Two aspects of security are related to tags:
   - In addition, users with "Tag" permission also see an additional panel on the topic itself, where they can also add/remove tags:
     <img  alt="image" src="https://github.com/user-attachments/assets/925e18a5-8f26-41ea-a0b1-9e438da8c385" />
 
-## Control Panel
+### Managing Tags
 To add or edit a tag, just type in the keyword, change the tag name and click Save. This will change the name of the tag across all forums / topics in which it is used. If you delete a tag, it will be deleted from the associated topic (although the original content of the post itself will not change).
 
 <img alt="image" src="https://github.com/user-attachments/assets/31d534a1-36b5-40c1-8082-24c884a5f11f" />

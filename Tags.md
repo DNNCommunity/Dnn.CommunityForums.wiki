@@ -42,9 +42,10 @@ In the control panel, there is now a feature setting that lets you select the "e
 
 ### Security
 
-<img  alt="image" src="https://github.com/user-attachments/assets/a6a542ea-452c-43d1-9c66-2741b304bfdf" />
 
 Two aspects of security are related to tags:
+
+<img  alt="image" src="https://github.com/user-attachments/assets/a6a542ea-452c-43d1-9c66-2741b304bfdf" />
 
 - First, any user with "Edit" permission can _use_ tags when creating a post, whether it is a new topic, or replying to an existing topic.
 - Second, any user with "Tag" permission has two additional features:
@@ -53,11 +54,14 @@ Two aspects of security are related to tags:
     <img  alt="image" src="https://github.com/user-attachments/assets/925e18a5-8f26-41ea-a0b1-9e438da8c385" />
 
 ### Managing Tags
+
 To add or edit a tag, just type in the keyword, change the tag name and click Save. This will change the name of the tag across all forums / topics in which it is used. If you delete a tag, it will be deleted from the associated topic (although the original content of the post itself will not change).
 
 <img alt="image" src="https://github.com/user-attachments/assets/31d534a1-36b5-40c1-8082-24c884a5f11f" />
 
-## Forums Search and Tags
+## Tags and Search
+
+### Community Forums
 
 Tags are integrated into Community Forums search:
 
@@ -66,7 +70,7 @@ Tags are integrated into Community Forums search:
 <img alt="image" src="https://github.com/user-attachments/assets/28b84d69-0e64-40f9-84d9-f90e0f5e59d5" />
 
 
-## DNN Search and Tags
+### DNN Search
 
 Tags are also integrated into DNN Search:
 <img  alt="image" src="https://github.com/user-attachments/assets/449c96cf-6cf0-44b5-8a0d-302e5038c62c" />

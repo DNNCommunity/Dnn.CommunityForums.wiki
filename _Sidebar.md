@@ -18,8 +18,6 @@
 * [User Mentions](User-Mentions) (new in 9.3)
 * [Tags](Tags) (enhanced in 9.4)
 * Attachments
-* [Avatar injection](Avatar-Injection) (new in 9.1)
-* [Recycle Bin](Recycle-Bin) (new in 9.1)
 
 # Advanced Features
 
@@ -32,6 +30,8 @@
 * [Tokens](TokenReference)
   * [Status CSS Class Tokens (new in 8.2)](Status-CSS-Class-Tokens)
   * [Legacy Token Replacement (new in 8.2)](LegacyTokenMapping)
+* [Avatar injection](Avatar-Injection) (new in 9.1)
+* [Recycle Bin](Recycle-Bin) (new in 9.1)
 
 # Complementary Modules
 

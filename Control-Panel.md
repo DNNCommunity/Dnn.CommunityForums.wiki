@@ -56,7 +56,7 @@ The individual permissions are as follows:
 * _Tag_ – Can add [#tags](Tags) to topics and replies.
 * _Mention_ – Can [@mention](UserMentions) other users in topics and replies.
 * _Moderate_ – Gives access to the moderation interface. Can approve, reject or delete moderated topics and replies. When combined with _Edit_, _Delete_, _Split_, _Lock_, and _Pin_, those actions can be performed on any topic in the Forum / Forum Group.
-* _Manage Users_ – Can use [ban](ban) feature to remove undesired posts.
+* _Manage Users_ – Can use "ban" feature to remove undesired posts and de-authorize users.
 * _Move_ – Users can move their own topic to a different forum (if they have Create access on that forum as well). Users with _Moderate_ + _Move_ can move any topic in the Forum / Forum Group.
 * _Lock_ – Can lock topics that they created. Users with _Moderate_ + _Lock_ can lock any topic in the Forum / Forum Group.
 * _Pin_ – Can pin topics they created. Pinning a topic makes it stay at the top of the topic list. Users with _Moderate_ + _Pin_ can pin any topic in the Forum / Forum Group.

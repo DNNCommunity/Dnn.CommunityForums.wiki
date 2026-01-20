@@ -1,4 +1,5 @@
-If you want to use DNN Search for your Community Forums, you **must** enable the 'Index Content' feature for desired Forum Group(s) and/or Forum(s):_
+If you want to use DNN Search for your Community Forums, you **must** enable the 'Index Content' feature for desired Forum Group(s) and/or Forum(s):
+
 ![image](https://user-images.githubusercontent.com/9553126/197066181-a1cd1e32-f24a-4d3a-b39d-f3f0840040d0.png)
 
 

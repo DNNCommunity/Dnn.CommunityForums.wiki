@@ -53,8 +53,8 @@ The individual permissions are as follows:
 * _Announce_ – Can flag their own topics as Announcements. Announcements are displayed above the normal topics list. 
 * _Categorize_ – Can specify what categories a new topic belongs to.
 * _Prioritize_ – Can set the priority number on a topic. The priority number determines where in the topic list the topic will appear. It is similar to pinning a topic but allows a more fine-grain specification.
-* _Tag_ – Can add [#tags](tags) to topics and replies.
-* _Mention_ – Can [@mention](mention) other users in topics and replies.
+* _Tag_ – Can add [#tags](Tags) to topics and replies.
+* _Mention_ – Can [@mention](UserMentions) other users in topics and replies.
 * _Moderate_ – Gives access to the moderation interface. Can approve, reject or delete moderated topics and replies. When combined with _Edit_, _Delete_, _Split_, _Lock_, and _Pin_, those actions can be performed on any topic in the Forum / Forum Group.
 * _Manage Users_ – Can use [ban](ban) feature to remove undesired posts.
 * _Move_ – Users can move their own topic to a different forum (if they have Create access on that forum as well). Users with _Moderate_ + _Move_ can move any topic in the Forum / Forum Group.

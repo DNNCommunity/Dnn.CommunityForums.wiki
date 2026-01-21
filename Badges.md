@@ -54,8 +54,8 @@ To get started, new installations and upgrades of DNN Community Forums will be c
 
 * New Member - awarded to a new user
 * New Poster - awarded upon first topic posted
-* Engaged Poster - awarded to a user who has posted 10 topics during a 90-day interval
-* Avid Poster - awarded to a user posting 20 topics during a 30-day interval
+* Avid Poster - awarded to a user posting 10 topics during a 30-day interval
+* Engaged Poster - awarded to a user who has posted 20 topics during a 90-day interval
 * Helpful Replier - awarded to a user who replies 5 times during a 30-day interval
 * Most Liked - awarded to a user whose posts are 'liked' 20 times during a 90 day interval
 * Engaged Reader - awarded to a user who reads 10 topics during a 30-day interval

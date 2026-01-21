@@ -13,15 +13,15 @@ Badges are managed in the Control Panel:
 
 <img width="598" height="643" alt="image" src="https://github.com/user-attachments/assets/4e112494-d153-4898-bbd0-db001a6522a0" />
 
-* Badge - name of the badge
-* Description - will display as a popup tooltip over the badge; used to describe the badge and how it is awarded
-* Sort Order - badges with higher numbers are display more prominently in the user's profile
-* Metric - how a badge award is determined (see below)
-* Threshold - combined with the metric to determine how badge is award (see below)
-* Markup - what HTML markup to display and/or with Image
-* Image - what badge image to display (images are stored in `DNNCommunityForums/badges` under portal root)
-* Send user a notification when awarded - will send a DNN notification to the user when badge is awarded
-* Don't send an older user a notification when backfilling awards - prevents sending badge award notifications to existing users when first awarding badges after an upgrade
+* _Badge_ - name of the badge
+* _Description_ - will display as a popup tooltip over the badge; used to describe the badge and how it is awarded
+* _Sort Order_ - badges with higher numbers are display more prominently in the user's profile
+* _Metric_ - how a badge award is determined (see below)
+* _Threshold_ - combined with the metric to determine how badge is award (see below)
+* _Markup_ - what HTML markup to display and/or with Image
+* _Image_ - what badge image to display (images are stored in `DNNCommunityForums/badges` under portal root)
+* _Send user a notification when awarded_ - will send a DNN notification to the user when badge is awarded
+* _Don't send an older user a notification when backfilling awards_ - prevents sending badge award notifications to existing users when first awarding badges after an upgrade
 
 ## Scheduled job
 

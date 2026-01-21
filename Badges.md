@@ -52,17 +52,17 @@ The following metrics are available:
 
 To get started, new installations and upgrades of DNN Community Forums will be configured with these badges:
 
-* New Member - awarded to a new user
-* New Poster - awarded upon first topic posted
-* Avid Poster - awarded to a user posting 10 topics during a 30-day interval
-* Engaged Poster - awarded to a user who has posted 20 topics during a 90-day interval
-* Helpful Replier - awarded to a user who replies 5 times during a 30-day interval
-* Most Liked - awarded to a user whose posts are 'liked' 20 times during a 90 day interval
-* Engaged Reader - awarded to a user who reads 10 topics during a 30-day interval
-* Avid Reader - awarded to a user who reads 60 topics during a 90-day interval 
-* MVP - awarded manually by the administrator
-* Lifesaver - awarded manually by the administrator
-* Dedicated User - awarded manually by the administrator
+* _New Member_ - awarded to a new user
+* _New Poster_ - awarded upon first topic posted
+* _Engaged Poster_ - awarded to a user who has posted 10 topics during a 30-day interval
+* _Avid Poster_ - awarded to a user posting 20 topics during a 90-day interval
+* _Helpful Replier_ - awarded to a user who replies 5 times during a 30-day interval
+* _Most Liked_ - awarded to a user whose posts are 'liked' 20 times during a 90 day interval
+* _Engaged Reader_ - awarded to a user who reads 10 topics during a 30-day interval
+* _Avid Reader_ - awarded to a user who reads 60 topics during a 90-day interval 
+* _MVP_ - awarded manually by the administrator
+* _Lifesaver_ - awarded manually by the administrator
+* _Dedicated User_ - awarded manually by the administrator
 
 ## Tokens / Templates
 

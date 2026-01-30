@@ -367,8 +367,13 @@ Note: All of these tokens render a UI element, and apply the DNN Community Forum
 |[DCF:TEMPLATE-TOPICACTIONS] |Injects the "topic actions" template.  | [TopicsView](Topics-View-Template)|
 |[DCF:TEMPLATE-TOOLBAR] |Injects the "tool bar" template.  | Injected as part of module |
 |[DCF:TEMPLATE-TOOLBARSEARCHPOPUP] |Injects the "tool bar search popup" template.  |[Toolbar](Toolbar-Template)|
-|[DCF:LOGINLINK] |Injects the DNN login URL  | |
-|[DCF:LOGINPOPUPLINK] |Injects the "topic actions" template.  | | 
+
+## Template Section Tokens 
+
+|Token | Description | Used in Templates |
+| -------------------------- | - | - |
+|[DCF:USERISAUTHENTICATED]...[/DCF:USERISAUTHENTICATED] |Shows content within token if user is authenticated.  | |
+|[DCF:USERISNOTAUTHENTICATED]...[/DCF:USERISNOTAUTHENTICATED] |Shows content within token if user is not authenticated.  | |
 
 ## Utility Tokens 
 |Token | Description | Template Example | Used in Templates |

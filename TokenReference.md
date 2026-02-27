@@ -166,6 +166,7 @@ In addition, these user tokens are specific to DNN Community Forums:
 |[FORUMTOPIC:SUBJECTLINK]  | | |
 |[FORUMTOPIC:LASTREADURL]   | | |
 |[FORUMTOPIC:LASTREPLYURL]   | | |
+|[FORUMTOPIC:LASTPOSTURL]   | | |
 |[FORUMTOPIC:BODYTITLE]  | | |
 |[FORUMTOPIC:SUMMARY]   | | ||
 |[FORUMTOPIC:SUMMARY:NNN]   | | |

@@ -17,7 +17,7 @@
 * [Badges](Badges) (new in 9.2)
 * [User Mentions](User-Mentions) (new in 9.3)
 * [Tags](Tags) (enhanced in 9.4)
-* Attachments
+* [Attachments](Attachments) (enhanced in 9.7)
 
 # Advanced Features
 

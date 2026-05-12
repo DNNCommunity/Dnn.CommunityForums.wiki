@@ -26,7 +26,7 @@ There is also a user option where you can disable/enable these notifications:
 
 User Mentions are powered by either our TipTap-powered editor or some custom plugins we install for the CKEditor4 HTML editor provided with DNN. We have a new editor option that allows you to select one of these editors instead of the default DNN editor. 
 
-If you are upgrading, and it was previously set to `Default DNN Editor, it will change to the new `DNN CKEditor4 plus Forums plugins` option. 
+If you are upgrading, and it was previously set to `Default DNN Editor`, it will change to the new `DNN CKEditor4 plus Forums plugins` option. 
 For new installations, the `Forums-delivered TipTap Editor` option is the default.
 
 In the control panel, there is now a feature setting that lets you select the "editor" for each forum, forum group, or default for the module (remember that you can have forums inherit from groups, and groups inherit from module defaults, so you might only need to set this for the module defaults and it will flow downward):

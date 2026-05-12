@@ -129,19 +129,18 @@ The moderator functions are:
 * Allowed Extensions – Different file types, separated by commas. Only images and .zip files are allowed by default.
 * Attachment Storage – Determine if you want to store uploaded attachments directly to the file system or store them inside the portal’s database. 
 Storing attachments in the database is much more secure.
-* Maximum Image Height and Width – Attached images will be resized to these set sizes. (.png files cannot be resized automatically).
+
 * Create Unique Filenames – Checking this box will automatically rename stored attachments with a random name.
 
 * HTML Input - This feature allows users to format their posts using different editors and HTML tags. It should be noted that there is a potential for malicious users to exploit HTML code to execute scripts, even with scripts disabled (noted above), which automatically removes harmful code from posts. 
 
 #### HTML Input Options
 
-![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/4ad74b2f-1288-4467-8067-268bac8c1c16)
-* Permitted Users – This menu allows you to select what users are capable of using HTML tags in their posts. Enabling HTML only for registered users provides an extra line of defense against unauthorized scripts.
-* Editor / Mobile Users – The default TextBox is very simple and easy to use; however, other options such as Default DNN Editor provide more flexibility with formatting and HTML input. The Default DNN Editor has the most options available.
-* Height and Width – This is the default size (pixel or percentage) of the editor input field.
+<img width="503" height="197" alt="image" src="https://github.com/user-attachments/assets/b6454496-c6e9-48c9-a90a-e3f96730dc8e" />
 
-* Auto Subscriptions – This menu lets you select roles to receive emails about new topics and posts automatically. This feature is only visible at the forum level, not on groups. 
+* Permitted Users – This menu allows you to select what users are capable of using HTML tags in their posts. Enabling HTML only for registered users provides an extra line of defense against unauthorized scripts.
+* Editor – The default TextBox is very simple and easy to use; however, other options provide more flexibility with formatting and HTML input. The Forums-Delivered TipTap editor and the DNN CKEdior4 plus Forums plugins both support [#tags](Tags) and [@usermentions](User-Mentions) whereas the Default DNN editor does not.
+* Max Image Height and Width - Embedded images that are larger than these maximums will be resized if necessary.
 
 ## Templates
 

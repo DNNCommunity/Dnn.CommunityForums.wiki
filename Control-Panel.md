@@ -122,17 +122,13 @@ The moderator functions are:
 
 #### Attachment Options
 
-![image](https://github.com/DNNCommunity/Dnn.CommunityForums/assets/9553126/167cd343-6998-4dff-8941-418cc49bfa87)
+<img width="414" height="193" alt="image" src="https://github.com/user-attachments/assets/5b45d987-fad2-4ec5-9084-b02d70dc150e" />
 
 * \# Of Attachments – This number denotes the amount of attachments a user can put in a single post.
 * Maximum Size – Limits, in Kilobytes (KB), the size of attachments.
 * Allowed Extensions – Different file types, separated by commas. Only images and .zip files are allowed by default.
-* Attachment Storage – Determine if you want to store uploaded attachments directly to the file system or store them inside the portal’s database. 
-Storing attachments in the database is much more secure.
-
 * Create Unique Filenames – Checking this box will automatically rename stored attachments with a random name.
-
-* HTML Input - This feature allows users to format their posts using different editors and HTML tags. It should be noted that there is a potential for malicious users to exploit HTML code to execute scripts, even with scripts disabled (noted above), which automatically removes harmful code from posts. 
+* Allow Browse Site - Specifies whether users can attach files (site assets) from the DNN portal.
 
 #### HTML Input Options
 

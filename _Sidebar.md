@@ -18,6 +18,7 @@
 * [User Mentions](User-Mentions) (new in 9.3)
 * [Tags](Tags) (enhanced in 9.4)
 * [Attachments](Attachments) (enhanced in 9.7)
+* [Site Map](Site-Map) (new in 9.7/enhanced in 9.8)
 
 # Advanced Features
 

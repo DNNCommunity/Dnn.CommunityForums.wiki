@@ -1,6 +1,6 @@
-Topics from publicly-accessible forums are included in the DNN site map.
+Topics from publicly-accessible forums are included in the DNN site map:
 
-<img width="675" height="313" alt="image" src="https://github.com/user-attachments/assets/0a718549-7410-46dd-bc98-a72a66583ed2" />
+<img width="531" height="313" alt="image" src="https://github.com/user-attachments/assets/bcdc4295-9269-4005-ac25-37e364fd2cfe" />
 
 ## Change Frequency Algorithm
 

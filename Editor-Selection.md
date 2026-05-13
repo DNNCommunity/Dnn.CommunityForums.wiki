@@ -1,7 +1,9 @@
 
-### Editor Selection
+# Editor Selection
 
-User Mentions and tAGS are powered by either our TipTap-powered editor or some custom plugins we install for the CKEditor4 HTML editor provided with DNN. We have a new editor option that allows you to select one of these editors instead of the default DNN editor. 
+Editor – The default TextBox is very simple and easy to use; however, other options provide more flexibility with formatting and HTML input. The Forums-Delivered TipTap editor and the DNN CKEdior4 plus Forums plugins both support [#tags](Tags) and [@usermentions](User-Mentions) whereas the Default DNN editor does not.
+
+[#tags](Tags) and [@usermentions](User-Mentions) are powered by either our TipTap-based editor or some custom plugins we install for the CKEditor4 HTML editor provided with DNN. We have a new editor option that allows you to select one of these editors instead of the default DNN editor. 
 
 If you are upgrading, and it was previously set to `Default DNN Editor`, it will change to the new `DNN CKEditor4 plus Forums plugins` option. 
 For new installations, the `Forums-delivered TipTap Editor` option is the default.

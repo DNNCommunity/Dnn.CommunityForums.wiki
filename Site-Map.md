@@ -1,6 +1,6 @@
 Topics from publicly-accessible forums are included in the DNN site map.
 
-<img width="675" height="313" alt="image" src="https://github.com/user-attachments/assets/9a0ad906-ff2f-41ad-8346-5d228e8306c1" />
+<img width="675" height="313" alt="image" src="https://github.com/user-attachments/assets/0a718549-7410-46dd-bc98-a72a66583ed2" />
 
 ## Change Frequency Algorithm
 

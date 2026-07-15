@@ -46,8 +46,9 @@
 * [Release Packaging](Release-Packaging-Checklist)
 * [Theme Packaging](Theme-Packaging-Checklist)
 * Database Models
-    * [Database model version 9.4](Database-Model-Version-9.4)
+    * [Database model version 10.0](Database-Model-Version-10.0)
   * Previous Versions
+    * [Database model version 9.4](Database-Model-Version-9.4)
     * [Database model version 9.3](Database-Model-Version-9.3)
     * [Database model version 9.2](Database-Model-Version-9.2)
     * [Database model version 9.1](Database-Model-Version-9.1)

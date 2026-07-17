@@ -5,6 +5,7 @@
   * [Upgrading to 8.1](Upgrading-to-Version-8.1)  
   * [Upgrading to 8.2](Upgrading-to-Version-8.2)  
   * [Upgrading to 9.0](Upgrading-to-Version-9.0)  
+  * [Upgrading to 10.0](Upgrading-to-Version-10.0)  
 * [Configuration](Configuration)
 * [Get in Touch](Connect)
 

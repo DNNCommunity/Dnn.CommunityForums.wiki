@@ -1,0 +1,7 @@
+* English (en-US)
+* Dutch (nl-NL)
+* French (fr-FR) (new in 08.01.00)
+* German (de-DE) (new in 08.01.00)
+* Italian (it-IT) (new in 08.01.00)
+* Spanish (es-ES) (new in 08.01.00)
+* Turkish (tr-TR) (new in 10.02.00)

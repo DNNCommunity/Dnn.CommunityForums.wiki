@@ -34,6 +34,7 @@
   * [Legacy Token Replacement (new in 8.2)](LegacyTokenMapping)
 * [Avatar injection](Avatar-Injection) (new in 9.1)
 * [Recycle Bin](Recycle-Bin) (new in 9.1)
+* [Languages Supported](Languages)
 
 # Complementary Modules
 

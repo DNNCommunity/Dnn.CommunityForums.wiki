@@ -31,4 +31,5 @@ You're technically already ready to use the module...  Have fun!
 
 * DNN Community Forums 8.x requires DNN version 09.09.00 or higher
 * DNN Community Forums 9.x requires DNN version 09.11.00 or higher
+* DNN Community Forums 10.x requires DNN version 09.13.00 or higher
 
